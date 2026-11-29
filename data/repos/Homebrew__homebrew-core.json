@@ -5,16 +5,18 @@
   "language": "Ruby",
   "stars": 15692,
   "default_branch": "main",
-  "scanned_at": "2026-11-28T11:54:31Z",
+  "scanned_at": "2026-11-29T12:03:05Z",
   "window_start": "2026-11-27",
   "complete": false,
   "months": {
     "2026-11": {
-      "total": 2760,
-      "ai": 0,
+      "total": 5561,
+      "ai": 2,
       "automation": 2,
-      "merges": 138,
-      "by_rule": {}
+      "merges": 307,
+      "by_rule": {
+        "claude_trailer": 2
+      }
     }
   }
 }

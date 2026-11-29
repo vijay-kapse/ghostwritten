@@ -5,40 +5,41 @@
   "language": "C++",
   "stars": 51101,
   "default_branch": "master",
-  "scanned_at": "2026-11-28T12:01:02Z",
-  "window_start": "2026-09-17",
+  "scanned_at": "2026-11-29T12:09:36Z",
+  "window_start": "2026-09-13",
   "complete": false,
   "months": {
     "2026-09": {
-      "total": 4697,
-      "ai": 2556,
-      "automation": 57,
-      "merges": 2972,
+      "total": 6347,
+      "ai": 3352,
+      "automation": 82,
+      "merges": 3817,
       "by_rule": {
-        "claude_trailer": 2548,
-        "cursor": 7,
-        "copilot_author": 1
+        "claude_trailer": 3318,
+        "cursor": 30,
+        "copilot_author": 2,
+        "copilot_trailer": 2
       }
     },
     "2026-10": {
-      "total": 9525,
-      "ai": 6469,
+      "total": 9588,
+      "ai": 6531,
       "automation": 53,
-      "merges": 5771,
+      "merges": 5824,
       "by_rule": {
-        "claude_trailer": 6437,
+        "claude_trailer": 6499,
         "cursor": 21,
         "copilot_trailer": 10,
         "copilot_author": 1
       }
     },
     "2026-11": {
-      "total": 8047,
-      "ai": 5334,
+      "total": 8210,
+      "ai": 5450,
       "automation": 21,
-      "merges": 4756,
+      "merges": 4866,
       "by_rule": {
-        "claude_trailer": 5305,
+        "claude_trailer": 5421,
         "cursor": 28,
         "copilot_trailer": 1
       }

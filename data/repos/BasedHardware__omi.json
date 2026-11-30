@@ -5,15 +5,15 @@
   "language": "Python",
   "stars": 14018,
   "default_branch": "main",
-  "scanned_at": "2026-11-29T12:29:20Z",
-  "window_start": "2025-01-14",
-  "complete": false,
+  "scanned_at": "2026-11-30T14:28:10Z",
+  "window_start": "2025-01-01",
+  "complete": true,
   "months": {
     "2025-01": {
-      "total": 45,
+      "total": 117,
       "ai": 0,
       "automation": 0,
-      "merges": 28,
+      "merges": 70,
       "by_rule": {}
     },
     "2025-02": {
@@ -231,12 +231,12 @@
       }
     },
     "2026-11": {
-      "total": 6022,
-      "ai": 2195,
+      "total": 6152,
+      "ai": 2216,
       "automation": 25,
-      "merges": 2541,
+      "merges": 2592,
       "by_rule": {
-        "claude_trailer": 2178,
+        "claude_trailer": 2199,
         "cursor": 8,
         "codex_trailer": 7,
         "gemini": 3,

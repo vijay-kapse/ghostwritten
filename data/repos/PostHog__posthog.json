@@ -5,19 +5,34 @@
   "language": "Python",
   "stars": 41075,
   "default_branch": "master",
-  "scanned_at": "2026-11-29T12:12:41Z",
-  "window_start": "2026-02-20",
+  "scanned_at": "2026-11-30T14:04:36Z",
+  "window_start": "2026-01-08",
   "complete": false,
   "months": {
-    "2026-02": {
-      "total": 651,
-      "ai": 94,
-      "automation": 14,
+    "2026-01": {
+      "total": 1267,
+      "ai": 123,
+      "automation": 49,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 81,
+        "claude_trailer": 96,
+        "copilot_trailer": 20,
         "cursor": 8,
-        "copilot_trailer": 6
+        "amp_factory": 1,
+        "copilot_author": 1
+      }
+    },
+    "2026-02": {
+      "total": 2086,
+      "ai": 289,
+      "automation": 63,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 234,
+        "cursor": 35,
+        "copilot_trailer": 24,
+        "amp_factory": 1,
+        "claude_generated": 1
       }
     },
     "2026-03": {
@@ -113,13 +128,13 @@
       }
     },
     "2026-11": {
-      "total": 7283,
-      "ai": 3413,
-      "automation": 760,
+      "total": 7448,
+      "ai": 3453,
+      "automation": 773,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 3409,
-        "other_bot_agent": 14,
+        "claude_trailer": 3449,
+        "other_bot_agent": 15,
         "cursor": 5
       }
     }

@@ -3,9 +3,9 @@
   "repo": "spree/spree",
   "org": "spree",
   "language": "Ruby",
-  "stars": 15848,
+  "stars": 15863,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T13:50:53Z",
+  "scanned_at": "2026-12-01T21:25:08Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -194,12 +194,21 @@
       }
     },
     "2026-11": {
-      "total": 418,
-      "ai": 122,
+      "total": 504,
+      "ai": 125,
       "automation": 6,
-      "merges": 13,
+      "merges": 16,
       "by_rule": {
-        "claude_trailer": 122
+        "claude_trailer": 125
+      }
+    },
+    "2026-12": {
+      "total": 72,
+      "ai": 5,
+      "automation": 2,
+      "merges": 2,
+      "by_rule": {
+        "claude_trailer": 5
       }
     }
   }

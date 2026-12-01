@@ -3,9 +3,9 @@
   "repo": "novuhq/novu",
   "org": "novuhq",
   "language": "TypeScript",
-  "stars": 40422,
+  "stars": 40451,
   "default_branch": "next",
-  "scanned_at": "2026-11-30T14:04:43Z",
+  "scanned_at": "2026-12-01T21:40:54Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -214,13 +214,23 @@
       }
     },
     "2026-11": {
-      "total": 286,
-      "ai": 203,
+      "total": 289,
+      "ai": 204,
       "automation": 6,
       "merges": 1,
       "by_rule": {
         "claude_trailer": 146,
-        "cursor": 78
+        "cursor": 79
+      }
+    },
+    "2026-12": {
+      "total": 20,
+      "ai": 16,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 15,
+        "cursor": 1
       }
     }
   }

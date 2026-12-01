@@ -3,9 +3,9 @@
   "repo": "vercel/ai",
   "org": "vercel",
   "language": "TypeScript",
-  "stars": 28168,
+  "stars": 28319,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:12:47Z",
+  "scanned_at": "2026-12-01T21:50:36Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -213,15 +213,22 @@
       }
     },
     "2026-11": {
-      "total": 413,
-      "ai": 12,
-      "automation": 80,
+      "total": 429,
+      "ai": 16,
+      "automation": 82,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 10,
-        "claude_generated": 7,
+        "claude_trailer": 14,
+        "claude_generated": 11,
         "codex_trailer": 1
       }
+    },
+    "2026-12": {
+      "total": 13,
+      "ai": 0,
+      "automation": 3,
+      "merges": 0,
+      "by_rule": {}
     }
   }
 }

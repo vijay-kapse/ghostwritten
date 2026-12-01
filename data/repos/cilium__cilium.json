@@ -3,9 +3,9 @@
   "repo": "cilium/cilium",
   "org": "cilium",
   "language": "Go",
-  "stars": 25898,
+  "stars": 25951,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:14:25Z",
+  "scanned_at": "2026-12-01T21:52:26Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -170,9 +170,16 @@
       }
     },
     "2026-11": {
-      "total": 557,
+      "total": 587,
       "ai": 0,
       "automation": 28,
+      "merges": 0,
+      "by_rule": {}
+    },
+    "2026-12": {
+      "total": 28,
+      "ai": 0,
+      "automation": 1,
       "merges": 0,
       "by_rule": {}
     }

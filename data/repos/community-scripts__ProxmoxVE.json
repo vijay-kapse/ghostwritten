@@ -3,9 +3,9 @@
   "repo": "community-scripts/ProxmoxVE",
   "org": "community-scripts",
   "language": "Shell",
-  "stars": 30175,
+  "stars": 30229,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:11:16Z",
+  "scanned_at": "2026-12-01T21:48:54Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -215,13 +215,20 @@
       }
     },
     "2026-11": {
-      "total": 213,
-      "ai": 9,
-      "automation": 487,
+      "total": 216,
+      "ai": 11,
+      "automation": 497,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 9
+        "claude_trailer": 11
       }
+    },
+    "2026-12": {
+      "total": 1,
+      "ai": 0,
+      "automation": 9,
+      "merges": 0,
+      "by_rule": {}
     }
   }
 }

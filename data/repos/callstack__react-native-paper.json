@@ -3,9 +3,9 @@
   "repo": "callstack/react-native-paper",
   "org": "callstack",
   "language": "TypeScript",
-  "stars": 14502,
+  "stars": 14506,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:26:25Z",
+  "scanned_at": "2026-12-01T22:05:16Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -117,13 +117,20 @@
       }
     },
     "2026-11": {
-      "total": 87,
+      "total": 90,
       "ai": 1,
       "automation": 0,
       "merges": 0,
       "by_rule": {
         "claude_trailer": 1
       }
+    },
+    "2026-12": {
+      "total": 3,
+      "ai": 0,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {}
     }
   }
 }

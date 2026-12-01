@@ -3,9 +3,9 @@
   "repo": "QL-Win/QuickLook",
   "org": "QL-Win",
   "language": "C#",
-  "stars": 25891,
+  "stars": 25984,
   "default_branch": "master",
-  "scanned_at": "2026-11-30T14:14:25Z",
+  "scanned_at": "2026-12-01T21:52:25Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -188,13 +188,20 @@
       }
     },
     "2026-11": {
-      "total": 16,
+      "total": 18,
       "ai": 3,
       "automation": 0,
       "merges": 0,
       "by_rule": {
         "cursor": 3
       }
+    },
+    "2026-12": {
+      "total": 1,
+      "ai": 0,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {}
     }
   }
 }

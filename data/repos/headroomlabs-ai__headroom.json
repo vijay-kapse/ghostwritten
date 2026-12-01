@@ -3,9 +3,9 @@
   "repo": "headroomlabs-ai/headroom",
   "org": "headroomlabs-ai",
   "language": "Python",
-  "stars": 80725,
+  "stars": 81267,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:09:03Z",
+  "scanned_at": "2026-12-01T21:46:09Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -121,17 +121,27 @@
       }
     },
     "2026-11": {
-      "total": 361,
-      "ai": 184,
-      "automation": 39,
+      "total": 375,
+      "ai": 187,
+      "automation": 40,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 164,
-        "claude_generated": 137,
-        "copilot_trailer": 10,
+        "claude_trailer": 167,
+        "claude_generated": 139,
+        "copilot_trailer": 11,
         "cursor": 6,
         "devin": 2,
         "copilot_author": 1
+      }
+    },
+    "2026-12": {
+      "total": 5,
+      "ai": 2,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 2,
+        "claude_generated": 1
       }
     }
   }

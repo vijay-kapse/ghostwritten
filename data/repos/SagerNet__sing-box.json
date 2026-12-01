@@ -3,9 +3,9 @@
   "repo": "SagerNet/sing-box",
   "org": "SagerNet",
   "language": "Go",
-  "stars": 40258,
+  "stars": 40500,
   "default_branch": "testing",
-  "scanned_at": "2026-11-30T14:04:57Z",
+  "scanned_at": "2026-12-01T21:41:20Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -166,13 +166,20 @@
       "by_rule": {}
     },
     "2026-11": {
-      "total": 235,
+      "total": 184,
       "ai": 1,
       "automation": 0,
       "merges": 0,
       "by_rule": {
         "claude_trailer": 1
       }
+    },
+    "2026-12": {
+      "total": 79,
+      "ai": 0,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {}
     }
   }
 }

@@ -3,9 +3,9 @@
   "repo": "microsoft/semantic-kernel",
   "org": "microsoft",
   "language": "C#",
-  "stars": 28801,
+  "stars": 28821,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:12:05Z",
+  "scanned_at": "2026-12-01T21:49:52Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -216,14 +216,23 @@
       }
     },
     "2026-11": {
-      "total": 42,
+      "total": 64,
+      "ai": 3,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
+        "copilot_trailer": 2,
+        "claude_generated": 1,
+        "claude_trailer": 1
+      }
+    },
+    "2026-12": {
+      "total": 9,
       "ai": 2,
       "automation": 0,
       "merges": 0,
       "by_rule": {
-        "claude_generated": 1,
-        "claude_trailer": 1,
-        "copilot_trailer": 1
+        "copilot_trailer": 2
       }
     }
   }

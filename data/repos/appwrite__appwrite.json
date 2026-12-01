@@ -3,9 +3,9 @@
   "repo": "appwrite/appwrite",
   "org": "appwrite",
   "language": "TypeScript",
-  "stars": 58560,
+  "stars": 58719,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T13:58:33Z",
+  "scanned_at": "2026-12-01T21:34:19Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -195,36 +195,45 @@
       }
     },
     "2026-09": {
-      "total": 3002,
-      "ai": 797,
+      "total": 3003,
+      "ai": 798,
       "automation": 0,
       "merges": 1138,
       "by_rule": {
         "claude_trailer": 642,
-        "cursor": 154,
+        "cursor": 155,
         "copilot_author": 1
       }
     },
     "2026-10": {
-      "total": 3547,
-      "ai": 1356,
+      "total": 3548,
+      "ai": 1357,
       "automation": 0,
       "merges": 1325,
       "by_rule": {
         "claude_trailer": 1148,
-        "cursor": 207,
+        "cursor": 208,
         "copilot_author": 1
       }
     },
     "2026-11": {
-      "total": 4190,
-      "ai": 1500,
-      "automation": 4,
-      "merges": 1402,
+      "total": 4310,
+      "ai": 1600,
+      "automation": 5,
+      "merges": 1449,
       "by_rule": {
-        "claude_trailer": 1460,
-        "cursor": 38,
+        "claude_trailer": 1557,
+        "cursor": 41,
         "copilot_author": 2
+      }
+    },
+    "2026-12": {
+      "total": 107,
+      "ai": 67,
+      "automation": 1,
+      "merges": 52,
+      "by_rule": {
+        "claude_trailer": 67
       }
     }
   }

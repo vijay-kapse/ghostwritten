@@ -3,9 +3,9 @@
   "repo": "storytold/lightcraft",
   "org": "storytold",
   "language": "Rust",
-  "stars": 16369,
+  "stars": 16621,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:24:22Z",
+  "scanned_at": "2026-12-01T22:03:04Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -39,6 +39,16 @@
         "claude_trailer": 192,
         "codex_trailer": 12,
         "copilot_trailer": 1
+      }
+    },
+    "2026-12": {
+      "total": 6,
+      "ai": 3,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 3,
+        "codex_trailer": 1
       }
     }
   }

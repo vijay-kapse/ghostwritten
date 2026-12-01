@@ -3,9 +3,9 @@
   "repo": "kestra-io/kestra",
   "org": "kestra-io",
   "language": "Java",
-  "stars": 30330,
+  "stars": 30414,
   "default_branch": "develop",
-  "scanned_at": "2026-11-30T14:11:06Z",
+  "scanned_at": "2026-12-01T21:48:45Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -203,6 +203,15 @@
         "claude_trailer": 77,
         "copilot_trailer": 3,
         "cursor": 1
+      }
+    },
+    "2026-12": {
+      "total": 20,
+      "ai": 5,
+      "automation": 4,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 5
       }
     }
   }

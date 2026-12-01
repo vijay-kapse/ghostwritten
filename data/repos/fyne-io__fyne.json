@@ -3,9 +3,9 @@
   "repo": "fyne-io/fyne",
   "org": "fyne-io",
   "language": "Go",
-  "stars": 28864,
+  "stars": 28876,
   "default_branch": "develop",
-  "scanned_at": "2026-11-30T14:12:04Z",
+  "scanned_at": "2026-12-01T21:49:50Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -173,12 +173,21 @@
       }
     },
     "2026-11": {
-      "total": 108,
+      "total": 118,
       "ai": 5,
       "automation": 0,
       "merges": 17,
       "by_rule": {
         "claude_trailer": 5
+      }
+    },
+    "2026-12": {
+      "total": 3,
+      "ai": 1,
+      "automation": 0,
+      "merges": 2,
+      "by_rule": {
+        "claude_trailer": 1
       }
     }
   }

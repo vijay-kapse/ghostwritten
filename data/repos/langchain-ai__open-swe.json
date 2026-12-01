@@ -3,9 +3,9 @@
   "repo": "langchain-ai/open-swe",
   "org": "langchain-ai",
   "language": "Python",
-  "stars": 11254,
+  "stars": 11281,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T13:56:02Z",
+  "scanned_at": "2026-12-01T21:31:00Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -151,15 +151,24 @@
       }
     },
     "2026-11": {
-      "total": 1040,
-      "ai": 150,
+      "total": 1075,
+      "ai": 152,
       "automation": 56,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 147,
+        "claude_trailer": 149,
         "claude_generated": 7,
         "devin": 2,
         "cursor": 1
+      }
+    },
+    "2026-12": {
+      "total": 41,
+      "ai": 6,
+      "automation": 2,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 6
       }
     }
   }

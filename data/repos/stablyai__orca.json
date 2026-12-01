@@ -3,9 +3,9 @@
   "repo": "stablyai/orca",
   "org": "stablyai",
   "language": "TypeScript",
-  "stars": 135454,
+  "stars": 149292,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:01:07Z",
+  "scanned_at": "2026-12-01T21:36:55Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -97,16 +97,25 @@
       }
     },
     "2026-11": {
-      "total": 8122,
-      "ai": 268,
-      "automation": 179,
+      "total": 8224,
+      "ai": 273,
+      "automation": 185,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 240,
+        "claude_trailer": 245,
         "copilot_trailer": 17,
         "codex_trailer": 8,
         "cursor": 3,
         "amp_factory": 1
+      }
+    },
+    "2026-12": {
+      "total": 350,
+      "ai": 9,
+      "automation": 18,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 9
       }
     }
   }

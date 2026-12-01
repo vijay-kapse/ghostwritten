@@ -3,9 +3,9 @@
   "repo": "multica-ai/multica",
   "org": "multica-ai",
   "language": "Go",
-  "stars": 57688,
+  "stars": 58676,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T13:59:34Z",
+  "scanned_at": "2026-12-01T21:35:09Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -119,6 +119,17 @@
         "claude_trailer": 142,
         "claude_generated": 3,
         "copilot_trailer": 3
+      }
+    },
+    "2026-12": {
+      "total": 22,
+      "ai": 5,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 3,
+        "claude_generated": 2,
+        "cursor": 2
       }
     }
   }

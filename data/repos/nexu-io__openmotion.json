@@ -3,9 +3,9 @@
   "repo": "nexu-io/openmotion",
   "org": "nexu-io",
   "language": "TypeScript",
-  "stars": 15920,
+  "stars": 18136,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:06:50Z",
+  "scanned_at": "2026-12-01T21:43:32Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -59,12 +59,21 @@
     "2026-11": {
       "total": 423,
       "ai": 71,
-      "automation": 327,
+      "automation": 328,
       "merges": 111,
       "by_rule": {
         "claude_trailer": 48,
         "amp_factory": 22,
         "codex_trailer": 1
+      }
+    },
+    "2026-12": {
+      "total": 7,
+      "ai": 2,
+      "automation": 2,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 2
       }
     }
   }

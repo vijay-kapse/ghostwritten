@@ -3,9 +3,9 @@
   "repo": "firstcontributions/first-contributions",
   "org": "firstcontributions",
   "language": null,
-  "stars": 56981,
+  "stars": 57068,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T13:58:43Z",
+  "scanned_at": "2026-12-01T21:34:30Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -192,13 +192,22 @@
       }
     },
     "2026-11": {
-      "total": 1300,
+      "total": 1311,
       "ai": 32,
       "automation": 0,
       "merges": 139,
       "by_rule": {
         "claude_trailer": 30,
         "copilot_trailer": 1,
+        "cursor": 1
+      }
+    },
+    "2026-12": {
+      "total": 53,
+      "ai": 1,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
         "cursor": 1
       }
     }

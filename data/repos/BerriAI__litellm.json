@@ -3,9 +3,9 @@
   "repo": "BerriAI/litellm",
   "org": "BerriAI",
   "language": "Python",
-  "stars": 63817,
+  "stars": 64271,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T13:58:04Z",
+  "scanned_at": "2026-12-01T21:33:44Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -263,14 +263,23 @@
       }
     },
     "2026-11": {
-      "total": 2373,
-      "ai": 1184,
+      "total": 2418,
+      "ai": 1206,
       "automation": 2,
       "merges": 0,
       "by_rule": {
-        "devin": 1089,
+        "devin": 1111,
         "claude_trailer": 107,
         "cursor": 1
+      }
+    },
+    "2026-12": {
+      "total": 97,
+      "ai": 46,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
+        "devin": 46
       }
     }
   }

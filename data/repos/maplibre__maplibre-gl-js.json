@@ -3,9 +3,9 @@
   "repo": "maplibre/maplibre-gl-js",
   "org": "maplibre",
   "language": "TypeScript",
-  "stars": 12168,
+  "stars": 12231,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T13:53:17Z",
+  "scanned_at": "2026-12-01T21:27:51Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -193,12 +193,21 @@
       }
     },
     "2026-11": {
-      "total": 64,
+      "total": 65,
       "ai": 19,
       "automation": 87,
       "merges": 0,
       "by_rule": {
         "claude_trailer": 19
+      }
+    },
+    "2026-12": {
+      "total": 11,
+      "ai": 4,
+      "automation": 9,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 4
       }
     }
   }

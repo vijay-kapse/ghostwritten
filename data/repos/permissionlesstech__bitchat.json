@@ -3,9 +3,9 @@
   "repo": "permissionlesstech/bitchat",
   "org": "permissionlesstech",
   "language": "Swift",
-  "stars": 37202,
+  "stars": 37232,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:06:22Z",
+  "scanned_at": "2026-12-01T21:42:57Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -145,13 +145,20 @@
       }
     },
     "2026-11": {
-      "total": 131,
+      "total": 144,
       "ai": 5,
       "automation": 0,
       "merges": 0,
       "by_rule": {
         "claude_trailer": 5
       }
+    },
+    "2026-12": {
+      "total": 36,
+      "ai": 0,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {}
     }
   }
 }

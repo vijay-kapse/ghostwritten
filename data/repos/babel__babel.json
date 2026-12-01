@@ -3,9 +3,9 @@
   "repo": "babel/babel",
   "org": "babel",
   "language": "TypeScript",
-  "stars": 44074,
+  "stars": 44079,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:02:33Z",
+  "scanned_at": "2026-12-01T21:38:32Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -173,13 +173,20 @@
       }
     },
     "2026-11": {
-      "total": 159,
+      "total": 162,
       "ai": 1,
       "automation": 1,
       "merges": 0,
       "by_rule": {
         "copilot_trailer": 1
       }
+    },
+    "2026-12": {
+      "total": 4,
+      "ai": 0,
+      "automation": 2,
+      "merges": 0,
+      "by_rule": {}
     }
   }
 }

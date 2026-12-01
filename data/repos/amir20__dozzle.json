@@ -3,9 +3,9 @@
   "repo": "amir20/dozzle",
   "org": "amir20",
   "language": "Go",
-  "stars": 15011,
+  "stars": 15067,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:25:30Z",
+  "scanned_at": "2026-12-01T22:04:24Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -182,12 +182,21 @@
       }
     },
     "2026-11": {
-      "total": 135,
-      "ai": 106,
+      "total": 139,
+      "ai": 109,
       "automation": 23,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 106
+        "claude_trailer": 109
+      }
+    },
+    "2026-12": {
+      "total": 3,
+      "ai": 2,
+      "automation": 3,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 2
       }
     }
   }

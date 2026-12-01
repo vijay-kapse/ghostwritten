@@ -3,9 +3,9 @@
   "repo": "CherryHQ/cherry-studio",
   "org": "CherryHQ",
   "language": "TypeScript",
-  "stars": 53821,
+  "stars": 54039,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T13:59:42Z",
+  "scanned_at": "2026-12-01T21:35:19Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -254,6 +254,18 @@
         "copilot_author": 47,
         "copilot_trailer": 47,
         "cursor": 1
+      }
+    },
+    "2026-12": {
+      "total": 76,
+      "ai": 6,
+      "automation": 7,
+      "merges": 0,
+      "by_rule": {
+        "claude_generated": 4,
+        "claude_trailer": 4,
+        "copilot_author": 2,
+        "copilot_trailer": 2
       }
     }
   }

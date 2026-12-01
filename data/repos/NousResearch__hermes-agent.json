@@ -3,20 +3,20 @@
   "repo": "NousResearch/hermes-agent",
   "org": "NousResearch",
   "language": "Python",
-  "stars": 265789,
+  "stars": 267514,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T13:56:51Z",
-  "window_start": "2026-09-15",
+  "scanned_at": "2026-12-01T21:32:02Z",
+  "window_start": "2026-09-13",
   "complete": false,
   "months": {
     "2026-09": {
-      "total": 10279,
-      "ai": 120,
-      "automation": 62,
-      "merges": 365,
+      "total": 11732,
+      "ai": 145,
+      "automation": 66,
+      "merges": 408,
       "by_rule": {
-        "claude_trailer": 81,
-        "cursor": 34,
+        "claude_trailer": 96,
+        "cursor": 44,
         "devin": 3,
         "codex_trailer": 2,
         "gemini": 1
@@ -36,19 +36,28 @@
       }
     },
     "2026-11": {
-      "total": 16930,
-      "ai": 683,
-      "automation": 29,
-      "merges": 334,
+      "total": 17844,
+      "ai": 705,
+      "automation": 30,
+      "merges": 339,
       "by_rule": {
-        "claude_trailer": 631,
-        "cursor": 32,
+        "claude_trailer": 650,
+        "cursor": 34,
         "openhands": 8,
-        "devin": 5,
+        "devin": 6,
         "copilot_trailer": 3,
         "amp_factory": 2,
         "codex_trailer": 1,
         "copilot_author": 1
+      }
+    },
+    "2026-12": {
+      "total": 483,
+      "ai": 11,
+      "automation": 7,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 11
       }
     }
   }

@@ -3,9 +3,9 @@
   "repo": "anthropics/financial-services",
   "org": "anthropics",
   "language": "Python",
-  "stars": 41492,
+  "stars": 41628,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:03:56Z",
+  "scanned_at": "2026-12-01T21:40:07Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -77,11 +77,13 @@
       "by_rule": {}
     },
     "2026-11": {
-      "total": 1,
-      "ai": 0,
+      "total": 2,
+      "ai": 1,
       "automation": 0,
       "merges": 0,
-      "by_rule": {}
+      "by_rule": {
+        "claude_trailer": 1
+      }
     }
   }
 }

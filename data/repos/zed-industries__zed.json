@@ -3,9 +3,9 @@
   "repo": "zed-industries/zed",
   "org": "zed-industries",
   "language": "Rust",
-  "stars": 95624,
+  "stars": 96146,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:05:23Z",
+  "scanned_at": "2026-12-01T21:41:46Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -223,15 +223,25 @@
       }
     },
     "2026-11": {
-      "total": 408,
-      "ai": 28,
+      "total": 424,
+      "ai": 30,
       "automation": 4,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 24,
-        "claude_generated": 7,
+        "claude_trailer": 26,
+        "claude_generated": 8,
         "amp_factory": 4,
         "codex_trailer": 1
+      }
+    },
+    "2026-12": {
+      "total": 27,
+      "ai": 1,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
+        "claude_generated": 1,
+        "claude_trailer": 1
       }
     }
   }

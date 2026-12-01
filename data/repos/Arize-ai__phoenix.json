@@ -3,9 +3,9 @@
   "repo": "Arize-ai/phoenix",
   "org": "Arize-ai",
   "language": "Python",
-  "stars": 12397,
+  "stars": 12514,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T13:52:54Z",
+  "scanned_at": "2026-12-01T21:27:26Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -214,6 +214,15 @@
       "by_rule": {
         "claude_trailer": 65,
         "amp_factory": 2
+      }
+    },
+    "2026-12": {
+      "total": 6,
+      "ai": 2,
+      "automation": 4,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 2
       }
     }
   }

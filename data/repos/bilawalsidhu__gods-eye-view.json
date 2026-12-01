@@ -3,9 +3,9 @@
   "repo": "bilawalsidhu/gods-eye-view",
   "org": "bilawalsidhu",
   "language": "JavaScript",
-  "stars": 66589,
+  "stars": 67736,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T13:58:03Z",
+  "scanned_at": "2026-12-01T21:33:42Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -53,13 +53,20 @@
       }
     },
     "2026-11": {
-      "total": 2351,
-      "ai": 90,
+      "total": 2468,
+      "ai": 109,
       "automation": 0,
-      "merges": 1056,
+      "merges": 1104,
       "by_rule": {
-        "claude_trailer": 90
+        "claude_trailer": 109
       }
+    },
+    "2026-12": {
+      "total": 83,
+      "ai": 0,
+      "automation": 0,
+      "merges": 43,
+      "by_rule": {}
     }
   }
 }

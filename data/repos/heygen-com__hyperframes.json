@@ -3,9 +3,9 @@
   "repo": "heygen-com/hyperframes",
   "org": "heygen-com",
   "language": "TypeScript",
-  "stars": 89307,
+  "stars": 94054,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:09:52Z",
+  "scanned_at": "2026-12-01T21:47:24Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -99,13 +99,22 @@
       }
     },
     "2026-11": {
-      "total": 1790,
-      "ai": 326,
+      "total": 1799,
+      "ai": 328,
       "automation": 4,
       "merges": 2,
       "by_rule": {
-        "claude_trailer": 325,
+        "claude_trailer": 327,
         "amp_factory": 1
+      }
+    },
+    "2026-12": {
+      "total": 31,
+      "ai": 12,
+      "automation": 1,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 12
       }
     }
   }

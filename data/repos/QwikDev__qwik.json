@@ -3,9 +3,9 @@
   "repo": "QwikDev/qwik",
   "org": "QwikDev",
   "language": "TypeScript",
-  "stars": 22073,
+  "stars": 22072,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:18:25Z",
+  "scanned_at": "2026-12-01T21:56:35Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -192,13 +192,20 @@
       }
     },
     "2026-11": {
-      "total": 418,
-      "ai": 88,
+      "total": 441,
+      "ai": 90,
       "automation": 1,
-      "merges": 174,
+      "merges": 181,
       "by_rule": {
-        "claude_trailer": 88
+        "claude_trailer": 90
       }
+    },
+    "2026-12": {
+      "total": 4,
+      "ai": 0,
+      "automation": 0,
+      "merges": 7,
+      "by_rule": {}
     }
   }
 }

@@ -3,9 +3,9 @@
   "repo": "trpc/trpc",
   "org": "trpc",
   "language": "TypeScript",
-  "stars": 40847,
+  "stars": 40950,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:04:05Z",
+  "scanned_at": "2026-12-01T21:40:16Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -187,15 +187,25 @@
       }
     },
     "2026-11": {
-      "total": 291,
-      "ai": 246,
-      "automation": 58,
+      "total": 294,
+      "ai": 248,
+      "automation": 59,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 130,
+        "claude_trailer": 132,
         "cursor": 122,
-        "claude_generated": 109,
+        "claude_generated": 110,
         "devin": 1
+      }
+    },
+    "2026-12": {
+      "total": 2,
+      "ai": 1,
+      "automation": 1,
+      "merges": 0,
+      "by_rule": {
+        "claude_generated": 1,
+        "claude_trailer": 1
       }
     }
   }

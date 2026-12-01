@@ -3,9 +3,9 @@
   "repo": "debpalash/VoiceStudio",
   "org": "debpalash",
   "language": "Python",
-  "stars": 117565,
+  "stars": 121397,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:03:55Z",
+  "scanned_at": "2026-12-01T21:40:05Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -76,10 +76,17 @@
       }
     },
     "2026-11": {
-      "total": 1284,
+      "total": 1410,
       "ai": 0,
-      "automation": 19,
-      "merges": 697,
+      "automation": 23,
+      "merges": 740,
+      "by_rule": {}
+    },
+    "2026-12": {
+      "total": 20,
+      "ai": 0,
+      "automation": 0,
+      "merges": 11,
       "by_rule": {}
     }
   }

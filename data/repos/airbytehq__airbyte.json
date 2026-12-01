@@ -3,9 +3,9 @@
   "repo": "airbytehq/airbyte",
   "org": "airbytehq",
   "language": "Python",
-  "stars": 22438,
+  "stars": 22468,
   "default_branch": "master",
-  "scanned_at": "2026-11-30T14:17:46Z",
+  "scanned_at": "2026-12-01T21:55:57Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -241,15 +241,25 @@
       }
     },
     "2026-11": {
-      "total": 493,
-      "ai": 446,
+      "total": 502,
+      "ai": 454,
       "automation": 1105,
       "merges": 0,
       "by_rule": {
-        "devin": 424,
-        "claude_trailer": 42,
+        "devin": 428,
+        "claude_trailer": 46,
         "copilot_trailer": 1,
         "cursor": 1
+      }
+    },
+    "2026-12": {
+      "total": 8,
+      "ai": 7,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
+        "devin": 6,
+        "claude_trailer": 1
       }
     }
   }

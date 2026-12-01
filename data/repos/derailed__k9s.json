@@ -3,9 +3,9 @@
   "repo": "derailed/k9s",
   "org": "derailed",
   "language": "Go",
-  "stars": 35050,
+  "stars": 35133,
   "default_branch": "master",
-  "scanned_at": "2026-11-30T14:07:23Z",
+  "scanned_at": "2026-12-01T21:44:05Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -169,13 +169,20 @@
       "by_rule": {}
     },
     "2026-11": {
-      "total": 18,
+      "total": 19,
       "ai": 2,
       "automation": 13,
       "merges": 0,
       "by_rule": {
         "claude_trailer": 2
       }
+    },
+    "2026-12": {
+      "total": 2,
+      "ai": 0,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {}
     }
   }
 }

@@ -3,9 +3,9 @@
   "repo": "ccxt/ccxt",
   "org": "ccxt",
   "language": "Python",
-  "stars": 44974,
+  "stars": 45055,
   "default_branch": "master",
-  "scanned_at": "2026-11-30T14:02:27Z",
+  "scanned_at": "2026-12-01T21:38:23Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -196,13 +196,22 @@
       }
     },
     "2026-11": {
-      "total": 150,
+      "total": 152,
       "ai": 30,
       "automation": 452,
       "merges": 0,
       "by_rule": {
         "claude_trailer": 29,
         "copilot_trailer": 1
+      }
+    },
+    "2026-12": {
+      "total": 3,
+      "ai": 1,
+      "automation": 8,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 1
       }
     }
   }

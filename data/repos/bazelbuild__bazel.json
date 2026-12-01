@@ -3,9 +3,9 @@
   "repo": "bazelbuild/bazel",
   "org": "bazelbuild",
   "language": "Java",
-  "stars": 26135,
+  "stars": 26163,
   "default_branch": "master",
-  "scanned_at": "2026-11-30T14:14:13Z",
+  "scanned_at": "2026-12-01T21:52:12Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -168,13 +168,20 @@
       "by_rule": {}
     },
     "2026-11": {
-      "total": 513,
+      "total": 530,
       "ai": 1,
       "automation": 1,
       "merges": 0,
       "by_rule": {
         "claude_generated": 1
       }
+    },
+    "2026-12": {
+      "total": 22,
+      "ai": 0,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {}
     }
   }
 }

@@ -3,9 +3,9 @@
   "repo": "langbot-app/LangBot",
   "org": "langbot-app",
   "language": "Python",
-  "stars": 19180,
+  "stars": 19316,
   "default_branch": "master",
-  "scanned_at": "2026-11-30T14:22:34Z",
+  "scanned_at": "2026-12-01T22:01:21Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -220,12 +220,21 @@
       }
     },
     "2026-11": {
-      "total": 401,
+      "total": 412,
       "ai": 158,
       "automation": 0,
-      "merges": 33,
+      "merges": 34,
       "by_rule": {
         "claude_trailer": 158
+      }
+    },
+    "2026-12": {
+      "total": 13,
+      "ai": 2,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 2
       }
     }
   }

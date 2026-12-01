@@ -3,9 +3,9 @@
   "repo": "reflex-dev/reflex",
   "org": "reflex-dev",
   "language": "Python",
-  "stars": 29046,
+  "stars": 29057,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:11:51Z",
+  "scanned_at": "2026-12-01T21:49:36Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -191,14 +191,23 @@
       }
     },
     "2026-11": {
-      "total": 185,
-      "ai": 74,
+      "total": 203,
+      "ai": 75,
       "automation": 8,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 72,
+        "claude_trailer": 73,
         "copilot_trailer": 1,
         "cursor": 1
+      }
+    },
+    "2026-12": {
+      "total": 8,
+      "ai": 2,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 2
       }
     }
   }

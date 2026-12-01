@@ -3,9 +3,9 @@
   "repo": "metabase/metabase",
   "org": "metabase",
   "language": "Clojure",
-  "stars": 50500,
+  "stars": 50750,
   "default_branch": "master",
-  "scanned_at": "2026-11-30T14:00:56Z",
+  "scanned_at": "2026-12-01T21:36:42Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -225,13 +225,22 @@
       }
     },
     "2026-11": {
-      "total": 653,
-      "ai": 110,
-      "automation": 164,
+      "total": 686,
+      "ai": 133,
+      "automation": 176,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 108,
+        "claude_trailer": 131,
         "copilot_trailer": 3
+      }
+    },
+    "2026-12": {
+      "total": 70,
+      "ai": 44,
+      "automation": 10,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 44
       }
     }
   }

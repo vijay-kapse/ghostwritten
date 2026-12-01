@@ -3,9 +3,9 @@
   "repo": "valyala/fasthttp",
   "org": "valyala",
   "language": "Go",
-  "stars": 23527,
+  "stars": 23529,
   "default_branch": "master",
-  "scanned_at": "2026-11-30T14:16:39Z",
+  "scanned_at": "2026-12-01T21:54:39Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -186,6 +186,13 @@
       "by_rule": {
         "claude_trailer": 11
       }
+    },
+    "2026-12": {
+      "total": 2,
+      "ai": 0,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {}
     }
   }
 }

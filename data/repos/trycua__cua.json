@@ -3,9 +3,9 @@
   "repo": "trycua/cua",
   "org": "trycua",
   "language": "Rust",
-  "stars": 32860,
+  "stars": 33633,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:09:07Z",
+  "scanned_at": "2026-12-01T21:46:14Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -212,13 +212,22 @@
       }
     },
     "2026-11": {
-      "total": 782,
-      "ai": 326,
-      "automation": 880,
+      "total": 790,
+      "ai": 334,
+      "automation": 891,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 324,
+        "claude_trailer": 332,
         "amp_factory": 2
+      }
+    },
+    "2026-12": {
+      "total": 25,
+      "ai": 22,
+      "automation": 38,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 22
       }
     }
   }

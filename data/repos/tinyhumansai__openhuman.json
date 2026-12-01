@@ -3,19 +3,19 @@
   "repo": "tinyhumansai/openhuman",
   "org": "tinyhumansai",
   "language": "Rust",
-  "stars": 42836,
+  "stars": 42975,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:03:15Z",
-  "window_start": "2026-08-22",
+  "scanned_at": "2026-12-01T21:39:14Z",
+  "window_start": "2026-08-13",
   "complete": false,
   "months": {
     "2026-08": {
-      "total": 3869,
-      "ai": 35,
-      "automation": 4,
-      "merges": 290,
+      "total": 6558,
+      "ai": 52,
+      "automation": 24,
+      "merges": 481,
       "by_rule": {
-        "claude_trailer": 35
+        "claude_trailer": 52
       }
     },
     "2026-09": {
@@ -44,6 +44,13 @@
       "by_rule": {
         "claude_trailer": 67
       }
+    },
+    "2026-12": {
+      "total": 1,
+      "ai": 0,
+      "automation": 0,
+      "merges": 1,
+      "by_rule": {}
     }
   }
 }

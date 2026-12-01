@@ -3,9 +3,9 @@
   "repo": "gastownhall/beads",
   "org": "gastownhall",
   "language": "Go",
-  "stars": 28993,
+  "stars": 29290,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:12:17Z",
+  "scanned_at": "2026-12-01T21:50:05Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -163,6 +163,15 @@
       "by_rule": {
         "claude_trailer": 88,
         "devin": 1
+      }
+    },
+    "2026-12": {
+      "total": 4,
+      "ai": 4,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 4
       }
     }
   }

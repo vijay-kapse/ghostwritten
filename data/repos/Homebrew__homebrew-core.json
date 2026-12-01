@@ -3,19 +3,29 @@
   "repo": "Homebrew/homebrew-core",
   "org": "Homebrew",
   "language": "Ruby",
-  "stars": 15692,
+  "stars": 15705,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T13:51:30Z",
-  "window_start": "2026-11-27",
+  "scanned_at": "2026-12-01T21:25:48Z",
+  "window_start": "2026-11-25",
   "complete": false,
   "months": {
     "2026-11": {
-      "total": 8317,
-      "ai": 2,
-      "automation": 2,
-      "merges": 464,
+      "total": 10191,
+      "ai": 4,
+      "automation": 5,
+      "merges": 1012,
       "by_rule": {
-        "claude_trailer": 2
+        "claude_trailer": 3,
+        "aider": 1
+      }
+    },
+    "2026-12": {
+      "total": 309,
+      "ai": 4,
+      "automation": 1,
+      "merges": 167,
+      "by_rule": {
+        "claude_trailer": 4
       }
     }
   }

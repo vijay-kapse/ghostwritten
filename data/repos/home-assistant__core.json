@@ -3,9 +3,9 @@
   "repo": "home-assistant/core",
   "org": "home-assistant",
   "language": "Python",
-  "stars": 92476,
+  "stars": 92636,
   "default_branch": "dev",
-  "scanned_at": "2026-11-30T14:11:11Z",
+  "scanned_at": "2026-12-01T21:48:50Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -235,16 +235,27 @@
       }
     },
     "2026-11": {
-      "total": 3960,
-      "ai": 1288,
-      "automation": 74,
+      "total": 4093,
+      "ai": 1345,
+      "automation": 75,
       "merges": 6,
       "by_rule": {
-        "claude_trailer": 1211,
-        "copilot_trailer": 91,
+        "claude_trailer": 1264,
+        "copilot_trailer": 94,
         "cursor": 5,
         "amp_factory": 1,
+        "devin": 1,
         "gemini": 1
+      }
+    },
+    "2026-12": {
+      "total": 160,
+      "ai": 44,
+      "automation": 2,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 41,
+        "copilot_trailer": 4
       }
     }
   }

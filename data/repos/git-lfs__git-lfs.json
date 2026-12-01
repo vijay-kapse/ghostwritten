@@ -3,9 +3,9 @@
   "repo": "git-lfs/git-lfs",
   "org": "git-lfs",
   "language": "Go",
-  "stars": 14617,
+  "stars": 14635,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:26:09Z",
+  "scanned_at": "2026-12-01T22:05:02Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -156,17 +156,24 @@
       }
     },
     "2026-10": {
-      "total": 34,
+      "total": 35,
       "ai": 0,
       "automation": 2,
       "merges": 11,
       "by_rule": {}
     },
     "2026-11": {
-      "total": 15,
+      "total": 16,
       "ai": 0,
       "automation": 0,
-      "merges": 8,
+      "merges": 10,
+      "by_rule": {}
+    },
+    "2026-12": {
+      "total": 0,
+      "ai": 0,
+      "automation": 2,
+      "merges": 2,
       "by_rule": {}
     }
   }

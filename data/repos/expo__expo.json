@@ -3,9 +3,9 @@
   "repo": "expo/expo",
   "org": "expo",
   "language": "TypeScript",
-  "stars": 53750,
+  "stars": 53918,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T13:59:39Z",
+  "scanned_at": "2026-12-01T21:35:14Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -207,7 +207,7 @@
       }
     },
     "2026-11": {
-      "total": 905,
+      "total": 933,
       "ai": 151,
       "automation": 5,
       "merges": 0,
@@ -217,6 +217,15 @@
         "cursor": 4,
         "devin": 2,
         "copilot_trailer": 1
+      }
+    },
+    "2026-12": {
+      "total": 44,
+      "ai": 6,
+      "automation": 14,
+      "merges": 0,
+      "by_rule": {
+        "claude_generated": 6
       }
     }
   }

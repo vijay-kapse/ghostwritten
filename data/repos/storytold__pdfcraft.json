@@ -3,9 +3,9 @@
   "repo": "storytold/pdfcraft",
   "org": "storytold",
   "language": "Rust",
-  "stars": 21652,
+  "stars": 22302,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:21:47Z",
+  "scanned_at": "2026-12-01T22:00:41Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -31,16 +31,23 @@
       }
     },
     "2026-11": {
-      "total": 2183,
-      "ai": 795,
+      "total": 2229,
+      "ai": 800,
       "automation": 0,
-      "merges": 1217,
+      "merges": 1226,
       "by_rule": {
-        "claude_trailer": 752,
+        "claude_trailer": 757,
         "codex_trailer": 42,
         "claude_generated": 1,
         "cursor": 1
       }
+    },
+    "2026-12": {
+      "total": 1,
+      "ai": 0,
+      "automation": 0,
+      "merges": 2,
+      "by_rule": {}
     }
   }
 }

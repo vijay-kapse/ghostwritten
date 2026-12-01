@@ -3,9 +3,9 @@
   "repo": "gofiber/fiber",
   "org": "gofiber",
   "language": "Go",
-  "stars": 40317,
+  "stars": 40379,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:04:50Z",
+  "scanned_at": "2026-12-01T21:41:01Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -229,12 +229,21 @@
       }
     },
     "2026-11": {
-      "total": 542,
-      "ai": 118,
-      "automation": 40,
-      "merges": 138,
+      "total": 562,
+      "ai": 132,
+      "automation": 43,
+      "merges": 143,
       "by_rule": {
-        "claude_trailer": 118
+        "claude_trailer": 132
+      }
+    },
+    "2026-12": {
+      "total": 9,
+      "ai": 7,
+      "automation": 0,
+      "merges": 3,
+      "by_rule": {
+        "claude_trailer": 7
       }
     }
   }

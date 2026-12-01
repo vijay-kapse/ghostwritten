@@ -3,9 +3,9 @@
   "repo": "bitwarden/server",
   "org": "bitwarden",
   "language": "C#",
-  "stars": 20714,
+  "stars": 20770,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:20:09Z",
+  "scanned_at": "2026-12-01T21:58:47Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -194,12 +194,21 @@
       }
     },
     "2026-11": {
-      "total": 149,
+      "total": 153,
       "ai": 3,
       "automation": 14,
       "merges": 0,
       "by_rule": {
         "claude_trailer": 3
+      }
+    },
+    "2026-12": {
+      "total": 10,
+      "ai": 1,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 1
       }
     }
   }

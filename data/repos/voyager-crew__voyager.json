@@ -3,9 +3,9 @@
   "repo": "voyager-crew/voyager",
   "org": "voyager-crew",
   "language": "TypeScript",
-  "stars": 20712,
+  "stars": 20785,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:20:10Z",
+  "scanned_at": "2026-12-01T21:58:48Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -140,14 +140,23 @@
       }
     },
     "2026-11": {
-      "total": 173,
-      "ai": 169,
+      "total": 174,
+      "ai": 170,
       "automation": 0,
       "merges": 5,
       "by_rule": {
         "claude_trailer": 168,
-        "codex_trailer": 3,
+        "codex_trailer": 4,
         "cursor": 2
+      }
+    },
+    "2026-12": {
+      "total": 6,
+      "ai": 6,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 6
       }
     }
   }

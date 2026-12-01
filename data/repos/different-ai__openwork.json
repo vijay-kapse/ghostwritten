@@ -3,9 +3,9 @@
   "repo": "different-ai/openwork",
   "org": "different-ai",
   "language": "TypeScript",
-  "stars": 24587,
+  "stars": 24643,
   "default_branch": "dev",
-  "scanned_at": "2026-11-30T14:15:29Z",
+  "scanned_at": "2026-12-01T21:53:34Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -106,7 +106,7 @@
       }
     },
     "2026-11": {
-      "total": 797,
+      "total": 810,
       "ai": 3,
       "automation": 22,
       "merges": 0,
@@ -114,6 +114,13 @@
         "cursor": 2,
         "claude_trailer": 1
       }
+    },
+    "2026-12": {
+      "total": 47,
+      "ai": 0,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {}
     }
   }
 }

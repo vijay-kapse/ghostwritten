@@ -3,9 +3,9 @@
   "repo": "pandas-dev/pandas",
   "org": "pandas-dev",
   "language": "Python",
-  "stars": 50614,
+  "stars": 50700,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T13:56:12Z",
+  "scanned_at": "2026-12-01T21:31:11Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -186,7 +186,7 @@
       }
     },
     "2026-11": {
-      "total": 273,
+      "total": 278,
       "ai": 205,
       "automation": 16,
       "merges": 0,
@@ -194,6 +194,13 @@
         "claude_trailer": 202,
         "cursor": 3
       }
+    },
+    "2026-12": {
+      "total": 6,
+      "ai": 0,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {}
     }
   }
 }

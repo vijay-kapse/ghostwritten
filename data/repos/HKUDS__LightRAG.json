@@ -3,9 +3,9 @@
   "repo": "HKUDS/LightRAG",
   "org": "HKUDS",
   "language": "Python",
-  "stars": 40844,
+  "stars": 40980,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:04:39Z",
+  "scanned_at": "2026-12-01T21:40:49Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -198,12 +198,21 @@
       }
     },
     "2026-11": {
-      "total": 913,
-      "ai": 694,
+      "total": 928,
+      "ai": 697,
       "automation": 40,
       "merges": 703,
       "by_rule": {
-        "claude_trailer": 694
+        "claude_trailer": 697
+      }
+    },
+    "2026-12": {
+      "total": 38,
+      "ai": 32,
+      "automation": 0,
+      "merges": 22,
+      "by_rule": {
+        "claude_trailer": 32
       }
     }
   }

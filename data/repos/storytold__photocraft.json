@@ -3,9 +3,9 @@
   "repo": "storytold/photocraft",
   "org": "storytold",
   "language": "Rust",
-  "stars": 81281,
+  "stars": 82492,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:10:00Z",
+  "scanned_at": "2026-12-01T21:47:35Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -17,7 +17,7 @@
       "by_rule": {}
     },
     "2026-10": {
-      "total": 6242,
+      "total": 6243,
       "ai": 3233,
       "automation": 1,
       "merges": 2830,
@@ -31,15 +31,25 @@
       }
     },
     "2026-11": {
-      "total": 4884,
-      "ai": 1365,
+      "total": 5109,
+      "ai": 1486,
       "automation": 1,
-      "merges": 3660,
+      "merges": 3843,
       "by_rule": {
-        "claude_trailer": 1362,
+        "claude_trailer": 1483,
         "claude_generated": 3,
         "codex_trailer": 2,
         "devin": 1
+      }
+    },
+    "2026-12": {
+      "total": 69,
+      "ai": 49,
+      "automation": 0,
+      "merges": 92,
+      "by_rule": {
+        "claude_trailer": 45,
+        "cursor": 4
       }
     }
   }

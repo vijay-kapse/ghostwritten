@@ -3,9 +3,9 @@
   "repo": "twentyhq/twenty",
   "org": "twentyhq",
   "language": "TypeScript",
-  "stars": 61409,
+  "stars": 61767,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T13:58:22Z",
+  "scanned_at": "2026-12-01T21:34:03Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -226,13 +226,22 @@
       }
     },
     "2026-11": {
-      "total": 1368,
-      "ai": 192,
-      "automation": 418,
+      "total": 1412,
+      "ai": 208,
+      "automation": 429,
       "merges": 0,
       "by_rule": {
-        "claude_generated": 175,
+        "claude_generated": 191,
         "claude_trailer": 21
+      }
+    },
+    "2026-12": {
+      "total": 63,
+      "ai": 20,
+      "automation": 13,
+      "merges": 0,
+      "by_rule": {
+        "claude_generated": 20
       }
     }
   }

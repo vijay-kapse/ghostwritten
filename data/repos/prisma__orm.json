@@ -3,9 +3,9 @@
   "repo": "prisma/orm",
   "org": "prisma",
   "language": "TypeScript",
-  "stars": 47713,
+  "stars": 47814,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:01:39Z",
+  "scanned_at": "2026-12-01T21:37:31Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -129,13 +129,22 @@
       }
     },
     "2026-11": {
-      "total": 210,
+      "total": 215,
       "ai": 158,
       "automation": 5,
       "merges": 0,
       "by_rule": {
         "claude_trailer": 155,
         "claude_generated": 113
+      }
+    },
+    "2026-12": {
+      "total": 11,
+      "ai": 1,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 1
       }
     }
   }

@@ -3,9 +3,9 @@
   "repo": "slopus/happy",
   "org": "slopus",
   "language": "Swift",
-  "stars": 24784,
+  "stars": 24932,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:15:24Z",
+  "scanned_at": "2026-12-01T21:53:29Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -168,7 +168,7 @@
       }
     },
     "2026-11": {
-      "total": 1276,
+      "total": 1277,
       "ai": 4,
       "automation": 1,
       "merges": 0,
@@ -176,6 +176,13 @@
         "claude_generated": 4,
         "claude_trailer": 4
       }
+    },
+    "2026-12": {
+      "total": 2,
+      "ai": 0,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {}
     }
   }
 }

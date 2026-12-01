@@ -3,9 +3,9 @@
   "repo": "labring/FastGPT",
   "org": "labring",
   "language": "TypeScript",
-  "stars": 30096,
+  "stars": 30129,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:11:19Z",
+  "scanned_at": "2026-12-01T21:48:58Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -203,13 +203,20 @@
       }
     },
     "2026-11": {
-      "total": 329,
+      "total": 333,
       "ai": 21,
       "automation": 6,
       "merges": 0,
       "by_rule": {
         "claude_trailer": 21
       }
+    },
+    "2026-12": {
+      "total": 29,
+      "ai": 0,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {}
     }
   }
 }

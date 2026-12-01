@@ -3,9 +3,9 @@
   "repo": "PipedreamHQ/pipedream",
   "org": "PipedreamHQ",
   "language": "JavaScript",
-  "stars": 11797,
+  "stars": 11805,
   "default_branch": "master",
-  "scanned_at": "2026-11-30T13:53:47Z",
+  "scanned_at": "2026-12-01T21:28:24Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -210,13 +210,22 @@
       }
     },
     "2026-11": {
-      "total": 56,
-      "ai": 29,
-      "automation": 5,
+      "total": 57,
+      "ai": 30,
+      "automation": 6,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 25,
+        "claude_trailer": 26,
         "cursor": 4
+      }
+    },
+    "2026-12": {
+      "total": 2,
+      "ai": 1,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 1
       }
     }
   }

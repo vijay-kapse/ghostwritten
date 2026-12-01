@@ -3,9 +3,9 @@
   "repo": "comet-ml/opik",
   "org": "comet-ml",
   "language": "Java",
-  "stars": 23496,
+  "stars": 23538,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:17:00Z",
+  "scanned_at": "2026-12-01T21:55:06Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -215,13 +215,22 @@
       }
     },
     "2026-11": {
-      "total": 323,
-      "ai": 192,
-      "automation": 65,
+      "total": 333,
+      "ai": 196,
+      "automation": 66,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 189,
+        "claude_trailer": 193,
         "copilot_trailer": 13
+      }
+    },
+    "2026-12": {
+      "total": 40,
+      "ai": 23,
+      "automation": 9,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 23
       }
     }
   }

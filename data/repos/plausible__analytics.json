@@ -3,9 +3,9 @@
   "repo": "plausible/analytics",
   "org": "plausible",
   "language": "Elixir",
-  "stars": 29926,
+  "stars": 29983,
   "default_branch": "master",
-  "scanned_at": "2026-11-30T14:11:29Z",
+  "scanned_at": "2026-12-01T21:49:07Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -174,13 +174,20 @@
       }
     },
     "2026-11": {
-      "total": 81,
+      "total": 82,
       "ai": 1,
       "automation": 3,
       "merges": 0,
       "by_rule": {
         "cursor": 1
       }
+    },
+    "2026-12": {
+      "total": 7,
+      "ai": 0,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {}
     }
   }
 }

@@ -3,9 +3,9 @@
   "repo": "andrewyng/openworker",
   "org": "andrewyng",
   "language": "Python",
-  "stars": 19568,
+  "stars": 19757,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:22:08Z",
+  "scanned_at": "2026-12-01T22:01:04Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -48,10 +48,17 @@
       }
     },
     "2026-11": {
-      "total": 221,
+      "total": 222,
       "ai": 0,
       "automation": 0,
       "merges": 67,
+      "by_rule": {}
+    },
+    "2026-12": {
+      "total": 1,
+      "ai": 0,
+      "automation": 0,
+      "merges": 3,
       "by_rule": {}
     }
   }

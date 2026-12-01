@@ -2,10 +2,10 @@
   "schema": 1,
   "repo": "markmead/hyperui",
   "org": "markmead",
-  "language": "Astro",
-  "stars": 12288,
+  "language": "TypeScript",
+  "stars": 12289,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T13:52:19Z",
+  "scanned_at": "2026-12-01T21:26:48Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -176,6 +176,15 @@
       "merges": 0,
       "by_rule": {
         "claude_trailer": 105
+      }
+    },
+    "2026-12": {
+      "total": 3,
+      "ai": 2,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 2
       }
     }
   }

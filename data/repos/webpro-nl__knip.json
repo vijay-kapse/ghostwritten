@@ -3,9 +3,9 @@
   "repo": "webpro-nl/knip",
   "org": "webpro-nl",
   "language": "TypeScript",
-  "stars": 12717,
+  "stars": 12759,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T13:51:33Z",
+  "scanned_at": "2026-12-01T21:25:51Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -178,7 +178,7 @@
       }
     },
     "2026-11": {
-      "total": 283,
+      "total": 286,
       "ai": 8,
       "automation": 1,
       "merges": 0,
@@ -186,6 +186,13 @@
         "claude_trailer": 7,
         "copilot_trailer": 1
       }
+    },
+    "2026-12": {
+      "total": 28,
+      "ai": 0,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {}
     }
   }
 }

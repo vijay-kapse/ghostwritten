@@ -3,9 +3,9 @@
   "repo": "every-app/open-seo",
   "org": "every-app",
   "language": "TypeScript",
-  "stars": 28777,
+  "stars": 29421,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:14:09Z",
+  "scanned_at": "2026-12-01T21:52:07Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -91,13 +91,20 @@
       }
     },
     "2026-11": {
-      "total": 230,
+      "total": 242,
       "ai": 16,
       "automation": 9,
       "merges": 0,
       "by_rule": {
         "claude_trailer": 16
       }
+    },
+    "2026-12": {
+      "total": 8,
+      "ai": 0,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {}
     }
   }
 }

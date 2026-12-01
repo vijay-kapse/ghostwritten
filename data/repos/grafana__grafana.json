@@ -2,10 +2,10 @@
   "schema": 1,
   "repo": "grafana/grafana",
   "org": "grafana",
-  "language": "TypeScript",
-  "stars": 78083,
+  "language": "Go",
+  "stars": 78385,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:09:43Z",
+  "scanned_at": "2026-12-01T21:47:15Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -231,14 +231,25 @@
       }
     },
     "2026-11": {
-      "total": 1359,
-      "ai": 311,
-      "automation": 142,
+      "total": 1389,
+      "ai": 317,
+      "automation": 148,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 244,
-        "cursor": 66,
+        "claude_trailer": 247,
+        "cursor": 70,
         "copilot_trailer": 6
+      }
+    },
+    "2026-12": {
+      "total": 61,
+      "ai": 15,
+      "automation": 18,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 10,
+        "cursor": 5,
+        "copilot_trailer": 1
       }
     }
   }

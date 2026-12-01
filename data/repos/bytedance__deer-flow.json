@@ -3,9 +3,9 @@
   "repo": "bytedance/deer-flow",
   "org": "bytedance",
   "language": "Python",
-  "stars": 85741,
+  "stars": 86041,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:07:39Z",
+  "scanned_at": "2026-12-01T21:44:24Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -199,7 +199,7 @@
       }
     },
     "2026-11": {
-      "total": 504,
+      "total": 506,
       "ai": 34,
       "automation": 8,
       "merges": 0,
@@ -207,6 +207,13 @@
         "claude_trailer": 29,
         "copilot_trailer": 5
       }
+    },
+    "2026-12": {
+      "total": 10,
+      "ai": 0,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {}
     }
   }
 }

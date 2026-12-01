@@ -3,9 +3,9 @@
   "repo": "halo-dev/halo",
   "org": "halo-dev",
   "language": "Java",
-  "stars": 40387,
+  "stars": 40458,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:04:49Z",
+  "scanned_at": "2026-12-01T21:41:00Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -185,13 +185,20 @@
       }
     },
     "2026-11": {
-      "total": 151,
+      "total": 152,
       "ai": 1,
       "automation": 3,
       "merges": 5,
       "by_rule": {
         "cursor": 1
       }
+    },
+    "2026-12": {
+      "total": 7,
+      "ai": 0,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {}
     }
   }
 }

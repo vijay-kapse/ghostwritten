@@ -3,9 +3,9 @@
   "repo": "ArchiveBox/ArchiveBox",
   "org": "ArchiveBox",
   "language": "Python",
-  "stars": 29088,
+  "stars": 29136,
   "default_branch": "dev",
-  "scanned_at": "2026-11-30T14:11:54Z",
+  "scanned_at": "2026-12-01T21:49:39Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -131,10 +131,17 @@
       }
     },
     "2026-11": {
-      "total": 1719,
+      "total": 1783,
       "ai": 0,
       "automation": 2,
-      "merges": 184,
+      "merges": 198,
+      "by_rule": {}
+    },
+    "2026-12": {
+      "total": 68,
+      "ai": 0,
+      "automation": 0,
+      "merges": 21,
       "by_rule": {}
     }
   }

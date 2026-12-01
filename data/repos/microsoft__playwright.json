@@ -3,9 +3,9 @@
   "repo": "microsoft/playwright",
   "org": "microsoft",
   "language": "TypeScript",
-  "stars": 100963,
+  "stars": 101522,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:03:26Z",
+  "scanned_at": "2026-12-01T21:39:27Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -209,9 +209,16 @@
       }
     },
     "2026-11": {
-      "total": 117,
+      "total": 121,
       "ai": 0,
       "automation": 120,
+      "merges": 0,
+      "by_rule": {}
+    },
+    "2026-12": {
+      "total": 1,
+      "ai": 0,
+      "automation": 7,
       "merges": 0,
       "by_rule": {}
     }

@@ -3,9 +3,9 @@
   "repo": "sharkdp/bat",
   "org": "sharkdp",
   "language": "Rust",
-  "stars": 61402,
+  "stars": 61667,
   "default_branch": "master",
-  "scanned_at": "2026-11-30T13:58:10Z",
+  "scanned_at": "2026-12-01T21:33:52Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -179,14 +179,21 @@
       }
     },
     "2026-11": {
-      "total": 71,
+      "total": 77,
       "ai": 5,
       "automation": 1,
-      "merges": 87,
+      "merges": 90,
       "by_rule": {
         "copilot_trailer": 3,
         "claude_trailer": 2
       }
+    },
+    "2026-12": {
+      "total": 4,
+      "ai": 0,
+      "automation": 0,
+      "merges": 4,
+      "by_rule": {}
     }
   }
 }

@@ -3,9 +3,9 @@
   "repo": "dataease/dataease",
   "org": "dataease",
   "language": "Java",
-  "stars": 24736,
+  "stars": 24760,
   "default_branch": "dev-v3",
-  "scanned_at": "2026-11-30T14:15:15Z",
+  "scanned_at": "2026-12-01T21:53:20Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -186,6 +186,16 @@
       "by_rule": {
         "claude_trailer": 84,
         "copilot_trailer": 1
+      }
+    },
+    "2026-12": {
+      "total": 44,
+      "ai": 10,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
+        "copilot_trailer": 6,
+        "claude_trailer": 4
       }
     }
   }

@@ -3,9 +3,9 @@
   "repo": "toeverything/AFFiNE",
   "org": "toeverything",
   "language": "TypeScript",
-  "stars": 77718,
+  "stars": 81238,
   "default_branch": "canary",
-  "scanned_at": "2026-11-30T14:10:08Z",
+  "scanned_at": "2026-12-01T21:47:42Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -168,7 +168,7 @@
       "by_rule": {}
     },
     "2026-11": {
-      "total": 107,
+      "total": 108,
       "ai": 2,
       "automation": 1,
       "merges": 0,
@@ -176,6 +176,13 @@
         "claude_generated": 1,
         "copilot_trailer": 1
       }
+    },
+    "2026-12": {
+      "total": 2,
+      "ai": 0,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {}
     }
   }
 }

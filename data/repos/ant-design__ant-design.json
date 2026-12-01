@@ -3,9 +3,9 @@
   "repo": "ant-design/ant-design",
   "org": "ant-design",
   "language": "TypeScript",
-  "stars": 100363,
+  "stars": 100449,
   "default_branch": "master",
-  "scanned_at": "2026-11-30T14:02:41Z",
+  "scanned_at": "2026-12-01T21:38:41Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -237,7 +237,7 @@
       }
     },
     "2026-11": {
-      "total": 132,
+      "total": 133,
       "ai": 7,
       "automation": 18,
       "merges": 2,
@@ -245,6 +245,13 @@
         "claude_trailer": 5,
         "copilot_trailer": 2
       }
+    },
+    "2026-12": {
+      "total": 4,
+      "ai": 0,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {}
     }
   }
 }

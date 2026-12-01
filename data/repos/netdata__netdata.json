@@ -3,9 +3,9 @@
   "repo": "netdata/netdata",
   "org": "netdata",
   "language": "Go",
-  "stars": 81607,
+  "stars": 81732,
   "default_branch": "master",
-  "scanned_at": "2026-11-30T14:08:28Z",
+  "scanned_at": "2026-12-01T21:45:27Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -227,13 +227,20 @@
       }
     },
     "2026-11": {
-      "total": 415,
+      "total": 424,
       "ai": 2,
       "automation": 58,
       "merges": 0,
       "by_rule": {
         "claude_trailer": 2
       }
+    },
+    "2026-12": {
+      "total": 12,
+      "ai": 0,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {}
     }
   }
 }

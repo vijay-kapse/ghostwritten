@@ -3,9 +3,9 @@
   "repo": "tensorflow/tensorflow",
   "org": "tensorflow",
   "language": "C++",
-  "stars": 201709,
+  "stars": 201927,
   "default_branch": "master",
-  "scanned_at": "2026-11-30T13:57:22Z",
+  "scanned_at": "2026-12-01T21:32:49Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -181,13 +181,20 @@
       }
     },
     "2026-11": {
-      "total": 1680,
+      "total": 1722,
       "ai": 3,
-      "automation": 4,
+      "automation": 5,
       "merges": 106,
       "by_rule": {
         "gemini": 3
       }
+    },
+    "2026-12": {
+      "total": 66,
+      "ai": 0,
+      "automation": 1,
+      "merges": 0,
+      "by_rule": {}
     }
   }
 }

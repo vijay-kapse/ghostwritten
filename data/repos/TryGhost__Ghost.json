@@ -3,9 +3,9 @@
   "repo": "TryGhost/Ghost",
   "org": "TryGhost",
   "language": "TypeScript",
-  "stars": 55894,
+  "stars": 55967,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T13:58:47Z",
+  "scanned_at": "2026-12-01T21:34:37Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -195,14 +195,24 @@
       }
     },
     "2026-11": {
-      "total": 795,
-      "ai": 12,
-      "automation": 75,
+      "total": 835,
+      "ai": 13,
+      "automation": 76,
       "merges": 2,
       "by_rule": {
-        "amp_factory": 8,
+        "amp_factory": 9,
         "claude_trailer": 4,
         "claude_generated": 1
+      }
+    },
+    "2026-12": {
+      "total": 67,
+      "ai": 2,
+      "automation": 2,
+      "merges": 0,
+      "by_rule": {
+        "amp_factory": 1,
+        "claude_trailer": 1
       }
     }
   }

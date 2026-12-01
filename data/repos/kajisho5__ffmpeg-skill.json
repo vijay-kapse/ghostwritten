@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "repo": "kajisho5/ffmpeg-skill",
+  "org": "kajisho5",
+  "language": "Python",
+  "stars": 13347,
+  "default_branch": "main",
+  "scanned_at": "2026-12-01T21:22:16Z",
+  "window_start": "2025-01-01",
+  "complete": true,
+  "months": {
+    "2026-09": {
+      "total": 248,
+      "ai": 230,
+      "automation": 87,
+      "merges": 4,
+      "by_rule": {
+        "claude_trailer": 229,
+        "other_bot_agent": 53,
+        "openhands": 1
+      }
+    },
+    "2026-10": {
+      "total": 72,
+      "ai": 67,
+      "automation": 60,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 62,
+        "cursor": 5
+      }
+    },
+    "2026-11": {
+      "total": 395,
+      "ai": 297,
+      "automation": 159,
+      "merges": 67,
+      "by_rule": {
+        "claude_trailer": 297
+      }
+    },
+    "2026-12": {
+      "total": 4,
+      "ai": 4,
+      "automation": 4,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 4
+      }
+    }
+  }
+}

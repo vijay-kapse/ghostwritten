@@ -3,9 +3,9 @@
   "repo": "matomo-org/matomo",
   "org": "matomo-org",
   "language": "PHP",
-  "stars": 22050,
+  "stars": 22081,
   "default_branch": "6.x-dev",
-  "scanned_at": "2026-11-30T14:18:31Z",
+  "scanned_at": "2026-12-01T21:56:41Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -178,12 +178,21 @@
       }
     },
     "2026-11": {
-      "total": 117,
+      "total": 119,
       "ai": 10,
-      "automation": 14,
+      "automation": 15,
       "merges": 0,
       "by_rule": {
         "claude_trailer": 10
+      }
+    },
+    "2026-12": {
+      "total": 12,
+      "ai": 1,
+      "automation": 1,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 1
       }
     }
   }

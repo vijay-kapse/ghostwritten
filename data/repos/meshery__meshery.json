@@ -3,9 +3,9 @@
   "repo": "meshery/meshery",
   "org": "meshery",
   "language": "Go",
-  "stars": 12310,
+  "stars": 12391,
   "default_branch": "master",
-  "scanned_at": "2026-11-30T13:52:56Z",
+  "scanned_at": "2026-12-01T21:27:27Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -222,14 +222,24 @@
       }
     },
     "2026-11": {
-      "total": 1856,
-      "ai": 40,
+      "total": 1894,
+      "ai": 41,
       "automation": 0,
-      "merges": 1943,
+      "merges": 1985,
       "by_rule": {
-        "claude_trailer": 22,
+        "claude_trailer": 23,
         "copilot_trailer": 17,
         "copilot_author": 1
+      }
+    },
+    "2026-12": {
+      "total": 67,
+      "ai": 6,
+      "automation": 0,
+      "merges": 44,
+      "by_rule": {
+        "claude_trailer": 3,
+        "copilot_trailer": 3
       }
     }
   }

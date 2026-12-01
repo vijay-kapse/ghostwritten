@@ -3,9 +3,9 @@
   "repo": "THU-MAIC/OpenMAIC",
   "org": "THU-MAIC",
   "language": "TypeScript",
-  "stars": 44356,
+  "stars": 45375,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:02:47Z",
+  "scanned_at": "2026-12-01T21:38:46Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -98,6 +98,16 @@
       "by_rule": {
         "claude_trailer": 46,
         "claude_generated": 9
+      }
+    },
+    "2026-12": {
+      "total": 3,
+      "ai": 2,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
+        "claude_generated": 2,
+        "claude_trailer": 2
       }
     }
   }

@@ -3,9 +3,9 @@
   "repo": "microsoft/vcpkg",
   "org": "microsoft",
   "language": "CMake",
-  "stars": 27634,
+  "stars": 27665,
   "default_branch": "master",
-  "scanned_at": "2026-11-30T14:12:54Z",
+  "scanned_at": "2026-12-01T21:50:45Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -194,14 +194,23 @@
       }
     },
     "2026-11": {
-      "total": 427,
-      "ai": 110,
+      "total": 449,
+      "ai": 115,
       "automation": 6,
       "merges": 0,
       "by_rule": {
-        "copilot_trailer": 99,
-        "claude_trailer": 11,
+        "copilot_trailer": 103,
+        "claude_trailer": 12,
         "cursor": 1
+      }
+    },
+    "2026-12": {
+      "total": 21,
+      "ai": 4,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
+        "copilot_trailer": 4
       }
     }
   }

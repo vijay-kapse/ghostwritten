@@ -3,9 +3,9 @@
   "repo": "FFmpeg/FFmpeg",
   "org": "FFmpeg",
   "language": "C",
-  "stars": 68038,
+  "stars": 68649,
   "default_branch": "master",
-  "scanned_at": "2026-11-30T14:10:44Z",
+  "scanned_at": "2026-12-01T21:48:17Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -173,12 +173,21 @@
       }
     },
     "2026-11": {
-      "total": 1146,
+      "total": 1153,
       "ai": 118,
       "automation": 0,
       "merges": 0,
       "by_rule": {
         "claude_trailer": 118
+      }
+    },
+    "2026-12": {
+      "total": 17,
+      "ai": 6,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 6
       }
     }
   }

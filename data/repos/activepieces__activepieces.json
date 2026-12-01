@@ -3,9 +3,9 @@
   "repo": "activepieces/activepieces",
   "org": "activepieces",
   "language": "TypeScript",
-  "stars": 25699,
+  "stars": 25826,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:14:42Z",
+  "scanned_at": "2026-12-01T21:52:46Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -205,12 +205,21 @@
       }
     },
     "2026-11": {
-      "total": 487,
-      "ai": 168,
+      "total": 500,
+      "ai": 169,
       "automation": 9,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 168
+        "claude_trailer": 169
+      }
+    },
+    "2026-12": {
+      "total": 34,
+      "ai": 6,
+      "automation": 1,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 6
       }
     }
   }

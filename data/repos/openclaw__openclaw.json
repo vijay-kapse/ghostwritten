@@ -3,22 +3,33 @@
   "repo": "openclaw/openclaw",
   "org": "openclaw",
   "language": "TypeScript",
-  "stars": 395144,
+  "stars": 395526,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T13:56:31Z",
-  "window_start": "2026-09-04",
+  "scanned_at": "2026-12-01T21:31:45Z",
+  "window_start": "2026-08-31",
   "complete": false,
   "months": {
+    "2026-08": {
+      "total": 498,
+      "ai": 4,
+      "automation": 5,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 2,
+        "cursor": 2
+      }
+    },
     "2026-09": {
-      "total": 15021,
-      "ai": 35,
-      "automation": 298,
+      "total": 16884,
+      "ai": 66,
+      "automation": 332,
       "merges": 1,
       "by_rule": {
-        "claude_trailer": 21,
-        "copilot_trailer": 7,
-        "cursor": 5,
-        "amp_factory": 2
+        "claude_trailer": 47,
+        "copilot_trailer": 8,
+        "cursor": 8,
+        "amp_factory": 2,
+        "codex_trailer": 1
       }
     },
     "2026-10": {
@@ -34,17 +45,24 @@
       }
     },
     "2026-11": {
-      "total": 10987,
-      "ai": 77,
-      "automation": 357,
+      "total": 11242,
+      "ai": 78,
+      "automation": 363,
       "merges": 1,
       "by_rule": {
-        "claude_trailer": 59,
+        "claude_trailer": 60,
         "claude_generated": 12,
         "copilot_trailer": 7,
         "codex_trailer": 5,
         "cursor": 4
       }
+    },
+    "2026-12": {
+      "total": 285,
+      "ai": 0,
+      "automation": 13,
+      "merges": 0,
+      "by_rule": {}
     }
   }
 }

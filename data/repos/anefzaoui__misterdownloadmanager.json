@@ -3,9 +3,9 @@
   "repo": "anefzaoui/misterdownloadmanager",
   "org": "anefzaoui",
   "language": "Rust",
-  "stars": 17652,
+  "stars": 20326,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:16:04Z",
+  "scanned_at": "2026-12-01T21:54:03Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -19,14 +19,23 @@
       }
     },
     "2026-11": {
-      "total": 843,
-      "ai": 576,
+      "total": 844,
+      "ai": 577,
       "automation": 12,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 576,
+        "claude_trailer": 577,
         "codex_trailer": 1,
         "devin": 1
+      }
+    },
+    "2026-12": {
+      "total": 6,
+      "ai": 6,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 6
       }
     }
   }

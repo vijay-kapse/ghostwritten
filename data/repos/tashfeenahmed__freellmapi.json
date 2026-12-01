@@ -3,9 +3,9 @@
   "repo": "tashfeenahmed/freellmapi",
   "org": "tashfeenahmed",
   "language": "TypeScript",
-  "stars": 57633,
+  "stars": 61057,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:02:03Z",
+  "scanned_at": "2026-12-01T21:37:58Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -72,13 +72,22 @@
       }
     },
     "2026-11": {
-      "total": 171,
-      "ai": 95,
+      "total": 182,
+      "ai": 105,
       "automation": 1,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 93,
+        "claude_trailer": 103,
         "copilot_trailer": 2
+      }
+    },
+    "2026-12": {
+      "total": 10,
+      "ai": 9,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 9
       }
     }
   }

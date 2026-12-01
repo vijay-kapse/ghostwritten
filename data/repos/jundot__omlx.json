@@ -3,9 +3,9 @@
   "repo": "jundot/omlx",
   "org": "jundot",
   "language": "Python",
-  "stars": 23902,
+  "stars": 24147,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:16:53Z",
+  "scanned_at": "2026-12-01T21:54:56Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -111,6 +111,15 @@
       "by_rule": {
         "claude_trailer": 59,
         "copilot_trailer": 1
+      }
+    },
+    "2026-12": {
+      "total": 11,
+      "ai": 6,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 6
       }
     }
   }

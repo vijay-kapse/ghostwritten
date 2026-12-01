@@ -3,9 +3,9 @@
   "repo": "manaflow-ai/cmux",
   "org": "manaflow-ai",
   "language": "Swift",
-  "stars": 28941,
+  "stars": 29050,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:12:11Z",
+  "scanned_at": "2026-12-01T21:49:58Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -114,14 +114,23 @@
       }
     },
     "2026-11": {
-      "total": 1020,
-      "ai": 867,
+      "total": 1038,
+      "ai": 885,
       "automation": 0,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 840,
-        "codex_trailer": 35,
+        "claude_trailer": 858,
+        "codex_trailer": 36,
         "claude_generated": 1
+      }
+    },
+    "2026-12": {
+      "total": 39,
+      "ai": 38,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 38
       }
     }
   }

@@ -3,9 +3,9 @@
   "repo": "RSSNext/Folo",
   "org": "RSSNext",
   "language": "TypeScript",
-  "stars": 39351,
+  "stars": 39400,
   "default_branch": "dev",
-  "scanned_at": "2026-11-30T14:05:09Z",
+  "scanned_at": "2026-12-01T21:41:33Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -188,12 +188,21 @@
       }
     },
     "2026-11": {
-      "total": 27,
-      "ai": 16,
+      "total": 32,
+      "ai": 20,
       "automation": 0,
       "merges": 8,
       "by_rule": {
-        "claude_trailer": 16
+        "claude_trailer": 20
+      }
+    },
+    "2026-12": {
+      "total": 1,
+      "ai": 1,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 1
       }
     }
   }

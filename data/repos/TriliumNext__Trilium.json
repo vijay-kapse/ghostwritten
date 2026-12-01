@@ -3,9 +3,9 @@
   "repo": "TriliumNext/Trilium",
   "org": "TriliumNext",
   "language": "TypeScript",
-  "stars": 39071,
+  "stars": 39223,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:05:26Z",
+  "scanned_at": "2026-12-01T21:41:50Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -206,13 +206,20 @@
       }
     },
     "2026-11": {
-      "total": 1421,
+      "total": 1520,
       "ai": 1,
       "automation": 226,
-      "merges": 317,
+      "merges": 322,
       "by_rule": {
         "claude_trailer": 1
       }
+    },
+    "2026-12": {
+      "total": 104,
+      "ai": 0,
+      "automation": 2,
+      "merges": 7,
+      "by_rule": {}
     }
   }
 }

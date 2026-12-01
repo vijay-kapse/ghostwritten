@@ -3,9 +3,9 @@
   "repo": "mastra-ai/mastra",
   "org": "mastra-ai",
   "language": "TypeScript",
-  "stars": 29784,
+  "stars": 29945,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:11:41Z",
+  "scanned_at": "2026-12-01T21:49:23Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -253,15 +253,26 @@
       }
     },
     "2026-11": {
-      "total": 1176,
-      "ai": 102,
-      "automation": 590,
+      "total": 1219,
+      "ai": 105,
+      "automation": 607,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 87,
-        "claude_generated": 60,
+        "claude_trailer": 90,
+        "claude_generated": 63,
         "devin": 6,
         "cursor": 4
+      }
+    },
+    "2026-12": {
+      "total": 58,
+      "ai": 3,
+      "automation": 41,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 2,
+        "claude_generated": 1,
+        "cursor": 1
       }
     }
   }

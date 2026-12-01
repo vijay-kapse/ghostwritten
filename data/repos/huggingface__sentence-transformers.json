@@ -3,9 +3,9 @@
   "repo": "huggingface/sentence-transformers",
   "org": "huggingface",
   "language": "Python",
-  "stars": 19304,
+  "stars": 19321,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:21:41Z",
+  "scanned_at": "2026-12-01T22:00:35Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -197,13 +197,23 @@
       }
     },
     "2026-11": {
-      "total": 95,
+      "total": 98,
       "ai": 8,
       "automation": 3,
       "merges": 0,
       "by_rule": {
         "claude_trailer": 7,
         "cursor": 1
+      }
+    },
+    "2026-12": {
+      "total": 7,
+      "ai": 2,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 1,
+        "codex_trailer": 1
       }
     }
   }

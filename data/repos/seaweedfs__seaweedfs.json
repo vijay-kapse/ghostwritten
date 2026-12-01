@@ -3,9 +3,9 @@
   "repo": "seaweedfs/seaweedfs",
   "org": "seaweedfs",
   "language": "Go",
-  "stars": 36228,
+  "stars": 36355,
   "default_branch": "master",
-  "scanned_at": "2026-11-30T14:06:46Z",
+  "scanned_at": "2026-12-01T21:43:27Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -229,14 +229,23 @@
       }
     },
     "2026-11": {
-      "total": 588,
-      "ai": 531,
-      "automation": 64,
+      "total": 634,
+      "ai": 570,
+      "automation": 72,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 530,
+        "claude_trailer": 569,
         "copilot_trailer": 2,
         "copilot_author": 1
+      }
+    },
+    "2026-12": {
+      "total": 39,
+      "ai": 35,
+      "automation": 1,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 35
       }
     }
   }

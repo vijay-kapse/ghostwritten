@@ -3,9 +3,9 @@
   "repo": "github/spec-kit",
   "org": "github",
   "language": "Python",
-  "stars": 151236,
+  "stars": 153330,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T13:57:36Z",
+  "scanned_at": "2026-12-01T21:33:08Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -162,14 +162,24 @@
       }
     },
     "2026-11": {
-      "total": 150,
-      "ai": 66,
-      "automation": 56,
+      "total": 155,
+      "ai": 69,
+      "automation": 61,
       "merges": 0,
       "by_rule": {
-        "copilot_trailer": 55,
+        "copilot_trailer": 58,
         "claude_trailer": 12,
         "copilot_author": 3
+      }
+    },
+    "2026-12": {
+      "total": 16,
+      "ai": 2,
+      "automation": 3,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 1,
+        "copilot_trailer": 1
       }
     }
   }

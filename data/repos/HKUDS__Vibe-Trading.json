@@ -3,9 +3,9 @@
   "repo": "HKUDS/Vibe-Trading",
   "org": "HKUDS",
   "language": "Python",
-  "stars": 38764,
+  "stars": 39437,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:06:10Z",
+  "scanned_at": "2026-12-01T21:42:43Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -79,14 +79,21 @@
       }
     },
     "2026-11": {
-      "total": 564,
-      "ai": 80,
+      "total": 598,
+      "ai": 81,
       "automation": 0,
-      "merges": 157,
+      "merges": 161,
       "by_rule": {
-        "claude_trailer": 69,
+        "claude_trailer": 70,
         "codex_trailer": 11
       }
+    },
+    "2026-12": {
+      "total": 13,
+      "ai": 0,
+      "automation": 0,
+      "merges": 25,
+      "by_rule": {}
     }
   }
 }

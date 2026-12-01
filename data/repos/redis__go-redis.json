@@ -3,9 +3,9 @@
   "repo": "redis/go-redis",
   "org": "redis",
   "language": "Go",
-  "stars": 22289,
+  "stars": 22294,
   "default_branch": "master",
-  "scanned_at": "2026-11-30T14:17:47Z",
+  "scanned_at": "2026-12-01T21:55:59Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -204,6 +204,13 @@
         "claude_trailer": 1,
         "copilot_trailer": 1
       }
+    },
+    "2026-12": {
+      "total": 10,
+      "ai": 0,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {}
     }
   }
 }

@@ -3,9 +3,9 @@
   "repo": "withastro/astro",
   "org": "withastro",
   "language": "TypeScript",
-  "stars": 64169,
+  "stars": 64392,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T13:57:57Z",
+  "scanned_at": "2026-12-01T21:33:35Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -195,7 +195,7 @@
       }
     },
     "2026-11": {
-      "total": 76,
+      "total": 77,
       "ai": 5,
       "automation": 59,
       "merges": 0,
@@ -203,6 +203,13 @@
         "claude_trailer": 5,
         "cursor": 1
       }
+    },
+    "2026-12": {
+      "total": 7,
+      "ai": 0,
+      "automation": 9,
+      "merges": 0,
+      "by_rule": {}
     }
   }
 }

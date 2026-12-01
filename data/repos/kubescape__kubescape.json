@@ -3,9 +3,9 @@
   "repo": "kubescape/kubescape",
   "org": "kubescape",
   "language": "Go",
-  "stars": 11976,
+  "stars": 12021,
   "default_branch": "master",
-  "scanned_at": "2026-11-30T13:53:35Z",
+  "scanned_at": "2026-12-01T21:28:10Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -189,14 +189,21 @@
       }
     },
     "2026-11": {
-      "total": 794,
-      "ai": 67,
-      "automation": 36,
+      "total": 805,
+      "ai": 68,
+      "automation": 42,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 61,
+        "claude_trailer": 62,
         "copilot_trailer": 6
       }
+    },
+    "2026-12": {
+      "total": 35,
+      "ai": 0,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {}
     }
   }
 }

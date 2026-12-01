@@ -3,9 +3,9 @@
   "repo": "jina-ai/reader",
   "org": "jina-ai",
   "language": "TypeScript",
-  "stars": 12278,
+  "stars": 12297,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T13:52:27Z",
+  "scanned_at": "2026-12-01T21:26:56Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -59,6 +59,15 @@
       "automation": 0,
       "merges": 0,
       "by_rule": {}
+    },
+    "2026-12": {
+      "total": 1,
+      "ai": 1,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 1
+      }
     }
   }
 }

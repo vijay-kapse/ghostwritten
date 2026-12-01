@@ -3,9 +3,9 @@
   "repo": "go-gitea/gitea",
   "org": "go-gitea",
   "language": "Go",
-  "stars": 59237,
+  "stars": 59402,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T13:58:28Z",
+  "scanned_at": "2026-12-01T21:34:09Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -210,13 +210,22 @@
       }
     },
     "2026-11": {
-      "total": 239,
+      "total": 242,
       "ai": 9,
       "automation": 0,
       "merges": 0,
       "by_rule": {
         "claude_trailer": 5,
         "copilot_trailer": 5
+      }
+    },
+    "2026-12": {
+      "total": 4,
+      "ai": 1,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 1
       }
     }
   }

@@ -3,9 +3,9 @@
   "repo": "paperclipai/paperclip",
   "org": "paperclipai",
   "language": "TypeScript",
-  "stars": 116586,
+  "stars": 118692,
   "default_branch": "master",
-  "scanned_at": "2026-11-30T14:01:36Z",
+  "scanned_at": "2026-12-01T21:37:28Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -106,14 +106,24 @@
       }
     },
     "2026-11": {
-      "total": 2570,
-      "ai": 1734,
+      "total": 2598,
+      "ai": 1744,
       "automation": 54,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 1719,
-        "claude_generated": 1666,
+        "claude_trailer": 1729,
+        "claude_generated": 1675,
         "codex_trailer": 7
+      }
+    },
+    "2026-12": {
+      "total": 42,
+      "ai": 20,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 20,
+        "claude_generated": 19
       }
     }
   }

@@ -3,9 +3,9 @@
   "repo": "siderolabs/talos",
   "org": "siderolabs",
   "language": "Go",
-  "stars": 11587,
+  "stars": 11620,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T13:54:55Z",
+  "scanned_at": "2026-12-01T21:29:41Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -170,7 +170,14 @@
       "by_rule": {}
     },
     "2026-11": {
-      "total": 233,
+      "total": 242,
+      "ai": 0,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {}
+    },
+    "2026-12": {
+      "total": 9,
       "ai": 0,
       "automation": 0,
       "merges": 0,

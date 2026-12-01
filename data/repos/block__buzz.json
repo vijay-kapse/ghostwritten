@@ -3,9 +3,9 @@
   "repo": "block/buzz",
   "org": "block",
   "language": "Rust",
-  "stars": 37720,
+  "stars": 37862,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:06:31Z",
+  "scanned_at": "2026-12-01T21:43:07Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -97,14 +97,24 @@
       }
     },
     "2026-11": {
-      "total": 570,
-      "ai": 311,
+      "total": 591,
+      "ai": 323,
       "automation": 0,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 276,
-        "claude_generated": 272,
-        "codex_trailer": 9
+        "claude_trailer": 286,
+        "claude_generated": 282,
+        "codex_trailer": 10
+      }
+    },
+    "2026-12": {
+      "total": 18,
+      "ai": 6,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
+        "claude_generated": 6,
+        "claude_trailer": 6
       }
     }
   }

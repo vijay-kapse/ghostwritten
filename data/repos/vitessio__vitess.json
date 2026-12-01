@@ -3,9 +3,9 @@
   "repo": "vitessio/vitess",
   "org": "vitessio",
   "language": "Go",
-  "stars": 21431,
+  "stars": 21442,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:19:08Z",
+  "scanned_at": "2026-12-01T21:57:20Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -207,14 +207,23 @@
       }
     },
     "2026-11": {
-      "total": 72,
-      "ai": 21,
+      "total": 73,
+      "ai": 22,
       "automation": 13,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 18,
+        "claude_trailer": 19,
         "cursor": 2,
         "copilot_trailer": 1
+      }
+    },
+    "2026-12": {
+      "total": 5,
+      "ai": 3,
+      "automation": 1,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 3
       }
     }
   }

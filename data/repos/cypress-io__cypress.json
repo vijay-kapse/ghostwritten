@@ -3,9 +3,9 @@
   "repo": "cypress-io/cypress",
   "org": "cypress-io",
   "language": "TypeScript",
-  "stars": 51043,
+  "stars": 51062,
   "default_branch": "develop",
-  "scanned_at": "2026-11-30T13:59:59Z",
+  "scanned_at": "2026-12-01T21:35:46Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -197,13 +197,22 @@
       }
     },
     "2026-11": {
-      "total": 275,
-      "ai": 265,
+      "total": 283,
+      "ai": 273,
       "automation": 19,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 263,
+        "claude_trailer": 271,
         "cursor": 3
+      }
+    },
+    "2026-12": {
+      "total": 12,
+      "ai": 11,
+      "automation": 1,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 11
       }
     }
   }

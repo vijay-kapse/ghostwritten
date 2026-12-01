@@ -3,9 +3,9 @@
   "repo": "OpenAPITools/openapi-generator",
   "org": "OpenAPITools",
   "language": "Java",
-  "stars": 26870,
+  "stars": 26890,
   "default_branch": "master",
-  "scanned_at": "2026-11-30T14:13:22Z",
+  "scanned_at": "2026-12-01T21:51:15Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -206,6 +206,17 @@
         "copilot_trailer": 6,
         "codex_trailer": 1,
         "cursor": 1
+      }
+    },
+    "2026-12": {
+      "total": 12,
+      "ai": 6,
+      "automation": 4,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 5,
+        "devin": 5,
+        "copilot_trailer": 1
       }
     }
   }

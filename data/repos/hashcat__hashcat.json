@@ -3,9 +3,9 @@
   "repo": "hashcat/hashcat",
   "org": "hashcat",
   "language": "C",
-  "stars": 27409,
+  "stars": 27452,
   "default_branch": "master",
-  "scanned_at": "2026-11-30T14:13:07Z",
+  "scanned_at": "2026-12-01T21:50:59Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -135,13 +135,20 @@
       }
     },
     "2026-11": {
-      "total": 198,
+      "total": 199,
       "ai": 10,
       "automation": 34,
       "merges": 0,
       "by_rule": {
         "claude_trailer": 10
       }
+    },
+    "2026-12": {
+      "total": 7,
+      "ai": 0,
+      "automation": 2,
+      "merges": 0,
+      "by_rule": {}
     }
   }
 }

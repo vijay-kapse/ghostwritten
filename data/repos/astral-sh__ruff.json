@@ -3,9 +3,9 @@
   "repo": "astral-sh/ruff",
   "org": "astral-sh",
   "language": "Rust",
-  "stars": 51405,
+  "stars": 51658,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:00:47Z",
+  "scanned_at": "2026-12-01T21:36:31Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -195,7 +195,7 @@
       }
     },
     "2026-11": {
-      "total": 645,
+      "total": 658,
       "ai": 3,
       "automation": 62,
       "merges": 0,
@@ -203,6 +203,13 @@
         "claude_trailer": 2,
         "codex_trailer": 1
       }
+    },
+    "2026-12": {
+      "total": 18,
+      "ai": 0,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {}
     }
   }
 }

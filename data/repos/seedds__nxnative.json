@@ -3,9 +3,9 @@
   "repo": "seedds/nxnative",
   "org": "seedds",
   "language": "Objective-C",
-  "stars": 16631,
+  "stars": 17113,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:09:33Z",
+  "scanned_at": "2026-12-01T21:47:03Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -20,13 +20,20 @@
       }
     },
     "2026-11": {
-      "total": 2110,
+      "total": 2121,
       "ai": 10,
       "automation": 0,
       "merges": 0,
       "by_rule": {
         "claude_trailer": 10
       }
+    },
+    "2026-12": {
+      "total": 152,
+      "ai": 0,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {}
     }
   }
 }

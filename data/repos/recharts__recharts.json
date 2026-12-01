@@ -3,9 +3,9 @@
   "repo": "recharts/recharts",
   "org": "recharts",
   "language": "TypeScript",
-  "stars": 27745,
+  "stars": 27848,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:12:49Z",
+  "scanned_at": "2026-12-01T21:50:38Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -227,13 +227,23 @@
       }
     },
     "2026-11": {
-      "total": 142,
-      "ai": 50,
-      "automation": 20,
+      "total": 148,
+      "ai": 54,
+      "automation": 23,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 49,
-        "claude_generated": 10
+        "claude_trailer": 53,
+        "claude_generated": 14
+      }
+    },
+    "2026-12": {
+      "total": 9,
+      "ai": 5,
+      "automation": 4,
+      "merges": 0,
+      "by_rule": {
+        "claude_generated": 5,
+        "claude_trailer": 5
       }
     }
   }

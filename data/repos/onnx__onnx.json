@@ -3,9 +3,9 @@
   "repo": "onnx/onnx",
   "org": "onnx",
   "language": "Python",
-  "stars": 21750,
+  "stars": 21792,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:18:53Z",
+  "scanned_at": "2026-12-01T21:57:05Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -225,14 +225,23 @@
       }
     },
     "2026-11": {
-      "total": 78,
-      "ai": 38,
+      "total": 80,
+      "ai": 39,
       "automation": 15,
       "merges": 0,
       "by_rule": {
         "copilot_trailer": 25,
-        "claude_trailer": 14,
-        "claude_generated": 9
+        "claude_trailer": 15,
+        "claude_generated": 10
+      }
+    },
+    "2026-12": {
+      "total": 2,
+      "ai": 1,
+      "automation": 10,
+      "merges": 0,
+      "by_rule": {
+        "claude_generated": 1
       }
     }
   }

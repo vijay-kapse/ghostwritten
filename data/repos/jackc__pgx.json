@@ -3,9 +3,9 @@
   "repo": "jackc/pgx",
   "org": "jackc",
   "language": "Go",
-  "stars": 14455,
+  "stars": 14503,
   "default_branch": "master",
-  "scanned_at": "2026-11-30T14:26:42Z",
+  "scanned_at": "2026-12-01T22:05:32Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -188,6 +188,13 @@
       "by_rule": {
         "claude_trailer": 3
       }
+    },
+    "2026-12": {
+      "total": 12,
+      "ai": 0,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {}
     }
   }
 }

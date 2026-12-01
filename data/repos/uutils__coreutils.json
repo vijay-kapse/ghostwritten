@@ -3,9 +3,9 @@
   "repo": "uutils/coreutils",
   "org": "uutils",
   "language": "Rust",
-  "stars": 24442,
+  "stars": 24469,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:15:31Z",
+  "scanned_at": "2026-12-01T21:53:37Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -180,13 +180,20 @@
       }
     },
     "2026-11": {
-      "total": 569,
+      "total": 571,
       "ai": 18,
-      "automation": 45,
+      "automation": 46,
       "merges": 0,
       "by_rule": {
         "claude_trailer": 18
       }
+    },
+    "2026-12": {
+      "total": 24,
+      "ai": 0,
+      "automation": 1,
+      "merges": 0,
+      "by_rule": {}
     }
   }
 }

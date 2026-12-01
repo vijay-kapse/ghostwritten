@@ -3,9 +3,9 @@
   "repo": "kopia/kopia",
   "org": "kopia",
   "language": "Go",
-  "stars": 14808,
+  "stars": 14964,
   "default_branch": "master",
-  "scanned_at": "2026-11-30T14:26:05Z",
+  "scanned_at": "2026-12-01T22:04:57Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -177,14 +177,21 @@
       }
     },
     "2026-11": {
-      "total": 15,
+      "total": 16,
       "ai": 3,
-      "automation": 40,
+      "automation": 45,
       "merges": 0,
       "by_rule": {
         "claude_trailer": 2,
         "copilot_trailer": 1
       }
+    },
+    "2026-12": {
+      "total": 1,
+      "ai": 0,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {}
     }
   }
 }

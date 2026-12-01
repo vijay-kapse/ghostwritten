@@ -3,9 +3,9 @@
   "repo": "oven-sh/bun",
   "org": "oven-sh",
   "language": "Rust",
-  "stars": 96865,
+  "stars": 97147,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T13:56:11Z",
+  "scanned_at": "2026-12-01T21:31:10Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -215,13 +215,23 @@
       }
     },
     "2026-11": {
-      "total": 288,
-      "ai": 191,
+      "total": 295,
+      "ai": 192,
       "automation": 0,
       "merges": 0,
       "by_rule": {
-        "claude_generated": 191,
-        "claude_trailer": 167
+        "claude_generated": 192,
+        "claude_trailer": 168
+      }
+    },
+    "2026-12": {
+      "total": 3,
+      "ai": 1,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
+        "claude_generated": 1,
+        "claude_trailer": 1
       }
     }
   }

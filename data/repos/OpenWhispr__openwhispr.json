@@ -3,9 +3,9 @@
   "repo": "OpenWhispr/openwhispr",
   "org": "OpenWhispr",
   "language": "JavaScript",
-  "stars": 12148,
+  "stars": 12514,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:15:52Z",
+  "scanned_at": "2026-12-01T21:54:01Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -161,13 +161,22 @@
       }
     },
     "2026-11": {
-      "total": 226,
+      "total": 229,
       "ai": 18,
       "automation": 3,
       "merges": 18,
       "by_rule": {
         "claude_trailer": 15,
         "copilot_trailer": 3
+      }
+    },
+    "2026-12": {
+      "total": 5,
+      "ai": 1,
+      "automation": 2,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 1
       }
     }
   }

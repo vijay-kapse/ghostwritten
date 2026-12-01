@@ -3,9 +3,9 @@
   "repo": "lerna/lerna",
   "org": "lerna",
   "language": "TypeScript",
-  "stars": 36031,
+  "stars": 36030,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:06:44Z",
+  "scanned_at": "2026-12-01T21:43:25Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -126,11 +126,18 @@
     "2026-11": {
       "total": 10,
       "ai": 3,
-      "automation": 47,
+      "automation": 48,
       "merges": 0,
       "by_rule": {
         "claude_trailer": 3
       }
+    },
+    "2026-12": {
+      "total": 0,
+      "ai": 0,
+      "automation": 2,
+      "merges": 0,
+      "by_rule": {}
     }
   }
 }

@@ -3,9 +3,9 @@
   "repo": "omnigent-ai/omnigent",
   "org": "omnigent-ai",
   "language": "Python",
-  "stars": 11528,
+  "stars": 11630,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T13:56:04Z",
+  "scanned_at": "2026-12-01T21:31:02Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -68,17 +68,26 @@
       }
     },
     "2026-11": {
-      "total": 1253,
-      "ai": 38,
-      "automation": 184,
+      "total": 1270,
+      "ai": 40,
+      "automation": 187,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 25,
+        "claude_trailer": 26,
         "cursor": 5,
         "codex_trailer": 4,
         "devin": 4,
-        "amp_factory": 1,
-        "claude_generated": 1
+        "claude_generated": 2,
+        "amp_factory": 1
+      }
+    },
+    "2026-12": {
+      "total": 67,
+      "ai": 1,
+      "automation": 4,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 1
       }
     }
   }

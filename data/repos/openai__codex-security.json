@@ -3,9 +3,9 @@
   "repo": "openai/codex-security",
   "org": "openai",
   "language": "TypeScript",
-  "stars": 14323,
+  "stars": 14517,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T13:55:22Z",
+  "scanned_at": "2026-12-01T21:30:15Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -48,7 +48,7 @@
       }
     },
     "2026-11": {
-      "total": 505,
+      "total": 512,
       "ai": 46,
       "automation": 56,
       "merges": 0,
@@ -58,6 +58,13 @@
         "cursor": 2,
         "copilot_trailer": 1
       }
+    },
+    "2026-12": {
+      "total": 1,
+      "ai": 0,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {}
     }
   }
 }

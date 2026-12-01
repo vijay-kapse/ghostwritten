@@ -3,9 +3,9 @@
   "repo": "langfuse/langfuse",
   "org": "langfuse",
   "language": "TypeScript",
-  "stars": 37792,
+  "stars": 38073,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:06:27Z",
+  "scanned_at": "2026-12-01T21:43:03Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -225,13 +225,23 @@
       }
     },
     "2026-11": {
-      "total": 1092,
-      "ai": 718,
+      "total": 1111,
+      "ai": 731,
       "automation": 11,
       "merges": 0,
       "by_rule": {
-        "cursor": 480,
-        "claude_trailer": 243
+        "cursor": 490,
+        "claude_trailer": 246
+      }
+    },
+    "2026-12": {
+      "total": 56,
+      "ai": 45,
+      "automation": 3,
+      "merges": 0,
+      "by_rule": {
+        "cursor": 32,
+        "claude_trailer": 13
       }
     }
   }

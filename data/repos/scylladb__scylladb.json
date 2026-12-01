@@ -3,9 +3,9 @@
   "repo": "scylladb/scylladb",
   "org": "scylladb",
   "language": "C++",
-  "stars": 15846,
+  "stars": 15862,
   "default_branch": "master",
-  "scanned_at": "2026-11-30T13:50:50Z",
+  "scanned_at": "2026-12-01T21:25:05Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -195,13 +195,20 @@
       }
     },
     "2026-11": {
-      "total": 1051,
-      "ai": 286,
+      "total": 1080,
+      "ai": 291,
       "automation": 3,
-      "merges": 154,
+      "merges": 158,
       "by_rule": {
-        "claude_trailer": 286
+        "claude_trailer": 291
       }
+    },
+    "2026-12": {
+      "total": 1,
+      "ai": 0,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {}
     }
   }
 }

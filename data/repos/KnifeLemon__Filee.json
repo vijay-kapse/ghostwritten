@@ -3,9 +3,9 @@
   "repo": "KnifeLemon/Filee",
   "org": "KnifeLemon",
   "language": "C#",
-  "stars": 30656,
+  "stars": 33109,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:20:49Z",
+  "scanned_at": "2026-12-01T21:59:20Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -30,13 +30,22 @@
       }
     },
     "2026-11": {
-      "total": 786,
-      "ai": 459,
+      "total": 826,
+      "ai": 470,
       "automation": 0,
-      "merges": 511,
+      "merges": 521,
       "by_rule": {
-        "claude_trailer": 458,
+        "claude_trailer": 469,
         "copilot_trailer": 1
+      }
+    },
+    "2026-12": {
+      "total": 15,
+      "ai": 14,
+      "automation": 0,
+      "merges": 42,
+      "by_rule": {
+        "claude_trailer": 14
       }
     }
   }

@@ -3,9 +3,9 @@
   "repo": "phaserjs/phaser",
   "org": "phaserjs",
   "language": "JavaScript",
-  "stars": 40777,
+  "stars": 40842,
   "default_branch": "master",
-  "scanned_at": "2026-11-30T14:04:06Z",
+  "scanned_at": "2026-12-01T21:40:18Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -119,7 +119,7 @@
       "by_rule": {}
     },
     "2026-05": {
-      "total": 6,
+      "total": 15,
       "ai": 0,
       "automation": 0,
       "merges": 0,
@@ -133,18 +133,58 @@
       "by_rule": {}
     },
     "2026-07": {
-      "total": 2,
-      "ai": 0,
+      "total": 10,
+      "ai": 4,
       "automation": 0,
       "merges": 3,
-      "by_rule": {}
+      "by_rule": {
+        "claude_trailer": 4
+      }
     },
     "2026-08": {
-      "total": 2,
-      "ai": 0,
+      "total": 7,
+      "ai": 1,
       "automation": 0,
       "merges": 1,
-      "by_rule": {}
+      "by_rule": {
+        "claude_trailer": 1
+      }
+    },
+    "2026-09": {
+      "total": 20,
+      "ai": 8,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 8
+      }
+    },
+    "2026-10": {
+      "total": 15,
+      "ai": 1,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
+        "codex_trailer": 1
+      }
+    },
+    "2026-11": {
+      "total": 13,
+      "ai": 1,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 1
+      }
+    },
+    "2026-12": {
+      "total": 20,
+      "ai": 18,
+      "automation": 0,
+      "merges": 51,
+      "by_rule": {
+        "claude_trailer": 18
+      }
     }
   }
 }

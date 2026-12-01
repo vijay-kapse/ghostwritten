@@ -3,9 +3,9 @@
   "repo": "verl-project/verl",
   "org": "verl-project",
   "language": "Python",
-  "stars": 24337,
+  "stars": 24424,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:16:10Z",
+  "scanned_at": "2026-12-01T21:54:09Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -258,6 +258,17 @@
         "cursor": 9,
         "claude_generated": 5,
         "copilot_trailer": 2
+      }
+    },
+    "2026-12": {
+      "total": 8,
+      "ai": 3,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
+        "codex_trailer": 2,
+        "cursor": 1,
+        "gemini": 1
       }
     }
   }

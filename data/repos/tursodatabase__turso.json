@@ -3,9 +3,9 @@
   "repo": "tursodatabase/turso",
   "org": "tursodatabase",
   "language": "Rust",
-  "stars": 25335,
+  "stars": 25411,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:14:54Z",
+  "scanned_at": "2026-12-01T21:52:58Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -209,12 +209,21 @@
       }
     },
     "2026-11": {
-      "total": 1833,
-      "ai": 845,
+      "total": 1973,
+      "ai": 949,
       "automation": 5,
-      "merges": 536,
+      "merges": 555,
       "by_rule": {
-        "claude_trailer": 845
+        "claude_trailer": 949
+      }
+    },
+    "2026-12": {
+      "total": 63,
+      "ai": 35,
+      "automation": 0,
+      "merges": 45,
+      "by_rule": {
+        "claude_trailer": 35
       }
     }
   }

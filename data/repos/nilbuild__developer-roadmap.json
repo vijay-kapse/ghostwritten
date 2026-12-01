@@ -3,9 +3,9 @@
   "repo": "nilbuild/developer-roadmap",
   "org": "nilbuild",
   "language": "TypeScript",
-  "stars": 372674,
+  "stars": 373163,
   "default_branch": "master",
-  "scanned_at": "2026-11-30T13:56:31Z",
+  "scanned_at": "2026-12-01T21:31:46Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -183,12 +183,21 @@
       }
     },
     "2026-11": {
-      "total": 70,
-      "ai": 31,
-      "automation": 50,
+      "total": 71,
+      "ai": 32,
+      "automation": 53,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 31
+        "claude_trailer": 32
+      }
+    },
+    "2026-12": {
+      "total": 1,
+      "ai": 1,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
+        "copilot_trailer": 1
       }
     }
   }

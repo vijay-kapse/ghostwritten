@@ -3,9 +3,9 @@
   "repo": "backnotprop/plannotator",
   "org": "backnotprop",
   "language": "TypeScript",
-  "stars": 14814,
+  "stars": 16044,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:15:47Z",
+  "scanned_at": "2026-12-01T21:53:55Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -117,14 +117,21 @@
       }
     },
     "2026-11": {
-      "total": 5942,
+      "total": 6088,
       "ai": 304,
       "automation": 0,
-      "merges": 4243,
+      "merges": 4295,
       "by_rule": {
         "claude_trailer": 297,
         "claude_generated": 9
       }
+    },
+    "2026-12": {
+      "total": 159,
+      "ai": 0,
+      "automation": 0,
+      "merges": 97,
+      "by_rule": {}
     }
   }
 }

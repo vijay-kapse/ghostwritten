@@ -3,9 +3,9 @@
   "repo": "webpack/webpack",
   "org": "webpack",
   "language": "JavaScript",
-  "stars": 66018,
+  "stars": 66025,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:10:47Z",
+  "scanned_at": "2026-12-01T21:48:22Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -180,13 +180,23 @@
       }
     },
     "2026-11": {
-      "total": 502,
-      "ai": 55,
+      "total": 513,
+      "ai": 58,
       "automation": 28,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 38,
-        "copilot_trailer": 18
+        "claude_trailer": 39,
+        "copilot_trailer": 20
+      }
+    },
+    "2026-12": {
+      "total": 26,
+      "ai": 6,
+      "automation": 4,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 4,
+        "copilot_trailer": 2
       }
     }
   }

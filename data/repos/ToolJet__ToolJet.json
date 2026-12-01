@@ -3,9 +3,9 @@
   "repo": "ToolJet/ToolJet",
   "org": "ToolJet",
   "language": "HTML",
-  "stars": 41294,
+  "stars": 41337,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:03:50Z",
+  "scanned_at": "2026-12-01T21:39:58Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -205,10 +205,10 @@
       }
     },
     "2026-10": {
-      "total": 724,
+      "total": 775,
       "ai": 98,
       "automation": 0,
-      "merges": 345,
+      "merges": 355,
       "by_rule": {
         "claude_trailer": 95,
         "copilot_trailer": 2,
@@ -216,12 +216,21 @@
       }
     },
     "2026-11": {
-      "total": 736,
-      "ai": 110,
+      "total": 946,
+      "ai": 121,
       "automation": 0,
-      "merges": 300,
+      "merges": 358,
       "by_rule": {
-        "claude_trailer": 110
+        "claude_trailer": 121
+      }
+    },
+    "2026-12": {
+      "total": 9,
+      "ai": 1,
+      "automation": 1,
+      "merges": 15,
+      "by_rule": {
+        "copilot_trailer": 1
       }
     }
   }

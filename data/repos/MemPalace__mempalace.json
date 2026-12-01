@@ -3,9 +3,9 @@
   "repo": "MemPalace/mempalace",
   "org": "MemPalace",
   "language": "Python",
-  "stars": 60681,
+  "stars": 60782,
   "default_branch": "develop",
-  "scanned_at": "2026-11-30T13:58:23Z",
+  "scanned_at": "2026-12-01T21:34:04Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -84,12 +84,24 @@
       }
     },
     "2026-11": {
-      "total": 76,
-      "ai": 10,
+      "total": 83,
+      "ai": 17,
       "automation": 3,
       "merges": 63,
       "by_rule": {
-        "claude_trailer": 10
+        "claude_trailer": 17,
+        "cursor": 3
+      }
+    },
+    "2026-12": {
+      "total": 16,
+      "ai": 4,
+      "automation": 0,
+      "merges": 1,
+      "by_rule": {
+        "claude_trailer": 2,
+        "cursor": 1,
+        "devin": 1
       }
     }
   }

@@ -3,9 +3,9 @@
   "repo": "modular/modular",
   "org": "modular",
   "language": "Mojo",
-  "stars": 30192,
+  "stars": 30235,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:11:15Z",
+  "scanned_at": "2026-12-01T21:48:53Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -202,7 +202,7 @@
       }
     },
     "2026-11": {
-      "total": 2104,
+      "total": 2106,
       "ai": 25,
       "automation": 1,
       "merges": 20,
@@ -210,6 +210,15 @@
         "cursor": 17,
         "other_bot_agent": 6,
         "copilot_trailer": 2
+      }
+    },
+    "2026-12": {
+      "total": 76,
+      "ai": 1,
+      "automation": 0,
+      "merges": 1,
+      "by_rule": {
+        "other_bot_agent": 1
       }
     }
   }

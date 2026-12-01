@@ -3,9 +3,9 @@
   "repo": "redis/redis",
   "org": "redis",
   "language": "C",
-  "stars": 77641,
+  "stars": 77873,
   "default_branch": "unstable",
-  "scanned_at": "2026-11-30T14:09:45Z",
+  "scanned_at": "2026-12-01T21:47:17Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -198,7 +198,7 @@
       }
     },
     "2026-11": {
-      "total": 84,
+      "total": 85,
       "ai": 21,
       "automation": 4,
       "merges": 0,
@@ -206,6 +206,15 @@
         "claude_trailer": 21,
         "claude_generated": 4,
         "copilot_trailer": 1
+      }
+    },
+    "2026-12": {
+      "total": 6,
+      "ai": 1,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 1
       }
     }
   }

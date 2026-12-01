@@ -3,9 +3,9 @@
   "repo": "milind-soni/OpenMausBot",
   "org": "milind-soni",
   "language": "TypeScript",
-  "stars": 27390,
+  "stars": 29717,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:09:29Z",
+  "scanned_at": "2026-12-01T21:46:59Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -30,25 +30,34 @@
       }
     },
     "2026-10": {
-      "total": 3022,
-      "ai": 2159,
+      "total": 3024,
+      "ai": 2161,
       "automation": 40,
-      "merges": 1383,
+      "merges": 1384,
       "by_rule": {
-        "claude_trailer": 2157,
+        "claude_trailer": 2159,
         "cursor": 2
       }
     },
     "2026-11": {
-      "total": 4490,
-      "ai": 3274,
-      "automation": 51,
-      "merges": 2463,
+      "total": 4845,
+      "ai": 3474,
+      "automation": 52,
+      "merges": 2659,
       "by_rule": {
-        "claude_trailer": 3240,
-        "cursor": 21,
+        "claude_trailer": 3434,
+        "cursor": 27,
         "devin": 10,
         "copilot_trailer": 3
+      }
+    },
+    "2026-12": {
+      "total": 35,
+      "ai": 28,
+      "automation": 3,
+      "merges": 33,
+      "by_rule": {
+        "claude_trailer": 28
       }
     }
   }

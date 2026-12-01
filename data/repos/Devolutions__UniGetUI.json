@@ -3,9 +3,9 @@
   "repo": "Devolutions/UniGetUI",
   "org": "Devolutions",
   "language": "C#",
-  "stars": 27234,
+  "stars": 27385,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:13:19Z",
+  "scanned_at": "2026-12-01T21:51:11Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -186,14 +186,21 @@
       }
     },
     "2026-11": {
-      "total": 130,
+      "total": 136,
       "ai": 7,
-      "automation": 2,
+      "automation": 3,
       "merges": 0,
       "by_rule": {
         "copilot_trailer": 7,
         "claude_trailer": 1
       }
+    },
+    "2026-12": {
+      "total": 9,
+      "ai": 0,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {}
     }
   }
 }

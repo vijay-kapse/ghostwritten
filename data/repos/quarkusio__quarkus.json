@@ -3,9 +3,9 @@
   "repo": "quarkusio/quarkus",
   "org": "quarkusio",
   "language": "Java",
-  "stars": 15995,
+  "stars": 16017,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T13:50:37Z",
+  "scanned_at": "2026-12-01T21:24:49Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -191,13 +191,20 @@
       }
     },
     "2026-11": {
-      "total": 502,
-      "ai": 11,
-      "automation": 58,
-      "merges": 456,
+      "total": 540,
+      "ai": 12,
+      "automation": 59,
+      "merges": 464,
       "by_rule": {
-        "claude_trailer": 11
+        "claude_trailer": 12
       }
+    },
+    "2026-12": {
+      "total": 11,
+      "ai": 0,
+      "automation": 1,
+      "merges": 33,
+      "by_rule": {}
     }
   }
 }

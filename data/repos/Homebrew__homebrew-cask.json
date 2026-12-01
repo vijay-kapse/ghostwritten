@@ -3,47 +3,25 @@
   "repo": "Homebrew/homebrew-cask",
   "org": "Homebrew",
   "language": "Ruby",
-  "stars": 22317,
+  "stars": 22333,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:18:12Z",
-  "window_start": "2026-08-31",
+  "scanned_at": "2026-12-01T21:56:18Z",
+  "window_start": "2026-11-30",
   "complete": false,
   "months": {
-    "2026-08": {
-      "total": 81,
+    "2026-11": {
+      "total": 2293,
       "ai": 0,
       "automation": 0,
-      "merges": 77,
+      "merges": 63,
       "by_rule": {}
     },
-    "2026-09": {
-      "total": 7942,
-      "ai": 2,
-      "automation": 4,
-      "merges": 6425,
-      "by_rule": {
-        "claude_trailer": 1,
-        "cursor": 1
-      }
-    },
-    "2026-10": {
-      "total": 8424,
-      "ai": 2,
-      "automation": 4,
-      "merges": 7675,
-      "by_rule": {
-        "cursor": 2
-      }
-    },
-    "2026-11": {
-      "total": 8684,
-      "ai": 20,
-      "automation": 4,
-      "merges": 7862,
-      "by_rule": {
-        "claude_trailer": 19,
-        "copilot_trailer": 1
-      }
+    "2026-12": {
+      "total": 274,
+      "ai": 0,
+      "automation": 0,
+      "merges": 270,
+      "by_rule": {}
     }
   }
 }

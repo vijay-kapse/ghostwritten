@@ -3,9 +3,9 @@
   "repo": "streamlit/streamlit",
   "org": "streamlit",
   "language": "Python",
-  "stars": 46487,
+  "stars": 46586,
   "default_branch": "develop",
-  "scanned_at": "2026-11-30T14:01:57Z",
+  "scanned_at": "2026-12-01T21:37:52Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -229,15 +229,22 @@
       }
     },
     "2026-11": {
-      "total": 153,
+      "total": 155,
       "ai": 87,
-      "automation": 83,
+      "automation": 84,
       "merges": 0,
       "by_rule": {
         "claude_trailer": 84,
         "claude_generated": 83,
         "cursor": 6
       }
+    },
+    "2026-12": {
+      "total": 4,
+      "ai": 0,
+      "automation": 5,
+      "merges": 0,
+      "by_rule": {}
     }
   }
 }

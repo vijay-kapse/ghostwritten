@@ -3,9 +3,9 @@
   "repo": "storybookjs/storybook",
   "org": "storybookjs",
   "language": "TypeScript",
-  "stars": 91704,
+  "stars": 91839,
   "default_branch": "next",
-  "scanned_at": "2026-11-30T14:06:27Z",
+  "scanned_at": "2026-12-01T21:43:02Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -193,7 +193,7 @@
       }
     },
     "2026-08": {
-      "total": 1118,
+      "total": 1120,
       "ai": 202,
       "automation": 1,
       "merges": 491,
@@ -214,10 +214,10 @@
       }
     },
     "2026-10": {
-      "total": 1736,
+      "total": 1737,
       "ai": 981,
       "automation": 0,
-      "merges": 730,
+      "merges": 732,
       "by_rule": {
         "claude_trailer": 967,
         "cursor": 13,
@@ -225,15 +225,24 @@
       }
     },
     "2026-11": {
-      "total": 1529,
-      "ai": 950,
+      "total": 1620,
+      "ai": 987,
       "automation": 3,
-      "merges": 515,
+      "merges": 531,
       "by_rule": {
-        "claude_trailer": 945,
+        "claude_trailer": 982,
         "copilot_trailer": 3,
         "copilot_author": 1,
         "cursor": 1
+      }
+    },
+    "2026-12": {
+      "total": 46,
+      "ai": 10,
+      "automation": 0,
+      "merges": 29,
+      "by_rule": {
+        "claude_trailer": 10
       }
     }
   }

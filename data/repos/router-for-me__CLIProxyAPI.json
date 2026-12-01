@@ -3,9 +3,9 @@
   "repo": "router-for-me/CLIProxyAPI",
   "org": "router-for-me",
   "language": "Go",
-  "stars": 59386,
+  "stars": 59841,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T13:58:35Z",
+  "scanned_at": "2026-12-01T21:34:21Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -162,13 +162,20 @@
       }
     },
     "2026-11": {
-      "total": 600,
+      "total": 627,
       "ai": 1,
       "automation": 0,
-      "merges": 56,
+      "merges": 57,
       "by_rule": {
         "claude_trailer": 1
       }
+    },
+    "2026-12": {
+      "total": 21,
+      "ai": 0,
+      "automation": 0,
+      "merges": 1,
+      "by_rule": {}
     }
   }
 }

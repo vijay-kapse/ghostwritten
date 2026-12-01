@@ -3,9 +3,9 @@
   "repo": "readest/readest",
   "org": "readest",
   "language": "TypeScript",
-  "stars": 26634,
+  "stars": 26868,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:14:21Z",
+  "scanned_at": "2026-12-01T21:52:21Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -189,15 +189,25 @@
       }
     },
     "2026-11": {
-      "total": 473,
-      "ai": 444,
+      "total": 475,
+      "ai": 446,
       "automation": 4,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 434,
-        "codex_trailer": 21,
+        "claude_trailer": 435,
+        "codex_trailer": 22,
         "amp_factory": 1,
         "copilot_trailer": 1
+      }
+    },
+    "2026-12": {
+      "total": 22,
+      "ai": 22,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 22,
+        "codex_trailer": 8
       }
     }
   }

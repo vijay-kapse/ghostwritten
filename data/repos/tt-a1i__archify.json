@@ -3,9 +3,9 @@
   "repo": "tt-a1i/archify",
   "org": "tt-a1i",
   "language": "JavaScript",
-  "stars": 99393,
+  "stars": 102124,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:05:28Z",
+  "scanned_at": "2026-12-01T21:41:54Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -73,15 +73,22 @@
       }
     },
     "2026-11": {
-      "total": 466,
-      "ai": 65,
+      "total": 569,
+      "ai": 74,
       "automation": 0,
-      "merges": 221,
+      "merges": 309,
       "by_rule": {
-        "claude_trailer": 65,
-        "cursor": 5,
+        "claude_trailer": 71,
+        "cursor": 8,
         "devin": 5
       }
+    },
+    "2026-12": {
+      "total": 5,
+      "ai": 0,
+      "automation": 0,
+      "merges": 6,
+      "by_rule": {}
     }
   }
 }

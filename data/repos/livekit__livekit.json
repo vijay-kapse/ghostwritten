@@ -3,9 +3,9 @@
   "repo": "livekit/livekit",
   "org": "livekit",
   "language": "Go",
-  "stars": 22371,
+  "stars": 22467,
   "default_branch": "master",
-  "scanned_at": "2026-11-30T14:18:29Z",
+  "scanned_at": "2026-12-01T21:56:39Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -188,12 +188,21 @@
     "2026-11": {
       "total": 94,
       "ai": 38,
-      "automation": 19,
+      "automation": 20,
       "merges": 0,
       "by_rule": {
         "claude_trailer": 37,
         "copilot_trailer": 1,
         "devin": 1
+      }
+    },
+    "2026-12": {
+      "total": 8,
+      "ai": 2,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 2
       }
     }
   }

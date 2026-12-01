@@ -3,9 +3,9 @@
   "repo": "github/docs",
   "org": "github",
   "language": "TypeScript",
-  "stars": 21556,
+  "stars": 21598,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:19:15Z",
+  "scanned_at": "2026-12-01T21:57:31Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -228,14 +228,23 @@
       }
     },
     "2026-11": {
-      "total": 292,
-      "ai": 171,
-      "automation": 8,
-      "merges": 95,
+      "total": 302,
+      "ai": 176,
+      "automation": 10,
+      "merges": 101,
       "by_rule": {
-        "copilot_trailer": 164,
+        "copilot_trailer": 169,
         "copilot_author": 17,
         "claude_trailer": 7
+      }
+    },
+    "2026-12": {
+      "total": 19,
+      "ai": 10,
+      "automation": 0,
+      "merges": 5,
+      "by_rule": {
+        "copilot_trailer": 10
       }
     }
   }

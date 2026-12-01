@@ -3,9 +3,9 @@
   "repo": "davila7/claude-code-templates",
   "org": "davila7",
   "language": "Python",
-  "stars": 34165,
+  "stars": 34645,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:08:20Z",
+  "scanned_at": "2026-12-01T21:45:18Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -164,13 +164,22 @@
       }
     },
     "2026-11": {
-      "total": 230,
-      "ai": 144,
-      "automation": 118,
+      "total": 247,
+      "ai": 148,
+      "automation": 129,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 143,
+        "claude_trailer": 147,
         "copilot_trailer": 1
+      }
+    },
+    "2026-12": {
+      "total": 7,
+      "ai": 3,
+      "automation": 5,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 3
       }
     }
   }

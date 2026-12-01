@@ -3,9 +3,9 @@
   "repo": "projectdiscovery/nuclei",
   "org": "projectdiscovery",
   "language": "Go",
-  "stars": 33248,
+  "stars": 33489,
   "default_branch": "dev",
-  "scanned_at": "2026-11-30T14:08:30Z",
+  "scanned_at": "2026-12-01T21:45:29Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -144,7 +144,7 @@
       "by_rule": {}
     },
     "2026-07": {
-      "total": 51,
+      "total": 54,
       "ai": 0,
       "automation": 9,
       "merges": 9,
@@ -160,31 +160,38 @@
       }
     },
     "2026-09": {
-      "total": 134,
+      "total": 139,
       "ai": 2,
       "automation": 9,
-      "merges": 34,
+      "merges": 38,
       "by_rule": {
         "claude_trailer": 2
       }
     },
     "2026-10": {
-      "total": 201,
+      "total": 209,
       "ai": 11,
       "automation": 7,
-      "merges": 141,
+      "merges": 149,
       "by_rule": {
         "claude_trailer": 11
       }
     },
     "2026-11": {
-      "total": 231,
+      "total": 233,
       "ai": 8,
       "automation": 9,
       "merges": 129,
       "by_rule": {
         "claude_trailer": 8
       }
+    },
+    "2026-12": {
+      "total": 2,
+      "ai": 0,
+      "automation": 0,
+      "merges": 5,
+      "by_rule": {}
     }
   }
 }

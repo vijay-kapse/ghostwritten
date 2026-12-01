@@ -3,9 +3,9 @@
   "repo": "open-metadata/OpenMetadata",
   "org": "open-metadata",
   "language": "TypeScript",
-  "stars": 15858,
+  "stars": 15933,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T13:51:14Z",
+  "scanned_at": "2026-12-01T21:25:31Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -242,14 +242,23 @@
       }
     },
     "2026-11": {
-      "total": 928,
+      "total": 937,
       "ai": 80,
-      "automation": 273,
+      "automation": 280,
       "merges": 0,
       "by_rule": {
         "claude_trailer": 78,
         "copilot_trailer": 1,
         "cursor": 1
+      }
+    },
+    "2026-12": {
+      "total": 55,
+      "ai": 6,
+      "automation": 14,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 6
       }
     }
   }

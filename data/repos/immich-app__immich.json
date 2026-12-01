@@ -3,9 +3,9 @@
   "repo": "immich-app/immich",
   "org": "immich-app",
   "language": "TypeScript",
-  "stars": 120018,
+  "stars": 120633,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T13:59:52Z",
+  "scanned_at": "2026-12-01T21:35:36Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -182,15 +182,22 @@
       }
     },
     "2026-11": {
-      "total": 284,
+      "total": 296,
       "ai": 3,
-      "automation": 66,
+      "automation": 68,
       "merges": 0,
       "by_rule": {
         "claude_trailer": 1,
         "copilot_trailer": 1,
         "cursor": 1
       }
+    },
+    "2026-12": {
+      "total": 4,
+      "ai": 0,
+      "automation": 6,
+      "merges": 0,
+      "by_rule": {}
     }
   }
 }

@@ -3,9 +3,9 @@
   "repo": "Automattic/mongoose",
   "org": "Automattic",
   "language": "JavaScript",
-  "stars": 27451,
+  "stars": 27456,
   "default_branch": "master",
-  "scanned_at": "2026-11-30T14:13:03Z",
+  "scanned_at": "2026-12-01T21:50:54Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -209,14 +209,21 @@
       }
     },
     "2026-11": {
-      "total": 120,
+      "total": 132,
       "ai": 4,
       "automation": 12,
-      "merges": 100,
+      "merges": 102,
       "by_rule": {
         "claude_trailer": 2,
         "copilot_trailer": 2
       }
+    },
+    "2026-12": {
+      "total": 9,
+      "ai": 0,
+      "automation": 0,
+      "merges": 10,
+      "by_rule": {}
     }
   }
 }

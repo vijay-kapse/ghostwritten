@@ -3,9 +3,9 @@
   "repo": "iina/iina",
   "org": "iina",
   "language": "Swift",
-  "stars": 47262,
+  "stars": 47398,
   "default_branch": "develop",
-  "scanned_at": "2026-11-30T14:01:44Z",
+  "scanned_at": "2026-12-01T21:37:36Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -160,7 +160,7 @@
       }
     },
     "2026-11": {
-      "total": 46,
+      "total": 47,
       "ai": 3,
       "automation": 0,
       "merges": 1,
@@ -168,6 +168,13 @@
         "claude_trailer": 2,
         "cursor": 1
       }
+    },
+    "2026-12": {
+      "total": 2,
+      "ai": 0,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {}
     }
   }
 }

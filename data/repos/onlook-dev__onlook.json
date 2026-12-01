@@ -3,9 +3,9 @@
   "repo": "onlook-dev/onlook",
   "org": "onlook-dev",
   "language": "TypeScript",
-  "stars": 27872,
+  "stars": 28107,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:13:10Z",
+  "scanned_at": "2026-12-01T21:51:02Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -155,12 +155,21 @@
       }
     },
     "2026-11": {
-      "total": 49,
+      "total": 53,
       "ai": 15,
       "automation": 0,
       "merges": 0,
       "by_rule": {
         "claude_trailer": 15
+      }
+    },
+    "2026-12": {
+      "total": 10,
+      "ai": 9,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 9
       }
     }
   }

@@ -3,9 +3,9 @@
   "repo": "deepset-ai/haystack",
   "org": "deepset-ai",
   "language": "Python",
-  "stars": 27101,
+  "stars": 27148,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:13:20Z",
+  "scanned_at": "2026-12-01T21:51:14Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -192,13 +192,20 @@
     "2026-11": {
       "total": 267,
       "ai": 21,
-      "automation": 21,
+      "automation": 23,
       "merges": 0,
       "by_rule": {
         "claude_trailer": 18,
         "codex_trailer": 2,
         "copilot_trailer": 1
       }
+    },
+    "2026-12": {
+      "total": 10,
+      "ai": 0,
+      "automation": 1,
+      "merges": 0,
+      "by_rule": {}
     }
   }
 }

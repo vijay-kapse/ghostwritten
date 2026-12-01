@@ -3,9 +3,9 @@
   "repo": "vercel/next.js",
   "org": "vercel",
   "language": "JavaScript",
-  "stars": 143630,
+  "stars": 143902,
   "default_branch": "canary",
-  "scanned_at": "2026-11-30T13:57:41Z",
+  "scanned_at": "2026-12-01T21:33:14Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -211,13 +211,22 @@
       }
     },
     "2026-11": {
-      "total": 487,
-      "ai": 41,
-      "automation": 45,
+      "total": 510,
+      "ai": 46,
+      "automation": 48,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 31,
-        "claude_generated": 23
+        "claude_trailer": 35,
+        "claude_generated": 28
+      }
+    },
+    "2026-12": {
+      "total": 21,
+      "ai": 1,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
+        "claude_generated": 1
       }
     }
   }

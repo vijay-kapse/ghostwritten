@@ -3,9 +3,9 @@
   "repo": "bokeh/bokeh",
   "org": "bokeh",
   "language": "TypeScript",
-  "stars": 20487,
+  "stars": 20496,
   "default_branch": "branch-4.0",
-  "scanned_at": "2026-11-30T14:20:20Z",
+  "scanned_at": "2026-12-01T21:58:56Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -181,12 +181,21 @@
       }
     },
     "2026-11": {
-      "total": 89,
+      "total": 92,
       "ai": 27,
       "automation": 0,
       "merges": 1,
       "by_rule": {
         "claude_trailer": 27
+      }
+    },
+    "2026-12": {
+      "total": 6,
+      "ai": 4,
+      "automation": 0,
+      "merges": 1,
+      "by_rule": {
+        "claude_trailer": 4
       }
     }
   }

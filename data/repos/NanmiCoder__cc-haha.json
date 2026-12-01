@@ -3,9 +3,9 @@
   "repo": "NanmiCoder/cc-haha",
   "org": "NanmiCoder",
   "language": "TypeScript",
-  "stars": 15541,
+  "stars": 15685,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:24:18Z",
+  "scanned_at": "2026-12-01T22:03:01Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -80,13 +80,20 @@
       "by_rule": {}
     },
     "2026-11": {
-      "total": 270,
+      "total": 277,
       "ai": 10,
       "automation": 0,
-      "merges": 72,
+      "merges": 77,
       "by_rule": {
         "claude_trailer": 10
       }
+    },
+    "2026-12": {
+      "total": 9,
+      "ai": 0,
+      "automation": 0,
+      "merges": 5,
+      "by_rule": {}
     }
   }
 }

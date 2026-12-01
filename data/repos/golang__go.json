@@ -3,9 +3,9 @@
   "repo": "golang/go",
   "org": "golang",
   "language": "Go",
-  "stars": 140009,
+  "stars": 140036,
   "default_branch": "master",
-  "scanned_at": "2026-11-30T13:57:49Z",
+  "scanned_at": "2026-12-01T21:33:23Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -175,7 +175,14 @@
       }
     },
     "2026-11": {
-      "total": 942,
+      "total": 956,
+      "ai": 0,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {}
+    },
+    "2026-12": {
+      "total": 17,
       "ai": 0,
       "automation": 0,
       "merges": 0,

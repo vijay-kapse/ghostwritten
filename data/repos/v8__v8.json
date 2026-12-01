@@ -3,9 +3,9 @@
   "repo": "v8/v8",
   "org": "v8",
   "language": "C++",
-  "stars": 25349,
+  "stars": 25359,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:14:45Z",
+  "scanned_at": "2026-12-01T21:52:48Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -173,13 +173,20 @@
       }
     },
     "2026-11": {
-      "total": 1388,
-      "ai": 38,
+      "total": 1422,
+      "ai": 41,
       "automation": 0,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 38
+        "claude_trailer": 41
       }
+    },
+    "2026-12": {
+      "total": 102,
+      "ai": 0,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {}
     }
   }
 }

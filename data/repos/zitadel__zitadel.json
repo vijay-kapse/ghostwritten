@@ -3,9 +3,9 @@
   "repo": "zitadel/zitadel",
   "org": "zitadel",
   "language": "Go",
-  "stars": 15644,
+  "stars": 15690,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:23:44Z",
+  "scanned_at": "2026-12-01T22:02:25Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -227,6 +227,17 @@
         "claude_generated": 20,
         "cursor": 2,
         "copilot_trailer": 1,
+        "other_bot_agent": 1
+      }
+    },
+    "2026-12": {
+      "total": 15,
+      "ai": 15,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 15,
+        "claude_generated": 9,
         "other_bot_agent": 1
       }
     }

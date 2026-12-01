@@ -3,9 +3,9 @@
   "repo": "microsoft/vscode",
   "org": "microsoft",
   "language": "TypeScript",
-  "stars": 195642,
+  "stars": 195968,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T13:56:10Z",
+  "scanned_at": "2026-12-01T21:31:09Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -231,14 +231,23 @@
       }
     },
     "2026-11": {
-      "total": 2634,
-      "ai": 2386,
+      "total": 2685,
+      "ai": 2436,
       "automation": 18,
       "merges": 248,
       "by_rule": {
-        "copilot_trailer": 2373,
+        "copilot_trailer": 2423,
         "copilot_author": 17,
         "claude_trailer": 6
+      }
+    },
+    "2026-12": {
+      "total": 72,
+      "ai": 69,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
+        "copilot_trailer": 69
       }
     }
   }

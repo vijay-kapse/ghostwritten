@@ -3,9 +3,9 @@
   "repo": "rust-unofficial/awesome-rust",
   "org": "rust-unofficial",
   "language": "Rust",
-  "stars": 60780,
+  "stars": 60990,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T13:58:20Z",
+  "scanned_at": "2026-12-01T21:34:00Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -176,13 +176,20 @@
       }
     },
     "2026-11": {
-      "total": 111,
+      "total": 115,
       "ai": 2,
       "automation": 1,
       "merges": 0,
       "by_rule": {
         "claude_trailer": 2
       }
+    },
+    "2026-12": {
+      "total": 3,
+      "ai": 0,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {}
     }
   }
 }

@@ -3,9 +3,9 @@
   "repo": "agno-agi/agno",
   "org": "agno-agi",
   "language": "Python",
-  "stars": 43284,
+  "stars": 43356,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:02:42Z",
+  "scanned_at": "2026-12-01T21:38:42Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -218,13 +218,23 @@
       }
     },
     "2026-11": {
-      "total": 172,
-      "ai": 85,
+      "total": 175,
+      "ai": 87,
       "automation": 0,
       "merges": 0,
       "by_rule": {
-        "claude_generated": 79,
-        "claude_trailer": 78
+        "claude_generated": 81,
+        "claude_trailer": 80
+      }
+    },
+    "2026-12": {
+      "total": 11,
+      "ai": 2,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 2,
+        "claude_generated": 1
       }
     }
   }

@@ -3,9 +3,9 @@
   "repo": "simonw/datasette",
   "org": "simonw",
   "language": "Python",
-  "stars": 11649,
+  "stars": 11721,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T13:54:34Z",
+  "scanned_at": "2026-12-01T21:29:19Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -176,12 +176,21 @@
       }
     },
     "2026-11": {
-      "total": 249,
-      "ai": 202,
+      "total": 447,
+      "ai": 400,
       "automation": 2,
-      "merges": 23,
+      "merges": 28,
       "by_rule": {
-        "claude_trailer": 202
+        "claude_trailer": 400
+      }
+    },
+    "2026-12": {
+      "total": 10,
+      "ai": 9,
+      "automation": 0,
+      "merges": 1,
+      "by_rule": {
+        "claude_trailer": 9
       }
     }
   }

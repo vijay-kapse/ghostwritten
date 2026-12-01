@@ -3,9 +3,9 @@
   "repo": "YishenTu/claudian",
   "org": "YishenTu",
   "language": "TypeScript",
-  "stars": 16067,
+  "stars": 16152,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T13:50:41Z",
+  "scanned_at": "2026-12-01T21:24:53Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -102,13 +102,22 @@
       }
     },
     "2026-11": {
-      "total": 234,
+      "total": 236,
       "ai": 27,
       "automation": 0,
       "merges": 1,
       "by_rule": {
         "cursor": 25,
         "claude_trailer": 2
+      }
+    },
+    "2026-12": {
+      "total": 4,
+      "ai": 1,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 1
       }
     }
   }

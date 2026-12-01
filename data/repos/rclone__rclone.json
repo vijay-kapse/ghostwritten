@@ -3,9 +3,9 @@
   "repo": "rclone/rclone",
   "org": "rclone",
   "language": "Go",
-  "stars": 61229,
+  "stars": 61443,
   "default_branch": "master",
-  "scanned_at": "2026-11-30T13:58:13Z",
+  "scanned_at": "2026-12-01T21:33:54Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -187,6 +187,13 @@
       "by_rule": {
         "claude_trailer": 7
       }
+    },
+    "2026-12": {
+      "total": 2,
+      "ai": 0,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {}
     }
   }
 }

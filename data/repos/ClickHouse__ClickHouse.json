@@ -3,45 +3,55 @@
   "repo": "ClickHouse/ClickHouse",
   "org": "ClickHouse",
   "language": "C++",
-  "stars": 51101,
+  "stars": 51283,
   "default_branch": "master",
-  "scanned_at": "2026-11-30T14:00:21Z",
-  "window_start": "2026-09-10",
+  "scanned_at": "2026-12-01T21:36:06Z",
+  "window_start": "2026-09-08",
   "complete": false,
   "months": {
     "2026-09": {
-      "total": 7504,
-      "ai": 3908,
-      "automation": 85,
-      "merges": 4482,
+      "total": 8386,
+      "ai": 4281,
+      "automation": 88,
+      "merges": 4867,
       "by_rule": {
-        "claude_trailer": 3860,
-        "cursor": 44,
+        "claude_trailer": 4219,
+        "cursor": 58,
         "copilot_author": 2,
         "copilot_trailer": 2
       }
     },
     "2026-10": {
-      "total": 9636,
-      "ai": 6575,
+      "total": 9763,
+      "ai": 6684,
       "automation": 53,
-      "merges": 5841,
+      "merges": 5901,
       "by_rule": {
-        "claude_trailer": 6543,
+        "claude_trailer": 6652,
         "cursor": 21,
         "copilot_trailer": 10,
         "copilot_author": 1
       }
     },
     "2026-11": {
-      "total": 8853,
-      "ai": 5989,
+      "total": 9584,
+      "ai": 6485,
       "automation": 21,
-      "merges": 5234,
+      "merges": 5531,
       "by_rule": {
-        "claude_trailer": 5960,
-        "cursor": 28,
+        "claude_trailer": 6455,
+        "cursor": 30,
         "copilot_trailer": 1
+      }
+    },
+    "2026-12": {
+      "total": 88,
+      "ai": 52,
+      "automation": 0,
+      "merges": 119,
+      "by_rule": {
+        "claude_trailer": 52,
+        "cursor": 1
       }
     }
   }

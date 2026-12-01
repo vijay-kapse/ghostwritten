@@ -3,21 +3,39 @@
   "repo": "can1357/oh-my-pi",
   "org": "can1357",
   "language": "TypeScript",
-  "stars": 39785,
+  "stars": 40303,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:06:08Z",
-  "window_start": "2026-11-03",
+  "scanned_at": "2026-12-01T21:42:42Z",
+  "window_start": "2026-10-23",
   "complete": false,
   "months": {
+    "2026-10": {
+      "total": 1378,
+      "ai": 13,
+      "automation": 0,
+      "merges": 487,
+      "by_rule": {
+        "claude_trailer": 13
+      }
+    },
     "2026-11": {
-      "total": 6693,
+      "total": 7367,
       "ai": 23,
-      "automation": 60,
-      "merges": 2019,
+      "automation": 77,
+      "merges": 2174,
       "by_rule": {
         "claude_trailer": 17,
         "cursor": 5,
         "devin": 1
+      }
+    },
+    "2026-12": {
+      "total": 140,
+      "ai": 12,
+      "automation": 6,
+      "merges": 57,
+      "by_rule": {
+        "claude_trailer": 12
       }
     }
   }

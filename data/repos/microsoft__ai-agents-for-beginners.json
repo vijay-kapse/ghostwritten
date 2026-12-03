@@ -5,7 +5,7 @@
   "language": "Jupyter Notebook",
   "stars": 81393,
   "default_branch": "main",
-  "scanned_at": "2026-12-01T21:45:56Z",
+  "scanned_at": "2026-12-03T03:01:05Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -206,12 +206,21 @@
       }
     },
     "2026-11": {
-      "total": 26,
+      "total": 46,
       "ai": 1,
       "automation": 0,
       "merges": 8,
       "by_rule": {
         "copilot_trailer": 1
+      }
+    },
+    "2026-12": {
+      "total": 3,
+      "ai": 2,
+      "automation": 0,
+      "merges": 4,
+      "by_rule": {
+        "copilot_trailer": 2
       }
     }
   }

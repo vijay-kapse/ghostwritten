@@ -3,9 +3,9 @@
   "repo": "fortra/impacket",
   "org": "fortra",
   "language": "Python",
-  "stars": 16299,
+  "stars": 16343,
   "default_branch": "master",
-  "scanned_at": "2026-11-30T14:36:48Z",
+  "scanned_at": "2026-12-03T02:38:46Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -175,6 +175,15 @@
       "automation": 0,
       "merges": 0,
       "by_rule": {}
+    },
+    "2026-12": {
+      "total": 4,
+      "ai": 1,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 1
+      }
     }
   }
 }

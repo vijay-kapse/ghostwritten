@@ -3,9 +3,9 @@
   "repo": "simular-ai/Agent-S",
   "org": "simular-ai",
   "language": "Python",
-  "stars": 13036,
+  "stars": 13093,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:32:28Z",
+  "scanned_at": "2026-12-03T02:33:40Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -136,12 +136,23 @@
       }
     },
     "2026-11": {
-      "total": 200,
-      "ai": 12,
+      "total": 206,
+      "ai": 14,
       "automation": 0,
       "merges": 40,
       "by_rule": {
-        "claude_trailer": 12
+        "claude_trailer": 12,
+        "codex_trailer": 2
+      }
+    },
+    "2026-12": {
+      "total": 33,
+      "ai": 2,
+      "automation": 0,
+      "merges": 19,
+      "by_rule": {
+        "claude_trailer": 1,
+        "codex_trailer": 1
       }
     }
   }

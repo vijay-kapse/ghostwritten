@@ -3,9 +3,9 @@
   "repo": "trinodb/trino",
   "org": "trinodb",
   "language": "Java",
-  "stars": 13542,
+  "stars": 13563,
   "default_branch": "master",
-  "scanned_at": "2026-11-30T14:29:59Z",
+  "scanned_at": "2026-12-03T02:31:04Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -177,6 +177,13 @@
       "total": 548,
       "ai": 0,
       "automation": 40,
+      "merges": 0,
+      "by_rule": {}
+    },
+    "2026-12": {
+      "total": 38,
+      "ai": 0,
+      "automation": 4,
       "merges": 0,
       "by_rule": {}
     }

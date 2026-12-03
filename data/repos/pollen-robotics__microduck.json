@@ -3,9 +3,9 @@
   "repo": "pollen-robotics/microduck",
   "org": "pollen-robotics",
   "language": "Rust",
-  "stars": 14021,
+  "stars": 14211,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:30:10Z",
+  "scanned_at": "2026-12-03T02:31:16Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -44,12 +44,21 @@
       }
     },
     "2026-11": {
-      "total": 223,
-      "ai": 123,
+      "total": 231,
+      "ai": 126,
       "automation": 1,
-      "merges": 110,
+      "merges": 113,
       "by_rule": {
-        "claude_trailer": 123
+        "claude_trailer": 126
+      }
+    },
+    "2026-12": {
+      "total": 8,
+      "ai": 4,
+      "automation": 0,
+      "merges": 8,
+      "by_rule": {
+        "claude_trailer": 4
       }
     }
   }

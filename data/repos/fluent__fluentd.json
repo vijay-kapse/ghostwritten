@@ -3,9 +3,9 @@
   "repo": "fluent/fluentd",
   "org": "fluent",
   "language": "Ruby",
-  "stars": 13625,
+  "stars": 13631,
   "default_branch": "master",
-  "scanned_at": "2026-11-30T14:29:14Z",
+  "scanned_at": "2026-12-03T02:30:30Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -178,6 +178,16 @@
       "by_rule": {
         "claude_trailer": 18,
         "claude_generated": 13
+      }
+    },
+    "2026-12": {
+      "total": 7,
+      "ai": 6,
+      "automation": 1,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 6,
+        "claude_generated": 4
       }
     }
   }

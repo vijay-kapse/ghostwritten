@@ -3,9 +3,9 @@
   "repo": "coder/coder",
   "org": "coder",
   "language": "Go",
-  "stars": 17466,
+  "stars": 17523,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:34:41Z",
+  "scanned_at": "2026-12-03T02:36:13Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -240,14 +240,24 @@
       }
     },
     "2026-11": {
-      "total": 572,
+      "total": 581,
       "ai": 35,
-      "automation": 53,
+      "automation": 54,
       "merges": 0,
       "by_rule": {
         "claude_trailer": 30,
         "claude_generated": 25,
         "cursor": 3
+      }
+    },
+    "2026-12": {
+      "total": 45,
+      "ai": 2,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 2,
+        "claude_generated": 1
       }
     }
   }

@@ -3,9 +3,9 @@
   "repo": "ceph/ceph",
   "org": "ceph",
   "language": "C++",
-  "stars": 17257,
+  "stars": 17286,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:34:50Z",
+  "scanned_at": "2026-12-03T02:36:26Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -164,7 +164,7 @@
       }
     },
     "2026-09": {
-      "total": 766,
+      "total": 767,
       "ai": 13,
       "automation": 0,
       "merges": 367,
@@ -173,24 +173,33 @@
       }
     },
     "2026-10": {
-      "total": 1032,
-      "ai": 23,
+      "total": 1036,
+      "ai": 24,
       "automation": 0,
       "merges": 414,
       "by_rule": {
-        "claude_trailer": 21,
+        "claude_trailer": 22,
         "copilot_trailer": 1,
         "cursor": 1
       }
     },
     "2026-11": {
-      "total": 695,
-      "ai": 24,
+      "total": 845,
+      "ai": 25,
       "automation": 0,
-      "merges": 456,
+      "merges": 507,
       "by_rule": {
         "claude_trailer": 16,
-        "cursor": 8
+        "cursor": 9
+      }
+    },
+    "2026-12": {
+      "total": 38,
+      "ai": 1,
+      "automation": 0,
+      "merges": 52,
+      "by_rule": {
+        "claude_trailer": 1
       }
     }
   }

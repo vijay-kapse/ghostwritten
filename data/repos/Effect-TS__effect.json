@@ -3,9 +3,9 @@
   "repo": "Effect-TS/effect",
   "org": "Effect-TS",
   "language": "TypeScript",
-  "stars": 17671,
+  "stars": 17800,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:34:23Z",
+  "scanned_at": "2026-12-03T02:35:51Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -195,14 +195,23 @@
       }
     },
     "2026-11": {
-      "total": 470,
-      "ai": 29,
+      "total": 471,
+      "ai": 30,
       "automation": 2,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 26,
+        "claude_trailer": 27,
         "cursor": 2,
         "amp_factory": 1
+      }
+    },
+    "2026-12": {
+      "total": 148,
+      "ai": 8,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 8
       }
     }
   }

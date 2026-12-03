@@ -5,7 +5,7 @@
   "language": "Rust",
   "stars": 39982,
   "default_branch": "main",
-  "scanned_at": "2026-12-01T21:41:20Z",
+  "scanned_at": "2026-12-03T02:56:53Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -180,6 +180,13 @@
       "by_rule": {
         "cursor": 1
       }
+    },
+    "2026-12": {
+      "total": 1,
+      "ai": 0,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {}
     }
   }
 }

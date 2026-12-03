@@ -3,9 +3,9 @@
   "repo": "hajimehoshi/ebiten",
   "org": "hajimehoshi",
   "language": "Go",
-  "stars": 13647,
+  "stars": 13676,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:29:14Z",
+  "scanned_at": "2026-12-03T02:30:29Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -183,13 +183,22 @@
       }
     },
     "2026-11": {
-      "total": 126,
-      "ai": 62,
+      "total": 127,
+      "ai": 63,
       "automation": 0,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 47,
+        "claude_trailer": 48,
         "codex_trailer": 15
+      }
+    },
+    "2026-12": {
+      "total": 7,
+      "ai": 3,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 3
       }
     }
   }

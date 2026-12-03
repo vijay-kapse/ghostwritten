@@ -3,9 +3,9 @@
   "repo": "plantuml/plantuml",
   "org": "plantuml",
   "language": "Java",
-  "stars": 13435,
+  "stars": 13457,
   "default_branch": "master",
-  "scanned_at": "2026-11-30T14:30:00Z",
+  "scanned_at": "2026-12-03T02:31:06Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -181,12 +181,21 @@
       }
     },
     "2026-11": {
-      "total": 159,
-      "ai": 85,
+      "total": 167,
+      "ai": 92,
       "automation": 8,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 85
+        "claude_trailer": 92
+      }
+    },
+    "2026-12": {
+      "total": 10,
+      "ai": 8,
+      "automation": 1,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 8
       }
     }
   }

@@ -5,7 +5,7 @@
   "language": "C#",
   "stars": 12106,
   "default_branch": "main",
-  "scanned_at": "2026-12-01T21:27:35Z",
+  "scanned_at": "2026-12-03T02:43:44Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -222,11 +222,13 @@
       }
     },
     "2026-12": {
-      "total": 2,
-      "ai": 0,
+      "total": 4,
+      "ai": 2,
       "automation": 0,
       "merges": 0,
-      "by_rule": {}
+      "by_rule": {
+        "copilot_trailer": 2
+      }
     }
   }
 }

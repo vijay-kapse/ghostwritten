@@ -5,7 +5,7 @@
   "language": "TypeScript",
   "stars": 26584,
   "default_branch": "main",
-  "scanned_at": "2026-12-01T21:55:25Z",
+  "scanned_at": "2026-12-03T03:10:28Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -148,11 +148,13 @@
       }
     },
     "2026-12": {
-      "total": 37,
-      "ai": 0,
-      "automation": 21,
+      "total": 78,
+      "ai": 3,
+      "automation": 48,
       "merges": 0,
-      "by_rule": {}
+      "by_rule": {
+        "claude_trailer": 3
+      }
     }
   }
 }

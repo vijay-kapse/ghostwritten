@@ -5,7 +5,7 @@
   "language": "PHP",
   "stars": 37696,
   "default_branch": "master",
-  "scanned_at": "2026-12-01T21:42:45Z",
+  "scanned_at": "2026-12-03T02:58:08Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -164,7 +164,7 @@
       }
     },
     "2026-09": {
-      "total": 575,
+      "total": 576,
       "ai": 1,
       "automation": 52,
       "merges": 293,
@@ -182,19 +182,19 @@
       }
     },
     "2026-11": {
-      "total": 478,
-      "ai": 13,
+      "total": 489,
+      "ai": 16,
       "automation": 53,
       "merges": 251,
       "by_rule": {
-        "claude_trailer": 13
+        "claude_trailer": 16
       }
     },
     "2026-12": {
-      "total": 15,
+      "total": 61,
       "ai": 1,
-      "automation": 1,
-      "merges": 36,
+      "automation": 4,
+      "merges": 69,
       "by_rule": {
         "claude_trailer": 1
       }

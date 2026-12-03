@@ -3,9 +3,9 @@
   "repo": "microsoft/mcp-for-beginners",
   "org": "microsoft",
   "language": "Jupyter Notebook",
-  "stars": 17713,
+  "stars": 17785,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:34:04Z",
+  "scanned_at": "2026-12-03T02:35:27Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -174,9 +174,9 @@
       }
     },
     "2026-10": {
-      "total": 8,
+      "total": 9,
       "ai": 3,
-      "automation": 47,
+      "automation": 55,
       "merges": 44,
       "by_rule": {
         "copilot_author": 2,
@@ -184,12 +184,21 @@
       }
     },
     "2026-11": {
-      "total": 16,
-      "ai": 12,
-      "automation": 0,
+      "total": 44,
+      "ai": 39,
+      "automation": 15,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 12
+        "claude_trailer": 39
+      }
+    },
+    "2026-12": {
+      "total": 14,
+      "ai": 7,
+      "automation": 0,
+      "merges": 50,
+      "by_rule": {
+        "copilot_trailer": 7
       }
     }
   }

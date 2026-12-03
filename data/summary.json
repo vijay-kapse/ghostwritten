@@ -1,26 +1,26 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-01T22:06:11Z",
+  "generated_at": "2026-12-03T03:18:27Z",
   "universe": {
     "repos": 5097,
     "scanned": 5097,
-    "covering_window": 5083,
-    "ranked": 1615,
+    "covering_window": 5082,
+    "ranked": 1617,
     "selection": "top by stars, plus on-demand lookups"
   },
   "window": "2026-09..2026-11",
-  "ai": 271701,
-  "total": 1847665,
-  "ai_share": 0.1471,
-  "median_repo_ai_share": 0.0345,
-  "share_repos_with_ai": 0.8149,
+  "ai": 263119,
+  "total": 1838121,
+  "ai_share": 0.1431,
+  "median_repo_ai_share": 0.0341,
+  "share_repos_with_ai": 0.8139,
   "mom_change": {
     "from": "2026-10",
     "to": "2026-11",
-    "from_share": 0.1538,
-    "to_share": 0.1599,
-    "change": 0.0061,
-    "repos": 5087
+    "from_share": 0.1493,
+    "to_share": 0.1534,
+    "change": 0.0041,
+    "repos": 5089
   },
   "min_commits": 100
 }

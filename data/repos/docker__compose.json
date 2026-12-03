@@ -5,7 +5,7 @@
   "language": "Go",
   "stars": 39176,
   "default_branch": "main",
-  "scanned_at": "2026-12-01T21:41:51Z",
+  "scanned_at": "2026-12-03T02:57:22Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -190,6 +190,13 @@
       "by_rule": {
         "claude_trailer": 12
       }
+    },
+    "2026-12": {
+      "total": 0,
+      "ai": 0,
+      "automation": 1,
+      "merges": 0,
+      "by_rule": {}
     }
   }
 }

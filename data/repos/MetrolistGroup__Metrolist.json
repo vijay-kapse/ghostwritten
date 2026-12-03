@@ -3,20 +3,30 @@
   "repo": "MetrolistGroup/Metrolist",
   "org": "MetrolistGroup",
   "language": "Kotlin",
-  "stars": 14920,
+  "stars": 15520,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:27:52Z",
+  "scanned_at": "2026-12-03T02:29:03Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
     "2026-11": {
-      "total": 1221,
+      "total": 1258,
       "ai": 10,
       "automation": 2,
       "merges": 12,
       "by_rule": {
         "claude_trailer": 5,
         "cursor": 5
+      }
+    },
+    "2026-12": {
+      "total": 212,
+      "ai": 6,
+      "automation": 2,
+      "merges": 2,
+      "by_rule": {
+        "claude_trailer": 4,
+        "copilot_trailer": 2
       }
     }
   }

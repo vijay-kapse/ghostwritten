@@ -3,9 +3,9 @@
   "repo": "MarlinFirmware/Marlin",
   "org": "MarlinFirmware",
   "language": "C++",
-  "stars": 17684,
+  "stars": 17691,
   "default_branch": "bugfix-2.1.x",
-  "scanned_at": "2026-11-30T14:34:06Z",
+  "scanned_at": "2026-12-03T02:35:29Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -182,6 +182,13 @@
         "claude_trailer": 14,
         "copilot_trailer": 2
       }
+    },
+    "2026-12": {
+      "total": 10,
+      "ai": 0,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {}
     }
   }
 }

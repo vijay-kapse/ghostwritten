@@ -3,9 +3,9 @@
   "repo": "dagster-io/dagster",
   "org": "dagster-io",
   "language": "Python",
-  "stars": 16467,
+  "stars": 16502,
   "default_branch": "master",
-  "scanned_at": "2026-11-30T14:36:24Z",
+  "scanned_at": "2026-12-03T02:38:12Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -199,13 +199,23 @@
       }
     },
     "2026-11": {
-      "total": 79,
-      "ai": 62,
+      "total": 82,
+      "ai": 65,
       "automation": 1,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 52,
-        "claude_generated": 44
+        "claude_trailer": 55,
+        "claude_generated": 46
+      }
+    },
+    "2026-12": {
+      "total": 16,
+      "ai": 10,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 10,
+        "claude_generated": 5
       }
     }
   }

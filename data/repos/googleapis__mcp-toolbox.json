@@ -3,9 +3,9 @@
   "repo": "googleapis/mcp-toolbox",
   "org": "googleapis",
   "language": "Go",
-  "stars": 16946,
+  "stars": 17027,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:35:45Z",
+  "scanned_at": "2026-12-03T02:37:23Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -194,12 +194,21 @@
       }
     },
     "2026-11": {
-      "total": 94,
-      "ai": 1,
+      "total": 100,
+      "ai": 2,
       "automation": 16,
       "merges": 0,
       "by_rule": {
-        "gemini": 1
+        "gemini": 2
+      }
+    },
+    "2026-12": {
+      "total": 24,
+      "ai": 1,
+      "automation": 1,
+      "merges": 0,
+      "by_rule": {
+        "claude_generated": 1
       }
     }
   }

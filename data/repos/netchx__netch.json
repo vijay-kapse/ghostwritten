@@ -3,10 +3,36 @@
   "repo": "netchx/netch",
   "org": "netchx",
   "language": "C#",
-  "stars": 17695,
-  "default_branch": "main",
-  "scanned_at": "2026-11-30T14:34:01Z",
+  "stars": 17965,
+  "default_branch": "v2",
+  "scanned_at": "2026-12-03T02:35:23Z",
   "window_start": "2025-01-01",
   "complete": true,
-  "months": {}
+  "months": {
+    "2026-10": {
+      "total": 35,
+      "ai": 14,
+      "automation": 0,
+      "merges": 1,
+      "by_rule": {
+        "claude_trailer": 14
+      }
+    },
+    "2026-11": {
+      "total": 33,
+      "ai": 3,
+      "automation": 4,
+      "merges": 1,
+      "by_rule": {
+        "claude_trailer": 3
+      }
+    },
+    "2026-12": {
+      "total": 1,
+      "ai": 0,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {}
+    }
+  }
 }

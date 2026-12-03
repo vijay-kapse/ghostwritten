@@ -3,9 +3,9 @@
   "repo": "ArduPilot/ardupilot",
   "org": "ArduPilot",
   "language": "C++",
-  "stars": 16420,
+  "stars": 16470,
   "default_branch": "master",
-  "scanned_at": "2026-11-30T14:36:39Z",
+  "scanned_at": "2026-12-03T02:38:34Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -196,13 +196,23 @@
       }
     },
     "2026-11": {
-      "total": 702,
+      "total": 708,
       "ai": 122,
       "automation": 0,
       "merges": 0,
       "by_rule": {
         "claude_trailer": 121,
         "cursor": 1
+      }
+    },
+    "2026-12": {
+      "total": 62,
+      "ai": 15,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 8,
+        "cursor": 7
       }
     }
   }

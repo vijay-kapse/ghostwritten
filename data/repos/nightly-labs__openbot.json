@@ -5,27 +5,45 @@
   "language": "TypeScript",
   "stars": 13337,
   "default_branch": "main",
-  "scanned_at": "2026-12-01T21:22:39Z",
-  "window_start": "2026-11-10",
+  "scanned_at": "2026-12-03T02:39:47Z",
+  "window_start": "2026-09-14",
   "complete": false,
   "months": {
-    "2026-11": {
-      "total": 2875,
-      "ai": 2121,
+    "2026-09": {
+      "total": 523,
+      "ai": 121,
+      "automation": 0,
+      "merges": 1,
+      "by_rule": {
+        "claude_trailer": 121
+      }
+    },
+    "2026-10": {
+      "total": 1496,
+      "ai": 1199,
       "automation": 14,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 2121,
-        "devin": 1
+        "claude_trailer": 1199
+      }
+    },
+    "2026-11": {
+      "total": 3634,
+      "ai": 2622,
+      "automation": 21,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 2596,
+        "devin": 27
       }
     },
     "2026-12": {
-      "total": 111,
-      "ai": 87,
+      "total": 227,
+      "ai": 162,
       "automation": 0,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 87
+        "claude_trailer": 162
       }
     }
   }

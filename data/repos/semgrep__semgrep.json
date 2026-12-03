@@ -3,9 +3,9 @@
   "repo": "semgrep/semgrep",
   "org": "semgrep",
   "language": "C",
-  "stars": 17921,
+  "stars": 18125,
   "default_branch": "develop",
-  "scanned_at": "2026-11-30T14:34:22Z",
+  "scanned_at": "2026-12-03T02:35:50Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -185,15 +185,22 @@
       }
     },
     "2026-11": {
-      "total": 39,
+      "total": 54,
       "ai": 4,
-      "automation": 10,
+      "automation": 11,
       "merges": 0,
       "by_rule": {
         "claude_generated": 2,
         "claude_trailer": 1,
         "cursor": 1
       }
+    },
+    "2026-12": {
+      "total": 13,
+      "ai": 0,
+      "automation": 6,
+      "merges": 0,
+      "by_rule": {}
     }
   }
 }

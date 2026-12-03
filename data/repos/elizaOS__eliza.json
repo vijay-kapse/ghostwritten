@@ -5,27 +5,28 @@
   "language": "Java",
   "stars": 19943,
   "default_branch": "develop",
-  "scanned_at": "2026-12-01T21:59:49Z",
-  "window_start": "2026-11-23",
+  "scanned_at": "2026-12-03T03:14:46Z",
+  "window_start": "2026-11-14",
   "complete": false,
   "months": {
     "2026-11": {
-      "total": 1473,
-      "ai": 649,
+      "total": 3002,
+      "ai": 935,
       "automation": 1,
-      "merges": 959,
+      "merges": 1734,
       "by_rule": {
-        "claude_trailer": 648,
+        "claude_trailer": 934,
         "cursor": 1
       }
     },
     "2026-12": {
-      "total": 378,
-      "ai": 101,
+      "total": 748,
+      "ai": 148,
       "automation": 0,
-      "merges": 189,
+      "merges": 423,
       "by_rule": {
-        "claude_trailer": 101
+        "claude_trailer": 141,
+        "copilot_trailer": 7
       }
     }
   }

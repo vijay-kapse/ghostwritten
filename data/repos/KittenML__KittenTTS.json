@@ -3,9 +3,9 @@
   "repo": "KittenML/KittenTTS",
   "org": "KittenML",
   "language": "Python",
-  "stars": 17069,
+  "stars": 17153,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:35:43Z",
+  "scanned_at": "2026-12-03T02:37:19Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -54,12 +54,21 @@
       }
     },
     "2026-11": {
-      "total": 13,
-      "ai": 8,
+      "total": 17,
+      "ai": 10,
       "automation": 0,
       "merges": 4,
       "by_rule": {
-        "claude_trailer": 8
+        "claude_trailer": 10
+      }
+    },
+    "2026-12": {
+      "total": 6,
+      "ai": 3,
+      "automation": 0,
+      "merges": 3,
+      "by_rule": {
+        "claude_trailer": 3
       }
     }
   }

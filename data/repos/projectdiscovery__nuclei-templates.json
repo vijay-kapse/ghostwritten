@@ -3,9 +3,9 @@
   "repo": "projectdiscovery/nuclei-templates",
   "org": "projectdiscovery",
   "language": "JavaScript",
-  "stars": 13396,
+  "stars": 13455,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:30:55Z",
+  "scanned_at": "2026-12-03T02:31:53Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -198,14 +198,21 @@
       }
     },
     "2026-11": {
-      "total": 1760,
-      "ai": 31,
+      "total": 1843,
+      "ai": 38,
       "automation": 13,
-      "merges": 328,
+      "merges": 333,
       "by_rule": {
-        "claude_trailer": 17,
+        "claude_trailer": 24,
         "cursor": 14
       }
+    },
+    "2026-12": {
+      "total": 214,
+      "ai": 0,
+      "automation": 1,
+      "merges": 60,
+      "by_rule": {}
     }
   }
 }

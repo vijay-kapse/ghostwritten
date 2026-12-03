@@ -3,9 +3,9 @@
   "repo": "pion/webrtc",
   "org": "pion",
   "language": "Go",
-  "stars": 16919,
+  "stars": 16936,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:35:41Z",
+  "scanned_at": "2026-12-03T02:37:15Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -175,6 +175,13 @@
       "by_rule": {
         "claude_trailer": 1
       }
+    },
+    "2026-12": {
+      "total": 0,
+      "ai": 0,
+      "automation": 1,
+      "merges": 0,
+      "by_rule": {}
     }
   }
 }

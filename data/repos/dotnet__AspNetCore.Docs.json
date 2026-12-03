@@ -3,9 +3,9 @@
   "repo": "dotnet/AspNetCore.Docs",
   "org": "dotnet",
   "language": "C#",
-  "stars": 13159,
+  "stars": 13158,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:31:16Z",
+  "scanned_at": "2026-12-03T02:32:18Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -217,13 +217,23 @@
       }
     },
     "2026-11": {
-      "total": 83,
+      "total": 88,
       "ai": 19,
-      "automation": 21,
+      "automation": 23,
       "merges": 0,
       "by_rule": {
         "copilot_trailer": 16,
         "copilot_author": 10
+      }
+    },
+    "2026-12": {
+      "total": 16,
+      "ai": 7,
+      "automation": 11,
+      "merges": 0,
+      "by_rule": {
+        "copilot_trailer": 6,
+        "copilot_author": 1
       }
     }
   }

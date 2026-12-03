@@ -3,9 +3,9 @@
   "repo": "chenhg5/cc-connect",
   "org": "chenhg5",
   "language": "Go",
-  "stars": 16474,
+  "stars": 16543,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:36:51Z",
+  "scanned_at": "2026-12-03T02:38:50Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -94,7 +94,7 @@
       }
     },
     "2026-10": {
-      "total": 128,
+      "total": 129,
       "ai": 14,
       "automation": 0,
       "merges": 72,
@@ -103,14 +103,21 @@
       }
     },
     "2026-11": {
-      "total": 253,
-      "ai": 72,
+      "total": 269,
+      "ai": 83,
       "automation": 0,
       "merges": 231,
       "by_rule": {
-        "claude_trailer": 65,
+        "claude_trailer": 76,
         "cursor": 7
       }
+    },
+    "2026-12": {
+      "total": 11,
+      "ai": 0,
+      "automation": 0,
+      "merges": 17,
+      "by_rule": {}
     }
   }
 }

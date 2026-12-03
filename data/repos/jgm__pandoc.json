@@ -5,7 +5,7 @@
   "language": "Haskell",
   "stars": 47166,
   "default_branch": "main",
-  "scanned_at": "2026-12-01T21:37:43Z",
+  "scanned_at": "2026-12-03T02:53:38Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -191,11 +191,13 @@
       }
     },
     "2026-12": {
-      "total": 1,
-      "ai": 0,
+      "total": 3,
+      "ai": 2,
       "automation": 0,
       "merges": 0,
-      "by_rule": {}
+      "by_rule": {
+        "claude_trailer": 2
+      }
     }
   }
 }

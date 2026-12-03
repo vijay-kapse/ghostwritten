@@ -3,9 +3,9 @@
   "repo": "capnproto/capnproto",
   "org": "capnproto",
   "language": "C++",
-  "stars": 13260,
+  "stars": 13265,
   "default_branch": "v2",
-  "scanned_at": "2026-11-30T14:31:00Z",
+  "scanned_at": "2026-12-03T02:31:59Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -177,12 +177,21 @@
       }
     },
     "2026-11": {
-      "total": 33,
+      "total": 36,
       "ai": 17,
       "automation": 0,
       "merges": 7,
       "by_rule": {
         "claude_trailer": 17
+      }
+    },
+    "2026-12": {
+      "total": 5,
+      "ai": 1,
+      "automation": 0,
+      "merges": 1,
+      "by_rule": {
+        "claude_trailer": 1
       }
     }
   }

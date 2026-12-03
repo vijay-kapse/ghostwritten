@@ -3,9 +3,9 @@
   "repo": "Comfy-Org/ComfyUI-Manager",
   "org": "Comfy-Org",
   "language": "Python",
-  "stars": 16925,
+  "stars": 16995,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:35:54Z",
+  "scanned_at": "2026-12-03T02:37:37Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -198,12 +198,21 @@
       }
     },
     "2026-11": {
-      "total": 129,
+      "total": 138,
       "ai": 7,
       "automation": 0,
-      "merges": 47,
+      "merges": 50,
       "by_rule": {
         "claude_trailer": 7
+      }
+    },
+    "2026-12": {
+      "total": 12,
+      "ai": 1,
+      "automation": 0,
+      "merges": 1,
+      "by_rule": {
+        "claude_trailer": 1
       }
     }
   }

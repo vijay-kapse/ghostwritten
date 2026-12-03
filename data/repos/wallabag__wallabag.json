@@ -3,9 +3,9 @@
   "repo": "wallabag/wallabag",
   "org": "wallabag",
   "language": "PHP",
-  "stars": 13065,
+  "stars": 13076,
   "default_branch": "master",
-  "scanned_at": "2026-11-30T14:31:46Z",
+  "scanned_at": "2026-12-03T02:32:52Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -170,6 +170,13 @@
       "ai": 0,
       "automation": 40,
       "merges": 145,
+      "by_rule": {}
+    },
+    "2026-12": {
+      "total": 1,
+      "ai": 0,
+      "automation": 3,
+      "merges": 4,
       "by_rule": {}
     }
   }

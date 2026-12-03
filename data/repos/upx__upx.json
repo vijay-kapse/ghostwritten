@@ -3,9 +3,9 @@
   "repo": "upx/upx",
   "org": "upx",
   "language": "C++",
-  "stars": 18026,
+  "stars": 18050,
   "default_branch": "devel",
-  "scanned_at": "2026-11-30T14:33:34Z",
+  "scanned_at": "2026-12-03T02:34:53Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -71,6 +71,15 @@
       "automation": 0,
       "merges": 0,
       "by_rule": {}
+    },
+    "2026-12": {
+      "total": 3,
+      "ai": 1,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 1
+      }
     }
   }
 }

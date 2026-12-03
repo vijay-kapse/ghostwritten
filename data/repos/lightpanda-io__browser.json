@@ -5,7 +5,7 @@
   "language": "Zig",
   "stars": 42814,
   "default_branch": "main",
-  "scanned_at": "2026-12-01T21:41:05Z",
+  "scanned_at": "2026-12-03T02:56:47Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -177,7 +177,7 @@
       }
     },
     "2026-11": {
-      "total": 736,
+      "total": 740,
       "ai": 14,
       "automation": 43,
       "merges": 408,
@@ -186,11 +186,13 @@
       }
     },
     "2026-12": {
-      "total": 10,
-      "ai": 0,
-      "automation": 2,
-      "merges": 8,
-      "by_rule": {}
+      "total": 65,
+      "ai": 1,
+      "automation": 5,
+      "merges": 46,
+      "by_rule": {
+        "claude_trailer": 1
+      }
     }
   }
 }

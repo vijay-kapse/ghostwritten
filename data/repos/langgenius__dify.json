@@ -5,7 +5,7 @@
   "language": "Python",
   "stars": 162239,
   "default_branch": "main",
-  "scanned_at": "2026-12-01T21:33:00Z",
+  "scanned_at": "2026-12-03T02:49:06Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -259,11 +259,14 @@
       }
     },
     "2026-12": {
-      "total": 48,
-      "ai": 0,
-      "automation": 0,
+      "total": 134,
+      "ai": 4,
+      "automation": 5,
       "merges": 0,
-      "by_rule": {}
+      "by_rule": {
+        "claude_trailer": 2,
+        "devin": 2
+      }
     }
   }
 }

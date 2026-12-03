@@ -3,9 +3,9 @@
   "repo": "apache/doris",
   "org": "apache",
   "language": "Java",
-  "stars": 16259,
+  "stars": 16283,
   "default_branch": "master",
-  "scanned_at": "2026-11-30T14:36:57Z",
+  "scanned_at": "2026-12-03T02:39:01Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -198,7 +198,7 @@
       }
     },
     "2026-11": {
-      "total": 425,
+      "total": 429,
       "ai": 23,
       "automation": 0,
       "merges": 0,
@@ -206,6 +206,15 @@
         "claude_trailer": 21,
         "claude_generated": 5,
         "codex_trailer": 1
+      }
+    },
+    "2026-12": {
+      "total": 63,
+      "ai": 1,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 1
       }
     }
   }

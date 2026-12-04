@@ -5,7 +5,7 @@
   "language": "Java",
   "stars": 16017,
   "default_branch": "main",
-  "scanned_at": "2026-12-03T02:40:48Z",
+  "scanned_at": "2026-12-04T04:35:23Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -191,7 +191,7 @@
       }
     },
     "2026-11": {
-      "total": 546,
+      "total": 548,
       "ai": 12,
       "automation": 67,
       "merges": 464,
@@ -200,12 +200,12 @@
       }
     },
     "2026-12": {
-      "total": 34,
-      "ai": 2,
-      "automation": 3,
-      "merges": 67,
+      "total": 46,
+      "ai": 4,
+      "automation": 4,
+      "merges": 82,
       "by_rule": {
-        "claude_trailer": 2
+        "claude_trailer": 4
       }
     }
   }

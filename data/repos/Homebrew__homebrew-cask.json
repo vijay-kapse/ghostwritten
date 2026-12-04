@@ -5,24 +5,24 @@
   "language": "Ruby",
   "stars": 22333,
   "default_branch": "main",
-  "scanned_at": "2026-12-03T03:11:16Z",
-  "window_start": "2026-11-26",
+  "scanned_at": "2026-12-04T05:01:33Z",
+  "window_start": "2026-11-22",
   "complete": false,
   "months": {
     "2026-11": {
-      "total": 3576,
-      "ai": 1,
+      "total": 4748,
+      "ai": 8,
       "automation": 1,
-      "merges": 980,
+      "merges": 2108,
       "by_rule": {
-        "claude_trailer": 1
+        "claude_trailer": 8
       }
     },
     "2026-12": {
-      "total": 637,
+      "total": 988,
       "ai": 0,
       "automation": 0,
-      "merges": 625,
+      "merges": 972,
       "by_rule": {}
     }
   }

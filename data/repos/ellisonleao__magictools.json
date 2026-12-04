@@ -5,7 +5,7 @@
   "language": "Markdown",
   "stars": 17920,
   "default_branch": "main",
-  "scanned_at": "2026-12-03T02:35:18Z",
+  "scanned_at": "2026-12-04T04:32:08Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -137,11 +137,13 @@
       }
     },
     "2026-12": {
-      "total": 2,
-      "ai": 0,
+      "total": 9,
+      "ai": 2,
       "automation": 0,
       "merges": 0,
-      "by_rule": {}
+      "by_rule": {
+        "claude_trailer": 2
+      }
     }
   }
 }

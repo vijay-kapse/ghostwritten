@@ -5,7 +5,7 @@
   "language": "Kotlin",
   "stars": 30018,
   "default_branch": "main",
-  "scanned_at": "2026-12-03T03:04:21Z",
+  "scanned_at": "2026-12-04T04:55:32Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -119,6 +119,15 @@
       "merges": 38,
       "by_rule": {
         "claude_trailer": 88
+      }
+    },
+    "2026-12": {
+      "total": 1,
+      "ai": 1,
+      "automation": 0,
+      "merges": 1,
+      "by_rule": {
+        "claude_trailer": 1
       }
     }
   }

@@ -5,17 +5,71 @@
   "language": "C",
   "stars": 49449,
   "default_branch": "main",
-  "scanned_at": "2026-12-03T02:53:13Z",
-  "window_start": "2026-09-04",
+  "scanned_at": "2026-12-04T04:45:40Z",
+  "window_start": "2026-03-17",
   "complete": false,
   "months": {
-    "2026-09": {
-      "total": 438,
-      "ai": 59,
-      "automation": 5,
-      "merges": 260,
+    "2026-03": {
+      "total": 232,
+      "ai": 29,
+      "automation": 9,
+      "merges": 21,
       "by_rule": {
-        "claude_trailer": 56,
+        "claude_trailer": 29
+      }
+    },
+    "2026-04": {
+      "total": 101,
+      "ai": 0,
+      "automation": 2,
+      "merges": 4,
+      "by_rule": {}
+    },
+    "2026-05": {
+      "total": 207,
+      "ai": 3,
+      "automation": 8,
+      "merges": 2,
+      "by_rule": {
+        "claude_trailer": 3
+      }
+    },
+    "2026-06": {
+      "total": 370,
+      "ai": 8,
+      "automation": 7,
+      "merges": 50,
+      "by_rule": {
+        "claude_trailer": 8
+      }
+    },
+    "2026-07": {
+      "total": 597,
+      "ai": 14,
+      "automation": 5,
+      "merges": 284,
+      "by_rule": {
+        "claude_trailer": 9,
+        "cursor": 5
+      }
+    },
+    "2026-08": {
+      "total": 505,
+      "ai": 12,
+      "automation": 8,
+      "merges": 251,
+      "by_rule": {
+        "claude_trailer": 10,
+        "cursor": 2
+      }
+    },
+    "2026-09": {
+      "total": 503,
+      "ai": 73,
+      "automation": 5,
+      "merges": 332,
+      "by_rule": {
+        "claude_trailer": 70,
         "cursor": 3
       }
     },
@@ -29,21 +83,21 @@
       }
     },
     "2026-11": {
-      "total": 269,
+      "total": 308,
       "ai": 3,
-      "automation": 13,
-      "merges": 298,
+      "automation": 15,
+      "merges": 300,
       "by_rule": {
         "claude_trailer": 3
       }
     },
     "2026-12": {
-      "total": 6,
-      "ai": 2,
-      "automation": 0,
-      "merges": 12,
+      "total": 39,
+      "ai": 3,
+      "automation": 1,
+      "merges": 41,
       "by_rule": {
-        "claude_trailer": 2
+        "claude_trailer": 3
       }
     }
   }

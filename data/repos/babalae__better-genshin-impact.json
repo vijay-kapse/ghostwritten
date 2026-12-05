@@ -5,7 +5,7 @@
   "language": "C#",
   "stars": 18462,
   "default_branch": "refactor/20260930",
-  "scanned_at": "2026-12-04T04:32:24Z",
+  "scanned_at": "2026-12-05T12:10:23Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -171,21 +171,23 @@
       "by_rule": {}
     },
     "2026-11": {
-      "total": 55,
+      "total": 59,
       "ai": 5,
       "automation": 0,
-      "merges": 11,
+      "merges": 12,
       "by_rule": {
         "claude_trailer": 4,
         "copilot_trailer": 1
       }
     },
     "2026-12": {
-      "total": 1,
-      "ai": 0,
+      "total": 11,
+      "ai": 2,
       "automation": 0,
-      "merges": 0,
-      "by_rule": {}
+      "merges": 2,
+      "by_rule": {
+        "claude_trailer": 2
+      }
     }
   }
 }

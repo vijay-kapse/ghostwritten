@@ -5,7 +5,7 @@
   "language": "Python",
   "stars": 44427,
   "default_branch": "master",
-  "scanned_at": "2026-12-04T04:46:41Z",
+  "scanned_at": "2026-12-05T12:21:56Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -256,13 +256,13 @@
       }
     },
     "2026-12": {
-      "total": 86,
-      "ai": 54,
+      "total": 106,
+      "ai": 63,
       "automation": 0,
       "merges": 0,
       "by_rule": {
-        "claude_generated": 51,
-        "claude_trailer": 46,
+        "claude_generated": 59,
+        "claude_trailer": 55,
         "gemini": 2,
         "copilot_trailer": 1
       }

@@ -5,15 +5,15 @@
   "language": "JavaScript",
   "stars": 14003,
   "default_branch": "main",
-  "scanned_at": "2026-12-04T04:28:29Z",
-  "window_start": "2026-04-14",
+  "scanned_at": "2026-12-05T12:07:02Z",
+  "window_start": "2026-04-03",
   "complete": false,
   "months": {
     "2026-04": {
-      "total": 4157,
+      "total": 6549,
       "ai": 4,
-      "automation": 12,
-      "merges": 10,
+      "automation": 16,
+      "merges": 14,
       "by_rule": {
         "claude_trailer": 4
       }
@@ -91,10 +91,10 @@
       }
     },
     "2026-12": {
-      "total": 1105,
+      "total": 1652,
       "ai": 2,
       "automation": 1,
-      "merges": 5,
+      "merges": 6,
       "by_rule": {
         "codex_trailer": 2
       }

@@ -5,7 +5,7 @@
   "language": "Clojure",
   "stars": 50750,
   "default_branch": "master",
-  "scanned_at": "2026-12-04T04:45:10Z",
+  "scanned_at": "2026-12-05T12:20:48Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -235,12 +235,12 @@
       }
     },
     "2026-12": {
-      "total": 216,
-      "ai": 120,
-      "automation": 42,
+      "total": 259,
+      "ai": 128,
+      "automation": 50,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 120
+        "claude_trailer": 128
       }
     }
   }

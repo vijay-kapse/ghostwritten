@@ -5,7 +5,7 @@
   "language": "Dart",
   "stars": 34681,
   "default_branch": "main",
-  "scanned_at": "2026-12-04T04:51:46Z",
+  "scanned_at": "2026-12-05T12:26:20Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -175,6 +175,15 @@
       "merges": 26,
       "by_rule": {
         "claude_trailer": 122
+      }
+    },
+    "2026-12": {
+      "total": 32,
+      "ai": 27,
+      "automation": 0,
+      "merges": 2,
+      "by_rule": {
+        "claude_trailer": 27
       }
     }
   }

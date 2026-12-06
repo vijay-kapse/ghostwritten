@@ -5,7 +5,7 @@
   "language": "Swift",
   "stars": 17146,
   "default_branch": "main",
-  "scanned_at": "2026-12-05T12:11:57Z",
+  "scanned_at": "2026-12-06T12:10:04Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -96,11 +96,13 @@
       }
     },
     "2026-12": {
-      "total": 4,
-      "ai": 0,
+      "total": 7,
+      "ai": 3,
       "automation": 0,
-      "merges": 12,
-      "by_rule": {}
+      "merges": 14,
+      "by_rule": {
+        "claude_trailer": 3
+      }
     }
   }
 }

@@ -5,7 +5,7 @@
   "language": "Rust",
   "stars": 18979,
   "default_branch": "main",
-  "scanned_at": "2026-12-06T12:35:02Z",
+  "scanned_at": "2026-12-07T14:19:34Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -202,13 +202,13 @@
       }
     },
     "2026-12": {
-      "total": 29,
-      "ai": 14,
+      "total": 35,
+      "ai": 17,
       "automation": 1,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 9,
-        "codex_trailer": 5
+        "claude_trailer": 10,
+        "codex_trailer": 7
       }
     }
   }

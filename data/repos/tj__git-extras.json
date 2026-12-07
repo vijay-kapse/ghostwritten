@@ -5,7 +5,7 @@
   "language": "Shell",
   "stars": 18133,
   "default_branch": "main",
-  "scanned_at": "2026-12-06T12:08:04Z",
+  "scanned_at": "2026-12-07T13:46:04Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -156,11 +156,13 @@
       "by_rule": {}
     },
     "2026-12": {
-      "total": 3,
-      "ai": 0,
+      "total": 6,
+      "ai": 1,
       "automation": 0,
       "merges": 0,
-      "by_rule": {}
+      "by_rule": {
+        "copilot_trailer": 1
+      }
     }
   }
 }

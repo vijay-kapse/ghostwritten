@@ -5,28 +5,29 @@
   "language": "C++",
   "stars": 51283,
   "default_branch": "master",
-  "scanned_at": "2026-12-06T12:18:50Z",
-  "window_start": "2026-08-26",
+  "scanned_at": "2026-12-07T13:59:08Z",
+  "window_start": "2026-08-23",
   "complete": false,
   "months": {
     "2026-08": {
-      "total": 1946,
-      "ai": 597,
-      "automation": 27,
-      "merges": 1069,
+      "total": 3124,
+      "ai": 926,
+      "automation": 35,
+      "merges": 1592,
       "by_rule": {
-        "claude_trailer": 589,
-        "cursor": 6,
-        "copilot_trailer": 2
+        "claude_trailer": 914,
+        "cursor": 10,
+        "copilot_trailer": 2,
+        "copilot_author": 1
       }
     },
     "2026-09": {
-      "total": 11667,
-      "ai": 5447,
+      "total": 11727,
+      "ai": 5481,
       "automation": 93,
-      "merges": 6441,
+      "merges": 6471,
       "by_rule": {
-        "claude_trailer": 5368,
+        "claude_trailer": 5402,
         "cursor": 66,
         "copilot_trailer": 6,
         "amp_factory": 5,
@@ -34,35 +35,35 @@
       }
     },
     "2026-10": {
-      "total": 9945,
-      "ai": 6838,
+      "total": 10106,
+      "ai": 6998,
       "automation": 53,
-      "merges": 5962,
+      "merges": 6020,
       "by_rule": {
-        "claude_trailer": 6797,
+        "claude_trailer": 6957,
         "cursor": 30,
         "copilot_trailer": 10,
         "copilot_author": 1
       }
     },
     "2026-11": {
-      "total": 10433,
-      "ai": 7045,
+      "total": 10595,
+      "ai": 7206,
       "automation": 21,
-      "merges": 5797,
+      "merges": 5855,
       "by_rule": {
-        "claude_trailer": 7003,
-        "cursor": 41,
+        "claude_trailer": 7163,
+        "cursor": 42,
         "copilot_trailer": 2
       }
     },
     "2026-12": {
-      "total": 1424,
-      "ai": 1095,
+      "total": 1656,
+      "ai": 1289,
       "automation": 0,
-      "merges": 904,
+      "merges": 1011,
       "by_rule": {
-        "claude_trailer": 1085,
+        "claude_trailer": 1279,
         "cursor": 11
       }
     }

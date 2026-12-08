@@ -5,7 +5,7 @@
   "language": "Mojo",
   "stars": 30235,
   "default_branch": "main",
-  "scanned_at": "2026-12-07T14:09:01Z",
+  "scanned_at": "2026-12-08T15:05:48Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -202,7 +202,7 @@
       }
     },
     "2026-11": {
-      "total": 2139,
+      "total": 2141,
       "ai": 25,
       "automation": 1,
       "merges": 21,
@@ -213,14 +213,14 @@
       }
     },
     "2026-12": {
-      "total": 400,
-      "ai": 10,
+      "total": 591,
+      "ai": 16,
       "automation": 0,
-      "merges": 4,
+      "merges": 7,
       "by_rule": {
-        "cursor": 8,
-        "copilot_trailer": 1,
-        "other_bot_agent": 1
+        "cursor": 13,
+        "other_bot_agent": 2,
+        "copilot_trailer": 1
       }
     }
   }

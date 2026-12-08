@@ -5,27 +5,27 @@
   "language": "Ruby",
   "stars": 22333,
   "default_branch": "main",
-  "scanned_at": "2026-12-07T14:15:39Z",
-  "window_start": "2026-11-10",
+  "scanned_at": "2026-12-08T15:12:53Z",
+  "window_start": "2026-11-05",
   "complete": false,
   "months": {
     "2026-11": {
-      "total": 8606,
-      "ai": 18,
-      "automation": 3,
-      "merges": 5549,
+      "total": 9989,
+      "ai": 21,
+      "automation": 4,
+      "merges": 6765,
       "by_rule": {
-        "claude_trailer": 17,
+        "claude_trailer": 20,
         "copilot_trailer": 1
       }
     },
     "2026-12": {
-      "total": 1796,
-      "ai": 6,
+      "total": 1958,
+      "ai": 7,
       "automation": 1,
-      "merges": 1731,
+      "merges": 1879,
       "by_rule": {
-        "claude_trailer": 6
+        "claude_trailer": 7
       }
     }
   }

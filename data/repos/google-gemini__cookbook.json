@@ -3,9 +3,9 @@
   "repo": "google-gemini/cookbook",
   "org": "google-gemini",
   "language": "Jupyter Notebook",
-  "stars": 18095,
+  "stars": 18180,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T14:41:16Z",
+  "scanned_at": "2026-12-09T17:11:33Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -189,11 +189,13 @@
       }
     },
     "2026-12": {
-      "total": 8,
-      "ai": 0,
+      "total": 18,
+      "ai": 1,
       "automation": 0,
       "merges": 0,
-      "by_rule": {}
+      "by_rule": {
+        "gemini": 1
+      }
     }
   }
 }

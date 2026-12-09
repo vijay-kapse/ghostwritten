@@ -3,9 +3,9 @@
   "repo": "Edge0-AI/Edge0",
   "org": "Edge0-AI",
   "language": "C++",
-  "stars": 12292,
+  "stars": 11866,
   "default_branch": "main",
-  "scanned_at": "2026-11-30T14:15:50Z",
+  "scanned_at": "2026-12-09T17:01:41Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -29,13 +29,22 @@
       }
     },
     "2026-11": {
-      "total": 117,
+      "total": 120,
       "ai": 7,
       "automation": 0,
       "merges": 55,
       "by_rule": {
         "cursor": 4,
         "claude_trailer": 3
+      }
+    },
+    "2026-12": {
+      "total": 1,
+      "ai": 1,
+      "automation": 0,
+      "merges": 3,
+      "by_rule": {
+        "claude_trailer": 1
       }
     }
   }

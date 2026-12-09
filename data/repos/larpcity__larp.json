@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "repo": "larpcity/larp",
+  "org": "larpcity",
+  "language": "HLSL",
+  "stars": 13634,
+  "default_branch": "main",
+  "scanned_at": "2026-12-09T16:58:52Z",
+  "window_start": "2025-01-01",
+  "complete": true,
+  "months": {
+    "2026-12": {
+      "total": 719,
+      "ai": 179,
+      "automation": 0,
+      "merges": 154,
+      "by_rule": {
+        "claude_trailer": 176,
+        "codex_trailer": 1,
+        "cursor": 1,
+        "devin": 1
+      }
+    }
+  }
+}

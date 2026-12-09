@@ -3,9 +3,9 @@
   "repo": "anchore/grype",
   "org": "anchore",
   "language": "Go",
-  "stars": 13387,
+  "stars": 13436,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T14:38:55Z",
+  "scanned_at": "2026-12-09T17:08:59Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -179,11 +179,13 @@
       }
     },
     "2026-12": {
-      "total": 8,
-      "ai": 0,
+      "total": 11,
+      "ai": 1,
       "automation": 8,
       "merges": 0,
-      "by_rule": {}
+      "by_rule": {
+        "claude_trailer": 1
+      }
     }
   }
 }

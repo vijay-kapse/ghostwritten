@@ -3,9 +3,9 @@
   "repo": "trycua/cua",
   "org": "trycua",
   "language": "Rust",
-  "stars": 33633,
+  "stars": 35234,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T15:03:23Z",
+  "scanned_at": "2026-12-09T17:34:35Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -222,12 +222,12 @@
       }
     },
     "2026-12": {
-      "total": 91,
-      "ai": 73,
-      "automation": 112,
+      "total": 104,
+      "ai": 85,
+      "automation": 122,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 73
+        "claude_trailer": 85
       }
     }
   }

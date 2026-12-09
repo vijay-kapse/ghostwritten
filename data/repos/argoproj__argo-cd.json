@@ -3,9 +3,9 @@
   "repo": "argoproj/argo-cd",
   "org": "argoproj",
   "language": "Go",
-  "stars": 24734,
+  "stars": 24789,
   "default_branch": "master",
-  "scanned_at": "2026-12-08T15:09:57Z",
+  "scanned_at": "2026-12-09T17:41:59Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -207,12 +207,12 @@
       }
     },
     "2026-12": {
-      "total": 53,
-      "ai": 18,
-      "automation": 26,
+      "total": 63,
+      "ai": 25,
+      "automation": 35,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 17,
+        "claude_trailer": 24,
         "copilot_trailer": 1
       }
     }

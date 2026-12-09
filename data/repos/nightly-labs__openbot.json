@@ -3,9 +3,9 @@
   "repo": "nightly-labs/openbot",
   "org": "nightly-labs",
   "language": "TypeScript",
-  "stars": 13337,
+  "stars": 15629,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T14:44:36Z",
+  "scanned_at": "2026-12-09T17:15:05Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -46,12 +46,12 @@
       }
     },
     "2026-12": {
-      "total": 924,
-      "ai": 648,
+      "total": 1024,
+      "ai": 703,
       "automation": 4,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 648
+        "claude_trailer": 703
       }
     }
   }

@@ -3,9 +3,9 @@
   "repo": "lobehub/lobehub",
   "org": "lobehub",
   "language": "TypeScript",
-  "stars": 86336,
+  "stars": 86564,
   "default_branch": "canary",
-  "scanned_at": "2026-12-08T15:01:54Z",
+  "scanned_at": "2026-12-09T17:32:51Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -232,12 +232,12 @@
       }
     },
     "2026-12": {
-      "total": 341,
-      "ai": 160,
+      "total": 390,
+      "ai": 193,
       "automation": 0,
       "merges": 2,
       "by_rule": {
-        "claude_trailer": 159,
+        "claude_trailer": 192,
         "codex_trailer": 1
       }
     }

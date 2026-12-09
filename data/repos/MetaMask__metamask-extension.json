@@ -3,9 +3,9 @@
   "repo": "MetaMask/metamask-extension",
   "org": "MetaMask",
   "language": "TypeScript",
-  "stars": 13295,
+  "stars": 13300,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T14:38:45Z",
+  "scanned_at": "2026-12-09T17:08:47Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -261,14 +261,14 @@
       }
     },
     "2026-12": {
-      "total": 113,
-      "ai": 59,
+      "total": 135,
+      "ai": 68,
       "automation": 8,
       "merges": 4,
       "by_rule": {
-        "cursor": 49,
-        "claude_trailer": 10,
-        "claude_generated": 9
+        "cursor": 55,
+        "claude_generated": 12,
+        "claude_trailer": 12
       }
     }
   }

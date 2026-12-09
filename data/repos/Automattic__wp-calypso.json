@@ -3,9 +3,9 @@
   "repo": "Automattic/wp-calypso",
   "org": "Automattic",
   "language": "TypeScript",
-  "stars": 12650,
+  "stars": 12649,
   "default_branch": "trunk",
-  "scanned_at": "2026-12-08T14:40:48Z",
+  "scanned_at": "2026-12-09T17:11:05Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -249,12 +249,12 @@
       }
     },
     "2026-12": {
-      "total": 346,
-      "ai": 39,
-      "automation": 20,
+      "total": 418,
+      "ai": 47,
+      "automation": 21,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 37,
+        "claude_trailer": 45,
         "codex_trailer": 2
       }
     }

@@ -3,9 +3,9 @@
   "repo": "vercel/turborepo",
   "org": "vercel",
   "language": "Rust",
-  "stars": 31410,
+  "stars": 31461,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T15:03:33Z",
+  "scanned_at": "2026-12-09T17:34:48Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -234,13 +234,13 @@
       }
     },
     "2026-12": {
-      "total": 42,
-      "ai": 6,
+      "total": 58,
+      "ai": 7,
       "automation": 12,
       "merges": 0,
       "by_rule": {
-        "claude_generated": 6,
-        "claude_trailer": 6
+        "claude_generated": 7,
+        "claude_trailer": 7
       }
     }
   }

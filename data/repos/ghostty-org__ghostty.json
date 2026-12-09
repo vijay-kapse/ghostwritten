@@ -3,9 +3,9 @@
   "repo": "ghostty-org/ghostty",
   "org": "ghostty-org",
   "language": "Zig",
-  "stars": 64681,
+  "stars": 65094,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T14:53:01Z",
+  "scanned_at": "2026-12-09T17:23:48Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -206,11 +206,12 @@
       }
     },
     "2026-12": {
-      "total": 39,
-      "ai": 1,
+      "total": 54,
+      "ai": 2,
       "automation": 9,
-      "merges": 20,
+      "merges": 23,
       "by_rule": {
+        "claude_trailer": 1,
         "codex_trailer": 1
       }
     }

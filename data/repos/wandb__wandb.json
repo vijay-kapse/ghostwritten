@@ -3,9 +3,9 @@
   "repo": "wandb/wandb",
   "org": "wandb",
   "language": "Python",
-  "stars": 11351,
+  "stars": 11362,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T14:50:35Z",
+  "scanned_at": "2026-12-09T17:21:27Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -204,13 +204,13 @@
       }
     },
     "2026-12": {
-      "total": 39,
-      "ai": 18,
-      "automation": 7,
+      "total": 54,
+      "ai": 29,
+      "automation": 8,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 13,
-        "devin": 5
+        "claude_trailer": 23,
+        "devin": 6
       }
     }
   }

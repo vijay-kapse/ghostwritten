@@ -3,9 +3,9 @@
   "repo": "cert-manager/cert-manager",
   "org": "cert-manager",
   "language": "Go",
-  "stars": 14185,
+  "stars": 14199,
   "default_branch": "master",
-  "scanned_at": "2026-12-08T14:35:39Z",
+  "scanned_at": "2026-12-09T17:04:52Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -194,10 +194,10 @@
       }
     },
     "2026-12": {
-      "total": 5,
+      "total": 6,
       "ai": 1,
-      "automation": 6,
-      "merges": 11,
+      "automation": 8,
+      "merges": 13,
       "by_rule": {
         "claude_trailer": 1
       }

@@ -3,9 +3,9 @@
   "repo": "nextcloud/server",
   "org": "nextcloud",
   "language": "PHP",
-  "stars": 37696,
+  "stars": 37775,
   "default_branch": "master",
-  "scanned_at": "2026-12-08T14:59:38Z",
+  "scanned_at": "2026-12-09T17:31:05Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -173,7 +173,7 @@
       }
     },
     "2026-10": {
-      "total": 447,
+      "total": 448,
       "ai": 6,
       "automation": 90,
       "merges": 289,
@@ -182,7 +182,7 @@
       }
     },
     "2026-11": {
-      "total": 502,
+      "total": 503,
       "ai": 16,
       "automation": 53,
       "merges": 251,
@@ -191,12 +191,12 @@
       }
     },
     "2026-12": {
-      "total": 328,
-      "ai": 5,
+      "total": 391,
+      "ai": 8,
       "automation": 11,
-      "merges": 199,
+      "merges": 224,
       "by_rule": {
-        "claude_trailer": 5
+        "claude_trailer": 8
       }
     }
   }

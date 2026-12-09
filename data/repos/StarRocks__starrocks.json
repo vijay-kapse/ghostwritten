@@ -3,9 +3,9 @@
   "repo": "StarRocks/starrocks",
   "org": "StarRocks",
   "language": "Java",
-  "stars": 12305,
+  "stars": 12336,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T14:47:29Z",
+  "scanned_at": "2026-12-09T17:18:22Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -241,13 +241,14 @@
       }
     },
     "2026-12": {
-      "total": 107,
-      "ai": 49,
-      "automation": 164,
+      "total": 123,
+      "ai": 53,
+      "automation": 194,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 48,
-        "copilot_trailer": 1
+        "claude_trailer": 51,
+        "copilot_trailer": 1,
+        "cursor": 1
       }
     }
   }

@@ -3,9 +3,9 @@
   "repo": "dolthub/dolt",
   "org": "dolthub",
   "language": "Go",
-  "stars": 25031,
+  "stars": 25087,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T15:09:47Z",
+  "scanned_at": "2026-12-09T17:41:48Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -216,12 +216,12 @@
       }
     },
     "2026-12": {
-      "total": 108,
-      "ai": 55,
+      "total": 127,
+      "ai": 62,
       "automation": 0,
-      "merges": 51,
+      "merges": 61,
       "by_rule": {
-        "claude_trailer": 55
+        "claude_trailer": 62
       }
     }
   }

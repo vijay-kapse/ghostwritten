@@ -3,9 +3,9 @@
   "repo": "BabylonJS/Babylon.js",
   "org": "BabylonJS",
   "language": "TypeScript",
-  "stars": 26561,
+  "stars": 26615,
   "default_branch": "master",
-  "scanned_at": "2026-12-08T15:08:39Z",
+  "scanned_at": "2026-12-09T17:40:29Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -208,13 +208,14 @@
       }
     },
     "2026-12": {
-      "total": 81,
-      "ai": 30,
+      "total": 94,
+      "ai": 37,
       "automation": 0,
       "merges": 1,
       "by_rule": {
-        "copilot_trailer": 29,
-        "claude_trailer": 1
+        "copilot_trailer": 34,
+        "claude_trailer": 3,
+        "claude_generated": 1
       }
     }
   }

@@ -3,9 +3,9 @@
   "repo": "tldraw/tldraw",
   "org": "tldraw",
   "language": "TypeScript",
-  "stars": 51693,
+  "stars": 51792,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T14:54:43Z",
+  "scanned_at": "2026-12-09T17:25:36Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -237,13 +237,13 @@
       }
     },
     "2026-12": {
-      "total": 85,
-      "ai": 17,
-      "automation": 8,
+      "total": 108,
+      "ai": 21,
+      "automation": 10,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 16,
-        "claude_generated": 12,
+        "claude_trailer": 20,
+        "claude_generated": 16,
         "other_bot_agent": 1
       }
     }

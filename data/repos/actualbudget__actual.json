@@ -3,9 +3,9 @@
   "repo": "actualbudget/actual",
   "org": "actualbudget",
   "language": "TypeScript",
-  "stars": 30585,
+  "stars": 30786,
   "default_branch": "master",
-  "scanned_at": "2026-12-08T15:05:51Z",
+  "scanned_at": "2026-12-09T17:37:13Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -228,12 +228,12 @@
       }
     },
     "2026-12": {
-      "total": 80,
-      "ai": 33,
+      "total": 86,
+      "ai": 34,
       "automation": 6,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 32,
+        "claude_trailer": 33,
         "copilot_trailer": 5
       }
     }

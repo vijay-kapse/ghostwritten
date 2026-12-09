@@ -3,9 +3,9 @@
   "repo": "better-auth/better-auth",
   "org": "better-auth",
   "language": "TypeScript",
-  "stars": 30954,
+  "stars": 31041,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T15:05:26Z",
+  "scanned_at": "2026-12-09T17:36:47Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -214,11 +214,13 @@
       }
     },
     "2026-12": {
-      "total": 19,
-      "ai": 0,
+      "total": 60,
+      "ai": 1,
       "automation": 3,
       "merges": 0,
-      "by_rule": {}
+      "by_rule": {
+        "copilot_trailer": 1
+      }
     }
   }
 }

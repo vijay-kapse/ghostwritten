@@ -3,9 +3,9 @@
   "repo": "getsentry/sentry",
   "org": "getsentry",
   "language": "Python",
-  "stars": 45909,
+  "stars": 45965,
   "default_branch": "master",
-  "scanned_at": "2026-12-08T14:56:23Z",
+  "scanned_at": "2026-12-09T17:27:25Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -258,14 +258,14 @@
       }
     },
     "2026-12": {
-      "total": 483,
-      "ai": 113,
-      "automation": 190,
+      "total": 598,
+      "ai": 138,
+      "automation": 241,
       "merges": 7,
       "by_rule": {
-        "claude_trailer": 86,
-        "claude_generated": 25,
-        "codex_trailer": 16,
+        "claude_trailer": 108,
+        "claude_generated": 32,
+        "codex_trailer": 19,
         "cursor": 13
       }
     }

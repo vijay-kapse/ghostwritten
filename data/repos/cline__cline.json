@@ -3,9 +3,9 @@
   "repo": "cline/cline",
   "org": "cline",
   "language": "TypeScript",
-  "stars": 72030,
+  "stars": 72149,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T15:04:39Z",
+  "scanned_at": "2026-12-09T17:35:59Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -223,11 +223,13 @@
       }
     },
     "2026-12": {
-      "total": 2,
-      "ai": 0,
+      "total": 11,
+      "ai": 1,
       "automation": 0,
       "merges": 0,
-      "by_rule": {}
+      "by_rule": {
+        "claude_trailer": 1
+      }
     }
   }
 }

@@ -3,9 +3,9 @@
   "repo": "expo/expo",
   "org": "expo",
   "language": "TypeScript",
-  "stars": 53918,
+  "stars": 54086,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T14:54:25Z",
+  "scanned_at": "2026-12-09T17:25:14Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -220,12 +220,13 @@
       }
     },
     "2026-12": {
-      "total": 352,
-      "ai": 29,
+      "total": 407,
+      "ai": 31,
       "automation": 15,
       "merges": 0,
       "by_rule": {
-        "claude_generated": 29
+        "claude_generated": 30,
+        "claude_trailer": 1
       }
     }
   }

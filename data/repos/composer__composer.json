@@ -3,9 +3,9 @@
   "repo": "composer/composer",
   "org": "composer",
   "language": "PHP",
-  "stars": 29600,
+  "stars": 29595,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T15:06:04Z",
+  "scanned_at": "2026-12-09T17:37:27Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -175,12 +175,13 @@
       }
     },
     "2026-12": {
-      "total": 34,
-      "ai": 2,
+      "total": 47,
+      "ai": 3,
       "automation": 1,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 2
+        "claude_trailer": 2,
+        "devin": 1
       }
     }
   }

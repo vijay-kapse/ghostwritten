@@ -3,9 +3,9 @@
   "repo": "rerun-io/rerun",
   "org": "rerun-io",
   "language": "Rust",
-  "stars": 11899,
+  "stars": 11965,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T14:49:35Z",
+  "scanned_at": "2026-12-09T17:20:23Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -226,12 +226,12 @@
       }
     },
     "2026-12": {
-      "total": 120,
-      "ai": 27,
+      "total": 140,
+      "ai": 29,
       "automation": 7,
       "merges": 0,
       "by_rule": {
-        "claude_generated": 26,
+        "claude_generated": 28,
         "other_bot_agent": 3,
         "claude_trailer": 1
       }

@@ -3,9 +3,9 @@
   "repo": "Shubhamsaboo/awesome-llm-apps",
   "org": "Shubhamsaboo",
   "language": "Python",
-  "stars": 146506,
+  "stars": 147433,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T14:52:43Z",
+  "scanned_at": "2026-12-09T17:23:30Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -191,11 +191,13 @@
       }
     },
     "2026-12": {
-      "total": 40,
-      "ai": 0,
+      "total": 81,
+      "ai": 2,
       "automation": 0,
-      "merges": 54,
-      "by_rule": {}
+      "merges": 90,
+      "by_rule": {
+        "claude_trailer": 2
+      }
     }
   }
 }

@@ -3,9 +3,9 @@
   "repo": "dani-garcia/vaultwarden",
   "org": "dani-garcia",
   "language": "Rust",
-  "stars": 71948,
+  "stars": 72344,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T15:04:39Z",
+  "scanned_at": "2026-12-09T17:35:58Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -173,11 +173,13 @@
       }
     },
     "2026-12": {
-      "total": 7,
-      "ai": 0,
+      "total": 16,
+      "ai": 1,
       "automation": 0,
       "merges": 0,
-      "by_rule": {}
+      "by_rule": {
+        "claude_trailer": 1
+      }
     }
   }
 }

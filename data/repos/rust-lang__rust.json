@@ -3,9 +3,9 @@
   "repo": "rust-lang/rust",
   "org": "rust-lang",
   "language": "Rust",
-  "stars": 122761,
+  "stars": 122536,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T14:54:07Z",
+  "scanned_at": "2026-12-09T17:24:56Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -180,19 +180,19 @@
       }
     },
     "2026-11": {
-      "total": 2051,
+      "total": 2074,
       "ai": 1,
-      "automation": 22,
-      "merges": 1294,
+      "automation": 24,
+      "merges": 1306,
       "by_rule": {
         "claude_trailer": 1
       }
     },
     "2026-12": {
-      "total": 292,
+      "total": 397,
       "ai": 0,
       "automation": 6,
-      "merges": 257,
+      "merges": 336,
       "by_rule": {}
     }
   }

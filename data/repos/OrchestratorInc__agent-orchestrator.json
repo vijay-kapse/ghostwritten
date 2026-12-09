@@ -3,9 +3,9 @@
   "repo": "OrchestratorInc/agent-orchestrator",
   "org": "OrchestratorInc",
   "language": "TypeScript",
-  "stars": 15364,
+  "stars": 15695,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T14:35:56Z",
+  "scanned_at": "2026-12-09T17:05:43Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -116,12 +116,12 @@
       }
     },
     "2026-12": {
-      "total": 386,
-      "ai": 190,
+      "total": 451,
+      "ai": 204,
       "automation": 1,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 189,
+        "claude_trailer": 203,
         "codex_trailer": 1,
         "cursor": 1
       }

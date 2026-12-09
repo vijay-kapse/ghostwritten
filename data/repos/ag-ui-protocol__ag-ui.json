@@ -3,9 +3,9 @@
   "repo": "ag-ui-protocol/ag-ui",
   "org": "ag-ui-protocol",
   "language": "TypeScript",
-  "stars": 22381,
+  "stars": 22786,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T14:42:48Z",
+  "scanned_at": "2026-12-09T17:13:08Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -184,21 +184,23 @@
       }
     },
     "2026-11": {
-      "total": 242,
+      "total": 246,
       "ai": 31,
       "automation": 0,
-      "merges": 97,
+      "merges": 99,
       "by_rule": {
         "claude_trailer": 30,
         "copilot_trailer": 1
       }
     },
     "2026-12": {
-      "total": 105,
-      "ai": 0,
+      "total": 150,
+      "ai": 1,
       "automation": 0,
-      "merges": 69,
-      "by_rule": {}
+      "merges": 78,
+      "by_rule": {
+        "claude_trailer": 1
+      }
     }
   }
 }

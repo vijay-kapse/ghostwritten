@@ -3,9 +3,9 @@
   "repo": "glanceapp/glance",
   "org": "glanceapp",
   "language": "Go",
-  "stars": 38453,
+  "stars": 38565,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T14:59:05Z",
+  "scanned_at": "2026-12-09T17:30:23Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -147,11 +147,13 @@
       "by_rule": {}
     },
     "2026-12": {
-      "total": 1,
-      "ai": 0,
+      "total": 5,
+      "ai": 1,
       "automation": 0,
-      "merges": 1,
-      "by_rule": {}
+      "merges": 5,
+      "by_rule": {
+        "claude_trailer": 1
+      }
     }
   }
 }

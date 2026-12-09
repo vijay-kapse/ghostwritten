@@ -3,9 +3,9 @@
   "repo": "firecrawl/firecrawl",
   "org": "firecrawl",
   "language": "TypeScript",
-  "stars": 214415,
+  "stars": 218605,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T14:52:17Z",
+  "scanned_at": "2026-12-09T17:23:00Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -239,13 +239,14 @@
       }
     },
     "2026-12": {
-      "total": 28,
-      "ai": 2,
+      "total": 42,
+      "ai": 3,
       "automation": 2,
       "merges": 0,
       "by_rule": {
         "claude_trailer": 2,
-        "other_bot_agent": 2
+        "other_bot_agent": 2,
+        "devin": 1
       }
     }
   }

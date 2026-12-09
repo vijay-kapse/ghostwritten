@@ -3,9 +3,9 @@
   "repo": "laravel/framework",
   "org": "laravel",
   "language": "PHP",
-  "stars": 35303,
+  "stars": 35413,
   "default_branch": "13.x",
-  "scanned_at": "2026-12-08T15:01:21Z",
+  "scanned_at": "2026-12-09T17:32:19Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -201,13 +201,13 @@
       }
     },
     "2026-12": {
-      "total": 64,
-      "ai": 11,
+      "total": 76,
+      "ai": 12,
       "automation": 1,
       "merges": 3,
       "by_rule": {
         "claude_trailer": 9,
-        "amp_factory": 2
+        "amp_factory": 3
       }
     }
   }

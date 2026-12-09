@@ -3,9 +3,9 @@
   "repo": "apache/answer",
   "org": "apache",
   "language": "Go",
-  "stars": 15718,
+  "stars": 15729,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T14:45:46Z",
+  "scanned_at": "2026-12-09T17:16:24Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -160,7 +160,7 @@
       }
     },
     "2026-09": {
-      "total": 14,
+      "total": 30,
       "ai": 1,
       "automation": 0,
       "merges": 2,
@@ -168,12 +168,35 @@
         "claude_trailer": 1
       }
     },
+    "2026-10": {
+      "total": 26,
+      "ai": 6,
+      "automation": 0,
+      "merges": 1,
+      "by_rule": {
+        "codex_trailer": 4,
+        "claude_trailer": 1,
+        "copilot_trailer": 1
+      }
+    },
     "2026-11": {
-      "total": 1,
-      "ai": 0,
+      "total": 29,
+      "ai": 1,
       "automation": 0,
       "merges": 0,
-      "by_rule": {}
+      "by_rule": {
+        "claude_trailer": 1
+      }
+    },
+    "2026-12": {
+      "total": 16,
+      "ai": 4,
+      "automation": 0,
+      "merges": 3,
+      "by_rule": {
+        "claude_trailer": 4,
+        "claude_generated": 2
+      }
     }
   }
 }

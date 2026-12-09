@@ -3,9 +3,9 @@
   "repo": "dotnet/aspnetcore",
   "org": "dotnet",
   "language": "C#",
-  "stars": 38553,
+  "stars": 38571,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T14:58:56Z",
+  "scanned_at": "2026-12-09T17:30:10Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -235,12 +235,12 @@
       }
     },
     "2026-12": {
-      "total": 16,
-      "ai": 11,
+      "total": 19,
+      "ai": 12,
       "automation": 3,
       "merges": 1,
       "by_rule": {
-        "copilot_trailer": 11,
+        "copilot_trailer": 12,
         "copilot_author": 1
       }
     }

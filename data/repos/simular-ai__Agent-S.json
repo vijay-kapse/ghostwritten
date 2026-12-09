@@ -2,10 +2,10 @@
   "schema": 1,
   "repo": "simular-ai/Agent-S",
   "org": "simular-ai",
-  "language": "Python",
-  "stars": 13093,
+  "language": "Swift",
+  "stars": 13144,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T14:40:08Z",
+  "scanned_at": "2026-12-09T17:10:19Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -146,12 +146,12 @@
       }
     },
     "2026-12": {
-      "total": 89,
-      "ai": 10,
+      "total": 111,
+      "ai": 11,
       "automation": 0,
       "merges": 27,
       "by_rule": {
-        "claude_trailer": 6,
+        "claude_trailer": 7,
         "codex_trailer": 4
       }
     }

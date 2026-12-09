@@ -3,9 +3,9 @@
   "repo": "electric-sql/pglite",
   "org": "electric-sql",
   "language": "TypeScript",
-  "stars": 16397,
+  "stars": 16435,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T15:01:04Z",
+  "scanned_at": "2026-12-09T17:32:04Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -165,12 +165,12 @@
       }
     },
     "2026-12": {
-      "total": 7,
-      "ai": 1,
-      "automation": 1,
+      "total": 9,
+      "ai": 3,
+      "automation": 2,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 1
+        "claude_trailer": 3
       }
     }
   }

@@ -3,9 +3,9 @@
   "repo": "ray-project/ray",
   "org": "ray-project",
   "language": "Python",
-  "stars": 44427,
+  "stars": 44490,
   "default_branch": "master",
-  "scanned_at": "2026-12-08T14:56:46Z",
+  "scanned_at": "2026-12-09T17:27:52Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -256,15 +256,15 @@
       }
     },
     "2026-12": {
-      "total": 125,
-      "ai": 70,
+      "total": 146,
+      "ai": 81,
       "automation": 0,
       "merges": 0,
       "by_rule": {
-        "claude_generated": 65,
-        "claude_trailer": 61,
-        "gemini": 2,
-        "copilot_trailer": 1
+        "claude_generated": 74,
+        "claude_trailer": 70,
+        "copilot_trailer": 2,
+        "gemini": 2
       }
     }
   }

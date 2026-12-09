@@ -3,19 +3,19 @@
   "repo": "storytold/wordcraft",
   "org": "storytold",
   "language": "Rust",
-  "stars": 18842,
+  "stars": 19138,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T14:42:59Z",
+  "scanned_at": "2026-12-09T17:13:24Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
     "2026-10": {
-      "total": 2215,
-      "ai": 1188,
+      "total": 2236,
+      "ai": 1198,
       "automation": 1,
-      "merges": 516,
+      "merges": 539,
       "by_rule": {
-        "claude_trailer": 1170,
+        "claude_trailer": 1180,
         "codex_trailer": 14,
         "claude_generated": 4,
         "cursor": 3,
@@ -24,23 +24,23 @@
       }
     },
     "2026-11": {
-      "total": 1189,
-      "ai": 485,
+      "total": 1244,
+      "ai": 497,
       "automation": 0,
-      "merges": 380,
+      "merges": 466,
       "by_rule": {
-        "claude_trailer": 484,
+        "claude_trailer": 496,
         "codex_trailer": 10,
         "copilot_trailer": 1
       }
     },
     "2026-12": {
-      "total": 622,
-      "ai": 118,
-      "automation": 60,
-      "merges": 638,
+      "total": 759,
+      "ai": 129,
+      "automation": 73,
+      "merges": 715,
       "by_rule": {
-        "claude_trailer": 103,
+        "claude_trailer": 114,
         "codex_trailer": 15
       }
     }

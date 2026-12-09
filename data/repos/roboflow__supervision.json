@@ -3,9 +3,9 @@
   "repo": "roboflow/supervision",
   "org": "roboflow",
   "language": "Python",
-  "stars": 51771,
+  "stars": 51976,
   "default_branch": "develop",
-  "scanned_at": "2026-12-08T14:54:41Z",
+  "scanned_at": "2026-12-09T17:25:34Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -213,14 +213,14 @@
       }
     },
     "2026-12": {
-      "total": 66,
-      "ai": 58,
+      "total": 81,
+      "ai": 69,
       "automation": 3,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 52,
-        "codex_trailer": 47,
-        "copilot_trailer": 5
+        "claude_trailer": 58,
+        "codex_trailer": 58,
+        "copilot_trailer": 7
       }
     }
   }

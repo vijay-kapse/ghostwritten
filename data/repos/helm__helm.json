@@ -3,9 +3,9 @@
   "repo": "helm/helm",
   "org": "helm",
   "language": "Go",
-  "stars": 30546,
+  "stars": 30825,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T15:05:29Z",
+  "scanned_at": "2026-12-09T17:36:50Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -199,7 +199,7 @@
     "2026-12": {
       "total": 9,
       "ai": 1,
-      "automation": 0,
+      "automation": 1,
       "merges": 0,
       "by_rule": {
         "claude_generated": 1,

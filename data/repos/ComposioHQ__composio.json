@@ -3,9 +3,9 @@
   "repo": "ComposioHQ/composio",
   "org": "ComposioHQ",
   "language": "TypeScript",
-  "stars": 31394,
+  "stars": 31523,
   "default_branch": "next",
-  "scanned_at": "2026-12-08T15:04:07Z",
+  "scanned_at": "2026-12-09T17:35:21Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -207,12 +207,12 @@
       }
     },
     "2026-12": {
-      "total": 90,
-      "ai": 6,
-      "automation": 19,
-      "merges": 28,
+      "total": 105,
+      "ai": 11,
+      "automation": 26,
+      "merges": 31,
       "by_rule": {
-        "claude_trailer": 6
+        "claude_trailer": 11
       }
     }
   }

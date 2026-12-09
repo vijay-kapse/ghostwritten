@@ -3,9 +3,9 @@
   "repo": "heynickc/awesome-ddd",
   "org": "heynickc",
   "language": null,
-  "stars": 12435,
+  "stars": 12438,
   "default_branch": "master",
-  "scanned_at": "2026-12-08T14:46:57Z",
+  "scanned_at": "2026-12-09T17:17:43Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -87,10 +87,33 @@
       "by_rule": {}
     },
     "2026-08": {
-      "total": 0,
+      "total": 1,
       "ai": 0,
       "automation": 0,
       "merges": 14,
+      "by_rule": {}
+    },
+    "2026-10": {
+      "total": 2,
+      "ai": 0,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {}
+    },
+    "2026-11": {
+      "total": 4,
+      "ai": 1,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 1
+      }
+    },
+    "2026-12": {
+      "total": 0,
+      "ai": 0,
+      "automation": 0,
+      "merges": 6,
       "by_rule": {}
     }
   }

@@ -3,9 +3,9 @@
   "repo": "rancher/rancher",
   "org": "rancher",
   "language": "Go",
-  "stars": 26104,
+  "stars": 26333,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T15:08:51Z",
+  "scanned_at": "2026-12-09T17:40:44Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -206,11 +206,13 @@
       }
     },
     "2026-12": {
-      "total": 3,
-      "ai": 0,
-      "automation": 7,
+      "total": 8,
+      "ai": 1,
+      "automation": 11,
       "merges": 0,
-      "by_rule": {}
+      "by_rule": {
+        "claude_trailer": 1
+      }
     }
   }
 }

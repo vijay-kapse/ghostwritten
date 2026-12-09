@@ -3,9 +3,9 @@
   "repo": "k3s-io/k3s",
   "org": "k3s-io",
   "language": "Go",
-  "stars": 34594,
+  "stars": 34740,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T15:01:36Z",
+  "scanned_at": "2026-12-09T17:32:34Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -176,9 +176,9 @@
       }
     },
     "2026-12": {
-      "total": 8,
+      "total": 11,
       "ai": 1,
-      "automation": 0,
+      "automation": 3,
       "merges": 0,
       "by_rule": {
         "claude_trailer": 1

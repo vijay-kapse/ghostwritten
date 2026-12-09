@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "repo": "ersinkoc/phonebox",
+  "org": "ersinkoc",
+  "language": "JavaScript",
+  "stars": 14554,
+  "default_branch": "main",
+  "scanned_at": "2026-12-09T16:58:13Z",
+  "window_start": "2025-01-01",
+  "complete": true,
+  "months": {
+    "2026-11": {
+      "total": 831,
+      "ai": 59,
+      "automation": 47,
+      "merges": 7,
+      "by_rule": {
+        "claude_trailer": 58,
+        "copilot_trailer": 1,
+        "devin": 1
+      }
+    },
+    "2026-12": {
+      "total": 238,
+      "ai": 68,
+      "automation": 19,
+      "merges": 21,
+      "by_rule": {
+        "claude_trailer": 64,
+        "copilot_trailer": 3,
+        "codex_trailer": 1
+      }
+    }
+  }
+}

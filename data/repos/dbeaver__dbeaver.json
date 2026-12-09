@@ -3,9 +3,9 @@
   "repo": "dbeaver/dbeaver",
   "org": "dbeaver",
   "language": "Java",
-  "stars": 52591,
+  "stars": 52661,
   "default_branch": "devel",
-  "scanned_at": "2026-12-08T14:54:35Z",
+  "scanned_at": "2026-12-09T17:25:26Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -210,12 +210,12 @@
       }
     },
     "2026-12": {
-      "total": 134,
-      "ai": 2,
+      "total": 163,
+      "ai": 7,
       "automation": 0,
-      "merges": 10,
+      "merges": 11,
       "by_rule": {
-        "claude_trailer": 2
+        "claude_trailer": 7
       }
     }
   }

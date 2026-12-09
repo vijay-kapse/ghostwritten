@@ -3,9 +3,9 @@
   "repo": "Automattic/harper",
   "org": "Automattic",
   "language": "Rust",
-  "stars": 18092,
+  "stars": 18294,
   "default_branch": "master",
-  "scanned_at": "2026-12-08T14:42:08Z",
+  "scanned_at": "2026-12-09T17:12:29Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -186,9 +186,9 @@
       }
     },
     "2026-12": {
-      "total": 17,
+      "total": 18,
       "ai": 4,
-      "automation": 4,
+      "automation": 6,
       "merges": 0,
       "by_rule": {
         "claude_trailer": 4

@@ -3,9 +3,9 @@
   "repo": "ruby/ruby",
   "org": "ruby",
   "language": "Ruby",
-  "stars": 23886,
+  "stars": 23903,
   "default_branch": "master",
-  "scanned_at": "2026-12-08T15:11:00Z",
+  "scanned_at": "2026-12-09T17:42:57Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -207,12 +207,12 @@
       }
     },
     "2026-12": {
-      "total": 380,
-      "ai": 97,
+      "total": 499,
+      "ai": 106,
       "automation": 4,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 97
+        "claude_trailer": 106
       }
     }
   }

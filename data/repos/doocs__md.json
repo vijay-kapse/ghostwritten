@@ -3,9 +3,9 @@
   "repo": "doocs/md",
   "org": "doocs",
   "language": "TypeScript",
-  "stars": 13577,
+  "stars": 13590,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T14:37:47Z",
+  "scanned_at": "2026-12-09T17:07:42Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -184,11 +184,13 @@
       }
     },
     "2026-12": {
-      "total": 16,
-      "ai": 0,
+      "total": 19,
+      "ai": 1,
       "automation": 0,
       "merges": 0,
-      "by_rule": {}
+      "by_rule": {
+        "cursor": 1
+      }
     }
   }
 }

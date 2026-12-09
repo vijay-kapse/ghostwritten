@@ -3,9 +3,9 @@
   "repo": "GitoxideLabs/gitoxide",
   "org": "GitoxideLabs",
   "language": "Rust",
-  "stars": 12185,
+  "stars": 12213,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T14:47:56Z",
+  "scanned_at": "2026-12-09T17:18:49Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -219,13 +219,13 @@
       }
     },
     "2026-12": {
-      "total": 160,
-      "ai": 101,
-      "automation": 1,
-      "merges": 22,
+      "total": 204,
+      "ai": 114,
+      "automation": 4,
+      "merges": 28,
       "by_rule": {
-        "codex_trailer": 100,
-        "claude_trailer": 2
+        "codex_trailer": 110,
+        "claude_trailer": 5
       }
     }
   }

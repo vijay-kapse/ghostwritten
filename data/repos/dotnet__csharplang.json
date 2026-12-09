@@ -3,9 +3,9 @@
   "repo": "dotnet/csharplang",
   "org": "dotnet",
   "language": "C#",
-  "stars": 12745,
+  "stars": 12748,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T14:40:28Z",
+  "scanned_at": "2026-12-09T17:10:44Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -185,12 +185,12 @@
       }
     },
     "2026-12": {
-      "total": 4,
-      "ai": 1,
+      "total": 5,
+      "ai": 2,
       "automation": 0,
       "merges": 0,
       "by_rule": {
-        "copilot_trailer": 1
+        "copilot_trailer": 2
       }
     }
   }

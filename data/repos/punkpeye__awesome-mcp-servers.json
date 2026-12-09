@@ -3,9 +3,9 @@
   "repo": "punkpeye/awesome-mcp-servers",
   "org": "punkpeye",
   "language": null,
-  "stars": 98708,
+  "stars": 98984,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T14:57:46Z",
+  "scanned_at": "2026-12-09T17:28:53Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -232,11 +232,13 @@
       }
     },
     "2026-12": {
-      "total": 8,
-      "ai": 0,
+      "total": 11,
+      "ai": 1,
       "automation": 0,
-      "merges": 7,
-      "by_rule": {}
+      "merges": 10,
+      "by_rule": {
+        "claude_trailer": 1
+      }
     }
   }
 }

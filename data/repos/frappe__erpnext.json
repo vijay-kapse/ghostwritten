@@ -3,9 +3,9 @@
   "repo": "frappe/erpnext",
   "org": "frappe",
   "language": "Python",
-  "stars": 41782,
+  "stars": 42012,
   "default_branch": "develop",
-  "scanned_at": "2026-12-08T14:57:52Z",
+  "scanned_at": "2026-12-09T17:29:02Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -188,12 +188,12 @@
       }
     },
     "2026-12": {
-      "total": 813,
-      "ai": 1,
+      "total": 878,
+      "ai": 2,
       "automation": 4,
-      "merges": 211,
+      "merges": 229,
       "by_rule": {
-        "claude_trailer": 1
+        "claude_trailer": 2
       }
     }
   }

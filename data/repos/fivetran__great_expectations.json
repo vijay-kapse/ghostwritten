@@ -3,9 +3,9 @@
   "repo": "fivetran/great_expectations",
   "org": "fivetran",
   "language": "Python",
-  "stars": 11963,
+  "stars": 11978,
   "default_branch": "develop",
-  "scanned_at": "2026-12-08T14:48:26Z",
+  "scanned_at": "2026-12-09T17:19:21Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -186,6 +186,13 @@
       "by_rule": {
         "claude_trailer": 1
       }
+    },
+    "2026-12": {
+      "total": 1,
+      "ai": 0,
+      "automation": 1,
+      "merges": 0,
+      "by_rule": {}
     }
   }
 }

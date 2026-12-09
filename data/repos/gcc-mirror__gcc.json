@@ -3,9 +3,9 @@
   "repo": "gcc-mirror/gcc",
   "org": "gcc-mirror",
   "language": "C++",
-  "stars": 11398,
+  "stars": 11402,
   "default_branch": "master",
-  "scanned_at": "2026-12-08T14:50:30Z",
+  "scanned_at": "2026-12-09T17:21:21Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -180,11 +180,13 @@
       }
     },
     "2026-12": {
-      "total": 465,
-      "ai": 0,
+      "total": 544,
+      "ai": 1,
       "automation": 0,
       "merges": 0,
-      "by_rule": {}
+      "by_rule": {
+        "claude_trailer": 1
+      }
     }
   }
 }

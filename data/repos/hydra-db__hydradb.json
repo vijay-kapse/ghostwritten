@@ -3,9 +3,9 @@
   "repo": "hydra-db/hydradb",
   "org": "hydra-db",
   "language": "Rust",
-  "stars": 13113,
+  "stars": 13178,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T14:39:14Z",
+  "scanned_at": "2026-12-09T17:09:18Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -42,6 +42,16 @@
       "merges": 4,
       "by_rule": {
         "claude_trailer": 2
+      }
+    },
+    "2026-12": {
+      "total": 14,
+      "ai": 11,
+      "automation": 4,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 10,
+        "cursor": 1
       }
     }
   }

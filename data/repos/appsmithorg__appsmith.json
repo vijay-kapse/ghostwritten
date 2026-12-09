@@ -3,9 +3,9 @@
   "repo": "appsmithorg/appsmith",
   "org": "appsmithorg",
   "language": "TypeScript",
-  "stars": 41334,
+  "stars": 41353,
   "default_branch": "release",
-  "scanned_at": "2026-12-08T14:57:47Z",
+  "scanned_at": "2026-12-09T17:28:55Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -212,13 +212,13 @@
       }
     },
     "2026-12": {
-      "total": 14,
-      "ai": 8,
+      "total": 19,
+      "ai": 11,
       "automation": 4,
       "merges": 0,
       "by_rule": {
-        "claude_generated": 8,
-        "claude_trailer": 8
+        "claude_generated": 11,
+        "claude_trailer": 10
       }
     }
   }

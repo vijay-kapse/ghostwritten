@@ -3,9 +3,9 @@
   "repo": "CopilotKit/CopilotKit",
   "org": "CopilotKit",
   "language": "TypeScript",
-  "stars": 39081,
+  "stars": 39212,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T14:58:55Z",
+  "scanned_at": "2026-12-09T17:30:09Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -219,7 +219,7 @@
       }
     },
     "2026-11": {
-      "total": 719,
+      "total": 730,
       "ai": 323,
       "automation": 18,
       "merges": 219,
@@ -228,12 +228,13 @@
       }
     },
     "2026-12": {
-      "total": 69,
-      "ai": 15,
-      "automation": 1,
-      "merges": 49,
+      "total": 114,
+      "ai": 30,
+      "automation": 2,
+      "merges": 74,
       "by_rule": {
-        "claude_trailer": 15
+        "claude_trailer": 27,
+        "amp_factory": 3
       }
     }
   }

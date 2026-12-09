@@ -3,9 +3,9 @@
   "repo": "microsoft/Data-Science-For-Beginners",
   "org": "microsoft",
   "language": "Jupyter Notebook",
-  "stars": 38236,
+  "stars": 38300,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T14:59:06Z",
+  "scanned_at": "2026-12-09T17:30:25Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -133,6 +133,15 @@
       "merges": 30,
       "by_rule": {
         "copilot_author": 24,
+        "copilot_trailer": 1
+      }
+    },
+    "2026-12": {
+      "total": 1,
+      "ai": 1,
+      "automation": 0,
+      "merges": 1,
+      "by_rule": {
         "copilot_trailer": 1
       }
     }

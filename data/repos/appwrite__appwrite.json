@@ -3,9 +3,9 @@
   "repo": "appwrite/appwrite",
   "org": "appwrite",
   "language": "TypeScript",
-  "stars": 58719,
+  "stars": 58891,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T14:53:44Z",
+  "scanned_at": "2026-12-09T17:24:37Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -31,10 +31,10 @@
       "by_rule": {}
     },
     "2025-04": {
-      "total": 442,
+      "total": 457,
       "ai": 0,
       "automation": 0,
-      "merges": 174,
+      "merges": 176,
       "by_rule": {}
     },
     "2025-05": {
@@ -79,10 +79,10 @@
       }
     },
     "2025-10": {
-      "total": 681,
+      "total": 682,
       "ai": 23,
       "automation": 0,
-      "merges": 242,
+      "merges": 243,
       "by_rule": {
         "copilot_author": 18,
         "claude_generated": 3,
@@ -100,10 +100,10 @@
       }
     },
     "2025-12": {
-      "total": 556,
+      "total": 557,
       "ai": 12,
       "automation": 0,
-      "merges": 205,
+      "merges": 206,
       "by_rule": {
         "copilot_author": 10,
         "copilot_trailer": 2
@@ -121,10 +121,10 @@
       }
     },
     "2026-02": {
-      "total": 946,
+      "total": 948,
       "ai": 225,
       "automation": 0,
-      "merges": 314,
+      "merges": 315,
       "by_rule": {
         "claude_trailer": 202,
         "copilot_author": 16,
@@ -152,10 +152,10 @@
       }
     },
     "2026-05": {
-      "total": 1306,
+      "total": 1309,
       "ai": 205,
       "automation": 0,
-      "merges": 404,
+      "merges": 405,
       "by_rule": {
         "claude_trailer": 170,
         "copilot_author": 26,
@@ -217,10 +217,10 @@
       }
     },
     "2026-11": {
-      "total": 4348,
+      "total": 4354,
       "ai": 1624,
       "automation": 5,
-      "merges": 1472,
+      "merges": 1475,
       "by_rule": {
         "claude_trailer": 1581,
         "cursor": 41,
@@ -228,12 +228,12 @@
       }
     },
     "2026-12": {
-      "total": 1167,
-      "ai": 562,
+      "total": 1271,
+      "ai": 612,
       "automation": 1,
-      "merges": 574,
+      "merges": 639,
       "by_rule": {
-        "claude_trailer": 562
+        "claude_trailer": 612
       }
     }
   }

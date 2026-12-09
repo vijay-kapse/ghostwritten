@@ -3,9 +3,9 @@
   "repo": "anthropics/claude-cookbooks",
   "org": "anthropics",
   "language": "Jupyter Notebook",
-  "stars": 55518,
+  "stars": 55898,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T14:54:19Z",
+  "scanned_at": "2026-12-09T17:25:07Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -185,6 +185,13 @@
       "by_rule": {
         "claude_trailer": 2
       }
+    },
+    "2026-12": {
+      "total": 1,
+      "ai": 0,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {}
     }
   }
 }

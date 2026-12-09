@@ -3,9 +3,9 @@
   "repo": "huggingface/pytorch-image-models",
   "org": "huggingface",
   "language": "Python",
-  "stars": 37319,
+  "stars": 37334,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T14:59:43Z",
+  "scanned_at": "2026-12-09T17:31:11Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -174,12 +174,12 @@
       }
     },
     "2026-12": {
-      "total": 12,
-      "ai": 6,
+      "total": 16,
+      "ai": 7,
       "automation": 0,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 6
+        "claude_trailer": 7
       }
     }
   }

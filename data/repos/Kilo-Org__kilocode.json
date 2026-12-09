@@ -3,9 +3,9 @@
   "repo": "Kilo-Org/kilocode",
   "org": "Kilo-Org",
   "language": "TypeScript",
-  "stars": 28176,
+  "stars": 28261,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T15:07:16Z",
+  "scanned_at": "2026-12-09T17:38:43Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -198,11 +198,13 @@
       "by_rule": {}
     },
     "2026-12": {
-      "total": 147,
-      "ai": 0,
+      "total": 152,
+      "ai": 1,
       "automation": 8,
-      "merges": 13,
-      "by_rule": {}
+      "merges": 14,
+      "by_rule": {
+        "claude_trailer": 1
+      }
     }
   }
 }

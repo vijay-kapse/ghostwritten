@@ -3,9 +3,9 @@
   "repo": "StarTrail-org/LEANN",
   "org": "StarTrail-org",
   "language": "Python",
-  "stars": 13847,
+  "stars": 13866,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T14:36:36Z",
+  "scanned_at": "2026-12-09T17:06:35Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -173,12 +173,13 @@
       }
     },
     "2026-12": {
-      "total": 19,
-      "ai": 4,
+      "total": 31,
+      "ai": 6,
       "automation": 0,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 4
+        "claude_trailer": 5,
+        "devin": 1
       }
     }
   }

@@ -3,9 +3,9 @@
   "repo": "microsoft/garnet",
   "org": "microsoft",
   "language": "C#",
-  "stars": 12106,
+  "stars": 12116,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T14:48:04Z",
+  "scanned_at": "2026-12-09T17:18:57Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -222,12 +222,12 @@
       }
     },
     "2026-12": {
-      "total": 19,
-      "ai": 12,
+      "total": 23,
+      "ai": 14,
       "automation": 0,
       "merges": 0,
       "by_rule": {
-        "copilot_trailer": 11,
+        "copilot_trailer": 13,
         "claude_trailer": 1
       }
     }

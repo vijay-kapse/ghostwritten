@@ -3,9 +3,9 @@
   "repo": "NevaMind-AI/memU",
   "org": "NevaMind-AI",
   "language": "Python",
-  "stars": 14647,
+  "stars": 14670,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T14:34:42Z",
+  "scanned_at": "2026-12-09T17:03:38Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -134,11 +134,12 @@
       }
     },
     "2026-12": {
-      "total": 7,
-      "ai": 1,
-      "automation": 0,
+      "total": 12,
+      "ai": 2,
+      "automation": 1,
       "merges": 0,
       "by_rule": {
+        "claude_trailer": 1,
         "codex_trailer": 1
       }
     }

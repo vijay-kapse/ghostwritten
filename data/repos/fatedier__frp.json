@@ -3,9 +3,9 @@
   "repo": "fatedier/frp",
   "org": "fatedier",
   "language": "Go",
-  "stars": 110925,
+  "stars": 111134,
   "default_branch": "dev",
-  "scanned_at": "2026-12-08T14:55:42Z",
+  "scanned_at": "2026-12-09T17:26:35Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -172,11 +172,13 @@
       "by_rule": {}
     },
     "2026-12": {
-      "total": 2,
-      "ai": 0,
+      "total": 9,
+      "ai": 1,
       "automation": 0,
       "merges": 0,
-      "by_rule": {}
+      "by_rule": {
+        "codex_trailer": 1
+      }
     }
   }
 }

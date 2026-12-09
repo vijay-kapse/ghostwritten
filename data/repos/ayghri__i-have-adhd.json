@@ -3,9 +3,9 @@
   "repo": "ayghri/i-have-adhd",
   "org": "ayghri",
   "language": "Python",
-  "stars": 63344,
+  "stars": 65724,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T14:53:24Z",
+  "scanned_at": "2026-12-09T17:24:15Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -70,12 +70,13 @@
       }
     },
     "2026-12": {
-      "total": 13,
-      "ai": 1,
+      "total": 21,
+      "ai": 2,
       "automation": 1,
-      "merges": 26,
+      "merges": 27,
       "by_rule": {
-        "claude_trailer": 1
+        "claude_trailer": 1,
+        "copilot_trailer": 1
       }
     }
   }

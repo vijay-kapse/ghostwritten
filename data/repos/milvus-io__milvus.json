@@ -3,9 +3,9 @@
   "repo": "milvus-io/milvus",
   "org": "milvus-io",
   "language": "Go",
-  "stars": 46779,
+  "stars": 46840,
   "default_branch": "master",
-  "scanned_at": "2026-12-08T14:56:11Z",
+  "scanned_at": "2026-12-09T17:27:11Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -217,14 +217,14 @@
       }
     },
     "2026-12": {
-      "total": 106,
-      "ai": 24,
+      "total": 125,
+      "ai": 27,
       "automation": 0,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 20,
-        "claude_generated": 13,
-        "codex_trailer": 4,
+        "claude_trailer": 22,
+        "claude_generated": 14,
+        "codex_trailer": 5,
         "copilot_trailer": 1
       }
     }

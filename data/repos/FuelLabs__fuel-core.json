@@ -3,9 +3,9 @@
   "repo": "FuelLabs/fuel-core",
   "org": "FuelLabs",
   "language": "Rust",
-  "stars": 56725,
+  "stars": 56715,
   "default_branch": "master",
-  "scanned_at": "2026-12-08T14:53:54Z",
+  "scanned_at": "2026-12-09T17:24:48Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -172,6 +172,13 @@
       "by_rule": {
         "cursor": 4
       }
+    },
+    "2026-12": {
+      "total": 2,
+      "ai": 0,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {}
     }
   }
 }

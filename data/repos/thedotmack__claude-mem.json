@@ -3,9 +3,9 @@
   "repo": "thedotmack/claude-mem",
   "org": "thedotmack",
   "language": "TypeScript",
-  "stars": 121167,
+  "stars": 122323,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T14:55:53Z",
+  "scanned_at": "2026-12-09T17:26:50Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -175,12 +175,13 @@
       }
     },
     "2026-12": {
-      "total": 205,
-      "ai": 103,
+      "total": 255,
+      "ai": 125,
       "automation": 0,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 102,
+        "claude_trailer": 120,
+        "codex_trailer": 4,
         "cursor": 1,
         "devin": 1
       }

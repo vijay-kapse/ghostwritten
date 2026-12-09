@@ -3,9 +3,9 @@
   "repo": "meilisearch/meilisearch",
   "org": "meilisearch",
   "language": "Rust",
-  "stars": 60077,
+  "stars": 60178,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T14:53:33Z",
+  "scanned_at": "2026-12-09T17:24:25Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -178,7 +178,7 @@
       }
     },
     "2026-11": {
-      "total": 106,
+      "total": 107,
       "ai": 38,
       "automation": 4,
       "merges": 30,
@@ -187,10 +187,10 @@
       }
     },
     "2026-12": {
-      "total": 34,
+      "total": 44,
       "ai": 2,
-      "automation": 0,
-      "merges": 6,
+      "automation": 3,
+      "merges": 12,
       "by_rule": {
         "claude_trailer": 2
       }

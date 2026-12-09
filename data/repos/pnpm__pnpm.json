@@ -3,9 +3,9 @@
   "repo": "pnpm/pnpm",
   "org": "pnpm",
   "language": "Rust",
-  "stars": 37203,
+  "stars": 37241,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T14:59:51Z",
+  "scanned_at": "2026-12-09T17:31:20Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -220,13 +220,13 @@
       }
     },
     "2026-12": {
-      "total": 120,
-      "ai": 101,
+      "total": 142,
+      "ai": 119,
       "automation": 0,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 101,
-        "claude_generated": 8,
+        "claude_trailer": 119,
+        "claude_generated": 9,
         "copilot_trailer": 1
       }
     }

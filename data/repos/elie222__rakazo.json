@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "repo": "elie222/rakazo",
+  "org": "elie222",
+  "language": "TypeScript",
+  "stars": 11497,
+  "default_branch": "main",
+  "scanned_at": "2026-12-09T17:00:09Z",
+  "window_start": "2026-11-07",
+  "complete": false,
+  "months": {
+    "2026-11": {
+      "total": 2227,
+      "ai": 1288,
+      "automation": 0,
+      "merges": 20,
+      "by_rule": {
+        "claude_trailer": 1278,
+        "cursor": 12
+      }
+    },
+    "2026-12": {
+      "total": 753,
+      "ai": 358,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 354,
+        "cursor": 4
+      }
+    }
+  }
+}

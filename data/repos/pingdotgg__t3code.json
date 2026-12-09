@@ -3,9 +3,9 @@
   "repo": "pingdotgg/t3code",
   "org": "pingdotgg",
   "language": "TypeScript",
-  "stars": 86117,
+  "stars": 94404,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T14:59:20Z",
+  "scanned_at": "2026-12-09T17:30:39Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -131,15 +131,15 @@
       }
     },
     "2026-12": {
-      "total": 1979,
-      "ai": 154,
+      "total": 2289,
+      "ai": 174,
       "automation": 4,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 152,
+        "claude_trailer": 172,
+        "devin": 2,
         "codex_trailer": 1,
-        "cursor": 1,
-        "devin": 1
+        "cursor": 1
       }
     }
   }

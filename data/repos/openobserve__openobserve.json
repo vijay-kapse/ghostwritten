@@ -3,9 +3,9 @@
   "repo": "openobserve/openobserve",
   "org": "openobserve",
   "language": "TypeScript",
-  "stars": 23242,
+  "stars": 23368,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T15:11:58Z",
+  "scanned_at": "2026-12-10T18:24:44Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -222,12 +222,12 @@
       }
     },
     "2026-12": {
-      "total": 214,
-      "ai": 2,
-      "automation": 1,
+      "total": 271,
+      "ai": 3,
+      "automation": 16,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 2
+        "claude_trailer": 3
       }
     }
   }

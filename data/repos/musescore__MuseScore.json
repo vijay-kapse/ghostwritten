@@ -3,9 +3,9 @@
   "repo": "musescore/MuseScore",
   "org": "musescore",
   "language": "C++",
-  "stars": 15516,
+  "stars": 15570,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T15:17:56Z",
+  "scanned_at": "2026-12-10T18:31:35Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -176,7 +176,7 @@
       }
     },
     "2026-11": {
-      "total": 588,
+      "total": 594,
       "ai": 36,
       "automation": 7,
       "merges": 90,
@@ -185,12 +185,12 @@
       }
     },
     "2026-12": {
-      "total": 153,
-      "ai": 9,
+      "total": 251,
+      "ai": 37,
       "automation": 2,
-      "merges": 30,
+      "merges": 59,
       "by_rule": {
-        "claude_trailer": 9
+        "claude_trailer": 37
       }
     }
   }

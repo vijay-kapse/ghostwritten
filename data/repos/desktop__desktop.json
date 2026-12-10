@@ -3,9 +3,9 @@
   "repo": "desktop/desktop",
   "org": "desktop",
   "language": "TypeScript",
-  "stars": 22171,
+  "stars": 22203,
   "default_branch": "development",
-  "scanned_at": "2026-12-08T15:13:03Z",
+  "scanned_at": "2026-12-10T18:25:43Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -196,7 +196,7 @@
       }
     },
     "2026-11": {
-      "total": 224,
+      "total": 225,
       "ai": 87,
       "automation": 6,
       "merges": 77,
@@ -205,12 +205,12 @@
       }
     },
     "2026-12": {
-      "total": 74,
-      "ai": 22,
-      "automation": 6,
-      "merges": 28,
+      "total": 96,
+      "ai": 34,
+      "automation": 8,
+      "merges": 39,
       "by_rule": {
-        "copilot_trailer": 22
+        "copilot_trailer": 34
       }
     }
   }

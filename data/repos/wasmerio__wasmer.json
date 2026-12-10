@@ -3,9 +3,9 @@
   "repo": "wasmerio/wasmer",
   "org": "wasmerio",
   "language": "Rust",
-  "stars": 21270,
-  "default_branch": "stable",
-  "scanned_at": "2026-12-08T15:14:02Z",
+  "stars": 21284,
+  "default_branch": "main",
+  "scanned_at": "2026-12-10T18:27:02Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -188,13 +188,20 @@
       }
     },
     "2026-11": {
-      "total": 61,
+      "total": 76,
       "ai": 17,
       "automation": 0,
-      "merges": 14,
+      "merges": 15,
       "by_rule": {
         "claude_trailer": 17
       }
+    },
+    "2026-12": {
+      "total": 0,
+      "ai": 0,
+      "automation": 0,
+      "merges": 1,
+      "by_rule": {}
     }
   }
 }

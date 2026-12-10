@@ -2,10 +2,10 @@
   "schema": 1,
   "repo": "emberjs/ember.js",
   "org": "emberjs",
-  "language": "TypeScript",
-  "stars": 22565,
+  "language": "JavaScript",
+  "stars": 22570,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T15:12:10Z",
+  "scanned_at": "2026-12-10T18:24:55Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -176,12 +176,12 @@
       }
     },
     "2026-10": {
-      "total": 142,
-      "ai": 84,
+      "total": 144,
+      "ai": 86,
       "automation": 6,
       "merges": 72,
       "by_rule": {
-        "claude_trailer": 84
+        "claude_trailer": 86
       }
     },
     "2026-11": {
@@ -194,12 +194,12 @@
       }
     },
     "2026-12": {
-      "total": 63,
-      "ai": 44,
+      "total": 88,
+      "ai": 62,
       "automation": 3,
-      "merges": 40,
+      "merges": 55,
       "by_rule": {
-        "claude_trailer": 44
+        "claude_trailer": 62
       }
     }
   }

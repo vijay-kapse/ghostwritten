@@ -3,9 +3,9 @@
   "repo": "monkeytypegame/monkeytype",
   "org": "monkeytypegame",
   "language": "TypeScript",
-  "stars": 21122,
+  "stars": 21155,
   "default_branch": "master",
-  "scanned_at": "2026-12-08T15:14:14Z",
+  "scanned_at": "2026-12-10T18:27:19Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -203,13 +203,13 @@
       }
     },
     "2026-12": {
-      "total": 25,
-      "ai": 19,
+      "total": 31,
+      "ai": 25,
       "automation": 0,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 19,
-        "claude_generated": 3
+        "claude_trailer": 25,
+        "claude_generated": 4
       }
     }
   }

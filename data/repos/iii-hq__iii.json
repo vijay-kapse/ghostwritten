@@ -3,9 +3,9 @@
   "repo": "iii-hq/iii",
   "org": "iii-hq",
   "language": "Rust",
-  "stars": 18979,
+  "stars": 18995,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T15:16:40Z",
+  "scanned_at": "2026-12-10T18:29:54Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -202,13 +202,13 @@
       }
     },
     "2026-12": {
-      "total": 37,
-      "ai": 17,
+      "total": 46,
+      "ai": 18,
       "automation": 1,
       "merges": 0,
       "by_rule": {
         "claude_trailer": 10,
-        "codex_trailer": 7
+        "codex_trailer": 8
       }
     }
   }

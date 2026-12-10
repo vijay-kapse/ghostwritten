@@ -3,9 +3,9 @@
   "repo": "xbmc/xbmc",
   "org": "xbmc",
   "language": "C++",
-  "stars": 21585,
+  "stars": 21601,
   "default_branch": "master",
-  "scanned_at": "2026-12-08T15:13:49Z",
+  "scanned_at": "2026-12-10T18:26:36Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -189,7 +189,7 @@
       }
     },
     "2026-11": {
-      "total": 754,
+      "total": 768,
       "ai": 516,
       "automation": 6,
       "merges": 330,
@@ -198,12 +198,12 @@
       }
     },
     "2026-12": {
-      "total": 72,
-      "ai": 35,
-      "automation": 1,
-      "merges": 100,
+      "total": 123,
+      "ai": 60,
+      "automation": 2,
+      "merges": 139,
       "by_rule": {
-        "claude_trailer": 35
+        "claude_trailer": 60
       }
     }
   }

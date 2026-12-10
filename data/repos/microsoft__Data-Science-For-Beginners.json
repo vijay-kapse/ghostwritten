@@ -5,7 +5,7 @@
   "language": "Jupyter Notebook",
   "stars": 38300,
   "default_branch": "main",
-  "scanned_at": "2026-12-09T17:30:25Z",
+  "scanned_at": "2026-12-10T18:58:43Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -127,7 +127,7 @@
       "by_rule": {}
     },
     "2026-07": {
-      "total": 63,
+      "total": 82,
       "ai": 25,
       "automation": 4,
       "merges": 30,
@@ -136,13 +136,27 @@
         "copilot_trailer": 1
       }
     },
-    "2026-12": {
+    "2026-08": {
       "total": 1,
-      "ai": 1,
+      "ai": 0,
       "automation": 0,
-      "merges": 1,
+      "merges": 0,
+      "by_rule": {}
+    },
+    "2026-09": {
+      "total": 1,
+      "ai": 0,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {}
+    },
+    "2026-12": {
+      "total": 9,
+      "ai": 8,
+      "automation": 30,
+      "merges": 35,
       "by_rule": {
-        "copilot_trailer": 1
+        "copilot_trailer": 8
       }
     }
   }

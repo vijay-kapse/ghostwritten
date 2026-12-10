@@ -5,32 +5,32 @@
   "language": "Rust",
   "stars": 20713,
   "default_branch": "main",
-  "scanned_at": "2026-12-09T17:10:17Z",
+  "scanned_at": "2026-12-10T18:40:59Z",
   "window_start": "2026-11-25",
   "complete": false,
   "months": {
     "2026-11": {
-      "total": 4679,
-      "ai": 2959,
+      "total": 5332,
+      "ai": 3441,
       "automation": 3,
-      "merges": 3336,
+      "merges": 3930,
       "by_rule": {
-        "claude_trailer": 2892,
-        "codex_trailer": 30,
+        "claude_trailer": 3364,
+        "codex_trailer": 39,
         "copilot_trailer": 28,
         "cursor": 8,
-        "openhands": 1
+        "openhands": 2
       }
     },
     "2026-12": {
-      "total": 6934,
-      "ai": 4347,
+      "total": 7898,
+      "ai": 5022,
       "automation": 0,
-      "merges": 5102,
+      "merges": 5822,
       "by_rule": {
-        "claude_trailer": 4228,
-        "codex_trailer": 114,
-        "cursor": 5
+        "claude_trailer": 4884,
+        "codex_trailer": 132,
+        "cursor": 6
       }
     }
   }

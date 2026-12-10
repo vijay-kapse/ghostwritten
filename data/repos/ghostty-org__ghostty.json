@@ -5,7 +5,7 @@
   "language": "Zig",
   "stars": 65094,
   "default_branch": "main",
-  "scanned_at": "2026-12-09T17:23:48Z",
+  "scanned_at": "2026-12-10T18:52:38Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -206,10 +206,10 @@
       }
     },
     "2026-12": {
-      "total": 54,
+      "total": 80,
       "ai": 2,
-      "automation": 9,
-      "merges": 23,
+      "automation": 11,
+      "merges": 25,
       "by_rule": {
         "claude_trailer": 1,
         "codex_trailer": 1

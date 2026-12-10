@@ -3,9 +3,9 @@
   "repo": "lexmount/moli",
   "org": "lexmount",
   "language": "Rust",
-  "stars": 24776,
+  "stars": 25024,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T15:13:09Z",
+  "scanned_at": "2026-12-10T18:25:50Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -44,11 +44,13 @@
       }
     },
     "2026-12": {
-      "total": 539,
-      "ai": 0,
+      "total": 605,
+      "ai": 1,
       "automation": 0,
       "merges": 0,
-      "by_rule": {}
+      "by_rule": {
+        "claude_trailer": 1
+      }
     }
   }
 }

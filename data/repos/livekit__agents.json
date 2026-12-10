@@ -3,9 +3,9 @@
   "repo": "livekit/agents",
   "org": "livekit",
   "language": "Python",
-  "stars": 15431,
+  "stars": 15534,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T15:18:42Z",
+  "scanned_at": "2026-12-10T18:32:30Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -223,12 +223,12 @@
       }
     },
     "2026-12": {
-      "total": 61,
-      "ai": 19,
+      "total": 79,
+      "ai": 27,
       "automation": 3,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 17,
+        "claude_trailer": 25,
         "codex_trailer": 2,
         "devin": 2
       }

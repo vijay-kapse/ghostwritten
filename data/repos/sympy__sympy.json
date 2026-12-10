@@ -3,9 +3,9 @@
   "repo": "sympy/sympy",
   "org": "sympy",
   "language": "Python",
-  "stars": 15151,
+  "stars": 15178,
   "default_branch": "master",
-  "scanned_at": "2026-12-08T15:18:41Z",
+  "scanned_at": "2026-12-10T18:32:29Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -178,22 +178,24 @@
       }
     },
     "2026-11": {
-      "total": 402,
-      "ai": 44,
+      "total": 404,
+      "ai": 46,
       "automation": 0,
       "merges": 127,
       "by_rule": {
-        "claude_trailer": 43,
+        "claude_trailer": 45,
         "claude_generated": 3,
         "copilot_trailer": 1
       }
     },
     "2026-12": {
-      "total": 87,
-      "ai": 0,
-      "automation": 0,
-      "merges": 12,
-      "by_rule": {}
+      "total": 102,
+      "ai": 1,
+      "automation": 1,
+      "merges": 17,
+      "by_rule": {
+        "claude_generated": 1
+      }
     }
   }
 }

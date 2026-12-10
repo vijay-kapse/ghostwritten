@@ -3,9 +3,9 @@
   "repo": "nim-lang/Nim",
   "org": "nim-lang",
   "language": "Nim",
-  "stars": 18389,
+  "stars": 18431,
   "default_branch": "devel",
-  "scanned_at": "2026-12-08T15:17:28Z",
+  "scanned_at": "2026-12-10T18:31:00Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -197,14 +197,14 @@
       }
     },
     "2026-12": {
-      "total": 57,
-      "ai": 43,
+      "total": 77,
+      "ai": 54,
       "automation": 0,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 43,
-        "claude_generated": 23,
-        "codex_trailer": 4
+        "claude_trailer": 54,
+        "claude_generated": 34,
+        "codex_trailer": 5
       }
     }
   }

@@ -3,9 +3,9 @@
   "repo": "oxc-project/oxc",
   "org": "oxc-project",
   "language": "Rust",
-  "stars": 23706,
+  "stars": 23876,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T15:11:25Z",
+  "scanned_at": "2026-12-10T18:24:00Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -249,13 +249,13 @@
       }
     },
     "2026-12": {
-      "total": 236,
-      "ai": 54,
-      "automation": 39,
+      "total": 315,
+      "ai": 74,
+      "automation": 40,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 47,
-        "claude_generated": 36
+        "claude_trailer": 60,
+        "claude_generated": 54
       }
     }
   }

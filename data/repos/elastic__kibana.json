@@ -3,9 +3,9 @@
   "repo": "elastic/kibana",
   "org": "elastic",
   "language": "TypeScript",
-  "stars": 21402,
+  "stars": 21421,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T15:13:58Z",
+  "scanned_at": "2026-12-10T18:26:44Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -261,16 +261,16 @@
       }
     },
     "2026-12": {
-      "total": 630,
-      "ai": 321,
-      "automation": 23,
+      "total": 883,
+      "ai": 458,
+      "automation": 31,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 223,
-        "claude_generated": 140,
-        "cursor": 105,
-        "copilot_trailer": 9,
-        "codex_trailer": 1
+        "claude_trailer": 326,
+        "claude_generated": 200,
+        "cursor": 141,
+        "copilot_trailer": 12,
+        "codex_trailer": 2
       }
     }
   }

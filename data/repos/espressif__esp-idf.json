@@ -3,9 +3,9 @@
   "repo": "espressif/esp-idf",
   "org": "espressif",
   "language": "C",
-  "stars": 19652,
+  "stars": 19719,
   "default_branch": "master",
-  "scanned_at": "2026-12-08T15:15:54Z",
+  "scanned_at": "2026-12-10T18:28:57Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -190,7 +190,7 @@
       }
     },
     "2026-11": {
-      "total": 588,
+      "total": 592,
       "ai": 58,
       "automation": 0,
       "merges": 322,
@@ -202,13 +202,13 @@
       }
     },
     "2026-12": {
-      "total": 75,
-      "ai": 3,
+      "total": 124,
+      "ai": 9,
       "automation": 0,
-      "merges": 72,
+      "merges": 106,
       "by_rule": {
-        "cursor": 2,
-        "claude_trailer": 1
+        "cursor": 7,
+        "claude_trailer": 2
       }
     }
   }

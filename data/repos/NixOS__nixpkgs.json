@@ -5,21 +5,21 @@
   "language": "Nix",
   "stars": 27112,
   "default_branch": "master",
-  "scanned_at": "2026-12-09T17:40:15Z",
-  "window_start": "2026-09-08",
+  "scanned_at": "2026-12-10T19:07:14Z",
+  "window_start": "2026-09-04",
   "complete": false,
   "months": {
     "2026-09": {
-      "total": 7490,
-      "ai": 13,
-      "automation": 5,
-      "merges": 5666,
+      "total": 8801,
+      "ai": 19,
+      "automation": 6,
+      "merges": 6654,
       "by_rule": {
-        "claude_trailer": 13
+        "claude_trailer": 19
       }
     },
     "2026-10": {
-      "total": 15693,
+      "total": 15695,
       "ai": 41,
       "automation": 16,
       "merges": 9684,
@@ -29,7 +29,7 @@
       }
     },
     "2026-11": {
-      "total": 13538,
+      "total": 13556,
       "ai": 22,
       "automation": 12,
       "merges": 10126,
@@ -40,12 +40,12 @@
       }
     },
     "2026-12": {
-      "total": 2554,
-      "ai": 11,
+      "total": 2883,
+      "ai": 14,
       "automation": 1,
-      "merges": 2369,
+      "merges": 2640,
       "by_rule": {
-        "claude_trailer": 11
+        "claude_trailer": 14
       }
     }
   }

@@ -3,9 +3,9 @@
   "repo": "renovatebot/renovate",
   "org": "renovatebot",
   "language": "TypeScript",
-  "stars": 23361,
+  "stars": 23448,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T15:11:41Z",
+  "scanned_at": "2026-12-10T18:24:18Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -220,12 +220,12 @@
       }
     },
     "2026-12": {
-      "total": 48,
-      "ai": 22,
-      "automation": 80,
+      "total": 66,
+      "ai": 24,
+      "automation": 110,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 22
+        "claude_trailer": 24
       }
     }
   }

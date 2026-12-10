@@ -5,22 +5,24 @@
   "language": "TypeScript",
   "stars": 93176,
   "default_branch": "release/v3.8.56",
-  "scanned_at": "2026-12-09T17:33:19Z",
-  "window_start": "2026-11-27",
+  "scanned_at": "2026-12-10T19:01:09Z",
+  "window_start": "2026-11-16",
   "complete": false,
   "months": {
     "2026-11": {
-      "total": 812,
-      "ai": 0,
-      "automation": 3,
-      "merges": 420,
-      "by_rule": {}
+      "total": 2447,
+      "ai": 5,
+      "automation": 10,
+      "merges": 1678,
+      "by_rule": {
+        "cursor": 5
+      }
     },
     "2026-12": {
-      "total": 971,
+      "total": 1012,
       "ai": 0,
       "automation": 5,
-      "merges": 789,
+      "merges": 812,
       "by_rule": {}
     }
   }

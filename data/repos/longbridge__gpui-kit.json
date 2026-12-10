@@ -3,9 +3,9 @@
   "repo": "longbridge/gpui-kit",
   "org": "longbridge",
   "language": "Rust",
-  "stars": 21813,
+  "stars": 22159,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T15:16:37Z",
+  "scanned_at": "2026-12-10T18:29:48Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -234,13 +234,13 @@
       }
     },
     "2026-12": {
-      "total": 134,
-      "ai": 40,
+      "total": 254,
+      "ai": 51,
       "automation": 0,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 38,
-        "claude_generated": 19,
+        "claude_trailer": 49,
+        "claude_generated": 28,
         "gemini": 1
       }
     }

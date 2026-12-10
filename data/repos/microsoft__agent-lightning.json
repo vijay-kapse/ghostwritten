@@ -3,9 +3,9 @@
   "repo": "microsoft/agent-lightning",
   "org": "microsoft",
   "language": "Python",
-  "stars": 19019,
+  "stars": 19061,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T15:16:40Z",
+  "scanned_at": "2026-12-10T18:29:53Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -169,11 +169,13 @@
       }
     },
     "2026-12": {
-      "total": 2,
-      "ai": 0,
+      "total": 3,
+      "ai": 1,
       "automation": 0,
       "merges": 0,
-      "by_rule": {}
+      "by_rule": {
+        "copilot_trailer": 1
+      }
     }
   }
 }

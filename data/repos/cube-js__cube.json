@@ -3,9 +3,9 @@
   "repo": "cube-js/cube",
   "org": "cube-js",
   "language": "Rust",
-  "stars": 21325,
+  "stars": 21365,
   "default_branch": "master",
-  "scanned_at": "2026-12-08T15:14:04Z",
+  "scanned_at": "2026-12-10T18:27:04Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -201,13 +201,13 @@
       }
     },
     "2026-12": {
-      "total": 175,
-      "ai": 141,
+      "total": 201,
+      "ai": 152,
       "automation": 1,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 126,
-        "claude_generated": 120
+        "claude_trailer": 136,
+        "claude_generated": 126
       }
     }
   }

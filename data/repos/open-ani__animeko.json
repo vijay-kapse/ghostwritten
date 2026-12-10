@@ -3,9 +3,9 @@
   "repo": "open-ani/animeko",
   "org": "open-ani",
   "language": "Kotlin",
-  "stars": 22269,
+  "stars": 22450,
   "default_branch": "main",
-  "scanned_at": "2026-12-08T15:13:44Z",
+  "scanned_at": "2026-12-10T18:26:31Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -190,6 +190,15 @@
       "by_rule": {
         "claude_trailer": 11,
         "copilot_trailer": 1
+      }
+    },
+    "2026-12": {
+      "total": 12,
+      "ai": 4,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 4
       }
     }
   }

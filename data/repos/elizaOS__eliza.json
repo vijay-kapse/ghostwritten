@@ -2,10 +2,10 @@
   "schema": 1,
   "repo": "elizaOS/eliza",
   "org": "elizaOS",
-  "language": "Java",
-  "stars": 19943,
+  "language": "TypeScript",
+  "stars": 19967,
   "default_branch": "develop",
-  "scanned_at": "2026-12-08T15:15:41Z",
+  "scanned_at": "2026-12-10T18:28:44Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -20,12 +20,12 @@
       }
     },
     "2026-12": {
-      "total": 1313,
-      "ai": 164,
+      "total": 1356,
+      "ai": 165,
       "automation": 0,
-      "merges": 676,
+      "merges": 690,
       "by_rule": {
-        "claude_trailer": 157,
+        "claude_trailer": 158,
         "copilot_trailer": 7
       }
     }

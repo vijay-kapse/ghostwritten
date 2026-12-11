@@ -5,18 +5,18 @@
   "language": "Python",
   "stars": 269593,
   "default_branch": "main",
-  "scanned_at": "2026-12-10T18:23:38Z",
-  "window_start": "2026-12-06",
+  "scanned_at": "2026-12-11T19:42:58Z",
+  "window_start": "2026-12-03",
   "complete": false,
   "months": {
     "2026-12": {
-      "total": 2826,
-      "ai": 25,
+      "total": 5724,
+      "ai": 105,
       "automation": 2,
-      "merges": 72,
+      "merges": 152,
       "by_rule": {
-        "claude_trailer": 25,
-        "codex_trailer": 1
+        "claude_trailer": 104,
+        "codex_trailer": 2
       }
     }
   }

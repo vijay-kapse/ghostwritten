@@ -5,7 +5,7 @@
   "language": "MDX",
   "stars": 179671,
   "default_branch": "main",
-  "scanned_at": "2026-12-10T18:52:07Z",
+  "scanned_at": "2026-12-11T20:07:07Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -187,12 +187,14 @@
       }
     },
     "2026-12": {
-      "total": 7,
-      "ai": 1,
+      "total": 10,
+      "ai": 3,
       "automation": 0,
       "merges": 0,
       "by_rule": {
-        "cursor": 1
+        "cursor": 2,
+        "claude_trailer": 1,
+        "copilot_trailer": 1
       }
     }
   }

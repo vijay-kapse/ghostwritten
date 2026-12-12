@@ -5,29 +5,29 @@
   "language": "C++",
   "stars": 51489,
   "default_branch": "master",
-  "scanned_at": "2026-12-11T20:09:14Z",
-  "window_start": "2026-08-14",
+  "scanned_at": "2026-12-12T18:41:53Z",
+  "window_start": "2026-08-10",
   "complete": false,
   "months": {
     "2026-08": {
-      "total": 7169,
-      "ai": 1784,
-      "automation": 60,
-      "merges": 3939,
+      "total": 8680,
+      "ai": 2277,
+      "automation": 64,
+      "merges": 4827,
       "by_rule": {
-        "claude_trailer": 1759,
-        "cursor": 23,
+        "claude_trailer": 2244,
+        "cursor": 31,
         "copilot_trailer": 2,
         "copilot_author": 1
       }
     },
     "2026-09": {
-      "total": 11792,
-      "ai": 5501,
+      "total": 11798,
+      "ai": 5506,
       "automation": 93,
-      "merges": 6499,
+      "merges": 6504,
       "by_rule": {
-        "claude_trailer": 5422,
+        "claude_trailer": 5427,
         "cursor": 66,
         "copilot_trailer": 6,
         "amp_factory": 5,
@@ -35,36 +35,36 @@
       }
     },
     "2026-10": {
-      "total": 10270,
-      "ai": 7066,
+      "total": 10278,
+      "ai": 7071,
       "automation": 53,
-      "merges": 6071,
+      "merges": 6075,
       "by_rule": {
-        "claude_trailer": 7023,
+        "claude_trailer": 7028,
         "cursor": 32,
         "copilot_trailer": 10,
         "copilot_author": 1
       }
     },
     "2026-11": {
-      "total": 11089,
-      "ai": 7506,
+      "total": 11157,
+      "ai": 7567,
       "automation": 363,
-      "merges": 6286,
+      "merges": 6318,
       "by_rule": {
-        "claude_trailer": 7463,
-        "cursor": 42,
+        "claude_trailer": 7485,
+        "cursor": 81,
         "copilot_trailer": 2
       }
     },
     "2026-12": {
-      "total": 3315,
-      "ai": 2457,
+      "total": 3593,
+      "ai": 2590,
       "automation": 541,
-      "merges": 2583,
+      "merges": 2718,
       "by_rule": {
-        "claude_trailer": 2446,
-        "cursor": 12
+        "claude_trailer": 2567,
+        "cursor": 24
       }
     }
   }

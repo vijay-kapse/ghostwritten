@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-11T20:22:55Z",
+  "generated_at": "2026-12-12T18:51:57Z",
   "universe": {
     "repos": 5123,
     "selection": "top by stars, plus on-demand lookups"
@@ -152,14 +152,6 @@
       "language": "TypeScript"
     },
     {
-      "repo": "skizzophrenic/SquachWatch-CYD",
-      "ai_share": 0.9306,
-      "ai": 737,
-      "total": 792,
-      "stars": 445,
-      "language": "C++"
-    },
-    {
       "repo": "jesseduffield/lazygit",
       "ai_share": 0.9233,
       "ai": 542,
@@ -174,6 +166,14 @@
       "total": 153,
       "stars": 21773,
       "language": "JavaScript"
+    },
+    {
+      "repo": "skizzophrenic/SquachWatch-CYD",
+      "ai_share": 0.92,
+      "ai": 759,
+      "total": 825,
+      "stars": 445,
+      "language": "C++"
     },
     {
       "repo": "mifi/lossless-cut",
@@ -985,9 +985,9 @@
     },
     {
       "repo": "ClickHouse/ClickHouse",
-      "ai_share": 0.6055,
-      "ai": 20073,
-      "total": 33151,
+      "ai_share": 0.6061,
+      "ai": 20144,
+      "total": 33233,
       "stars": 51489,
       "language": "C++"
     },
@@ -1200,20 +1200,20 @@
       "language": "Python"
     },
     {
-      "repo": "storytold/lightcraft",
-      "ai_share": 0.5344,
-      "ai": 2298,
-      "total": 4300,
-      "stars": 16859,
-      "language": "Rust"
-    },
-    {
       "repo": "microsoft/fluentui",
       "ai_share": 0.5333,
       "ai": 136,
       "total": 255,
       "stars": 20459,
       "language": "TypeScript"
+    },
+    {
+      "repo": "storytold/lightcraft",
+      "ai_share": 0.5323,
+      "ai": 2302,
+      "total": 4325,
+      "stars": 16859,
+      "language": "Rust"
     },
     {
       "repo": "streamlit/streamlit",
@@ -1297,9 +1297,9 @@
     },
     {
       "repo": "storybookjs/storybook",
-      "ai_share": 0.5081,
-      "ai": 2414,
-      "total": 4751,
+      "ai_share": 0.508,
+      "ai": 2421,
+      "total": 4766,
       "stars": 91950,
       "language": "TypeScript"
     },
@@ -1432,20 +1432,20 @@
       "language": "TypeScript"
     },
     {
-      "repo": "nicolargo/glances",
-      "ai_share": 0.4845,
-      "ai": 235,
-      "total": 485,
-      "stars": 34077,
-      "language": "Python"
-    },
-    {
       "repo": "storytold/wordcraft",
-      "ai_share": 0.4837,
-      "ai": 1710,
-      "total": 3535,
+      "ai_share": 0.4836,
+      "ai": 1713,
+      "total": 3542,
       "stars": 19138,
       "language": "Rust"
+    },
+    {
+      "repo": "nicolargo/glances",
+      "ai_share": 0.4835,
+      "ai": 235,
+      "total": 486,
+      "stars": 34077,
+      "language": "Python"
     },
     {
       "repo": "nasa/fprime",
@@ -1728,14 +1728,6 @@
       "language": "Haskell"
     },
     {
-      "repo": "storytold/photocraft",
-      "ai_share": 0.3974,
-      "ai": 4839,
-      "total": 12177,
-      "stars": 83841,
-      "language": "Rust"
-    },
-    {
       "repo": "qier222/YesPlayMusic",
       "ai_share": 0.3961,
       "ai": 61,
@@ -1752,11 +1744,11 @@
       "language": "TypeScript"
     },
     {
-      "repo": "storytold/filmcraft",
-      "ai_share": 0.3922,
-      "ai": 1384,
-      "total": 3529,
-      "stars": 19709,
+      "repo": "storytold/photocraft",
+      "ai_share": 0.3956,
+      "ai": 4839,
+      "total": 12232,
+      "stars": 83841,
       "language": "Rust"
     },
     {
@@ -1766,6 +1758,14 @@
       "total": 143,
       "stars": 45147,
       "language": "TypeScript"
+    },
+    {
+      "repo": "storytold/filmcraft",
+      "ai_share": 0.3902,
+      "ai": 1387,
+      "total": 3555,
+      "stars": 19709,
+      "language": "Rust"
     },
     {
       "repo": "wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -1782,6 +1782,14 @@
       "total": 483,
       "stars": 49116,
       "language": "TypeScript"
+    },
+    {
+      "repo": "wanghongenpin/proxypin",
+      "ai_share": 0.3861,
+      "ai": 39,
+      "total": 101,
+      "stars": 14602,
+      "language": "Dart"
     },
     {
       "repo": "tursodatabase/turso",
@@ -1881,9 +1889,9 @@
     },
     {
       "repo": "backstage/backstage",
-      "ai_share": 0.3597,
+      "ai_share": 0.3589,
       "ai": 478,
-      "total": 1329,
+      "total": 1332,
       "stars": 35006,
       "language": "TypeScript"
     },
@@ -2273,9 +2281,9 @@
     },
     {
       "repo": "boykopovar/AnyPS5",
-      "ai_share": 0.2998,
-      "ai": 9901,
-      "total": 33026,
+      "ai_share": 0.2996,
+      "ai": 9903,
+      "total": 33050,
       "stars": 63858,
       "language": "C++"
     },
@@ -2625,9 +2633,9 @@
     },
     {
       "repo": "scylladb/scylladb",
-      "ai_share": 0.239,
+      "ai_share": 0.2388,
       "ai": 866,
-      "total": 3624,
+      "total": 3626,
       "stars": 15874,
       "language": "C++"
     },
@@ -2720,6 +2728,14 @@
       "language": "PHP"
     },
     {
+      "repo": "Shubhamsaboo/awesome-llm-apps",
+      "ai_share": 0.2288,
+      "ai": 35,
+      "total": 153,
+      "stars": 147433,
+      "language": "Python"
+    },
+    {
       "repo": "sgl-project/sglang",
       "ai_share": 0.2278,
       "ai": 1412,
@@ -2768,6 +2784,14 @@
       "language": "TypeScript"
     },
     {
+      "repo": "dolthub/dolt",
+      "ai_share": 0.222,
+      "ai": 206,
+      "total": 928,
+      "stars": 25087,
+      "language": "Go"
+    },
+    {
       "repo": "MODSetter/SurfSense",
       "ai_share": 0.2217,
       "ai": 613,
@@ -2782,14 +2806,6 @@
       "total": 322,
       "stars": 13158,
       "language": "C#"
-    },
-    {
-      "repo": "dolthub/dolt",
-      "ai_share": 0.2203,
-      "ai": 204,
-      "total": 926,
-      "stars": 25087,
-      "language": "Go"
     },
     {
       "repo": "mui/material-ui",
@@ -2950,14 +2966,6 @@
       "total": 2188,
       "stars": 13976,
       "language": "Objective-C"
-    },
-    {
-      "repo": "Shubhamsaboo/awesome-llm-apps",
-      "ai_share": 0.2027,
-      "ai": 30,
-      "total": 148,
-      "stars": 147433,
-      "language": "Python"
     },
     {
       "repo": "ellisonleao/magictools",
@@ -3496,20 +3504,20 @@
       "language": "Go"
     },
     {
-      "repo": "urfave/cli",
-      "ai_share": 0.1469,
-      "ai": 26,
-      "total": 177,
-      "stars": 24335,
-      "language": "Go"
-    },
-    {
       "repo": "ToolJet/ToolJet",
       "ai_share": 0.1468,
       "ai": 381,
       "total": 2596,
       "stars": 41376,
       "language": "HTML"
+    },
+    {
+      "repo": "urfave/cli",
+      "ai_share": 0.1461,
+      "ai": 26,
+      "total": 178,
+      "stars": 24335,
+      "language": "Go"
     },
     {
       "repo": "meilisearch/meilisearch",
@@ -3547,7 +3555,7 @@
       "repo": "storytold/vectorcraft",
       "ai_share": 0.1445,
       "ai": 1878,
-      "total": 12996,
+      "total": 13001,
       "stars": 12444,
       "language": "Rust"
     },
@@ -3632,20 +3640,20 @@
       "language": "TypeScript"
     },
     {
+      "repo": "chthollyphile/folia-major",
+      "ai_share": 0.1384,
+      "ai": 304,
+      "total": 2196,
+      "stars": 14285,
+      "language": "TypeScript"
+    },
+    {
       "repo": "JustVugg/colibri",
       "ai_share": 0.1379,
       "ai": 427,
       "total": 3096,
       "stars": 55600,
       "language": "C"
-    },
-    {
-      "repo": "chthollyphile/folia-major",
-      "ai_share": 0.1373,
-      "ai": 300,
-      "total": 2185,
-      "stars": 14285,
-      "language": "TypeScript"
     },
     {
       "repo": "maplibre/maplibre-gl-js",
@@ -4216,20 +4224,20 @@
       "language": "Go"
     },
     {
-      "repo": "Notsfsssf/pixez-flutter",
-      "ai_share": 0.1009,
-      "ai": 11,
-      "total": 109,
-      "stars": 13602,
-      "language": "Dart"
-    },
-    {
       "repo": "conductor-oss/conductor",
       "ai_share": 0.0986,
       "ai": 14,
       "total": 142,
       "stars": 32566,
       "language": "Java"
+    },
+    {
+      "repo": "Notsfsssf/pixez-flutter",
+      "ai_share": 0.0982,
+      "ai": 11,
+      "total": 112,
+      "stars": 13602,
+      "language": "Dart"
     },
     {
       "repo": "docker/compose",
@@ -4406,6 +4414,14 @@
       "total": 3573,
       "stars": 12255,
       "language": "C++"
+    },
+    {
+      "repo": "BigPizzaV3/CodexPlusPlus",
+      "ai_share": 0.0881,
+      "ai": 222,
+      "total": 2521,
+      "stars": 33594,
+      "language": "Rust"
     },
     {
       "repo": "WordPress/gutenberg",
@@ -4753,9 +4769,9 @@
     },
     {
       "repo": "pipecat-ai/pipecat",
-      "ai_share": 0.0739,
+      "ai_share": 0.0738,
       "ai": 216,
-      "total": 2923,
+      "total": 2925,
       "stars": 17687,
       "language": "Python"
     },
@@ -4982,6 +4998,14 @@
       "total": 181,
       "stars": 18180,
       "language": "Jupyter Notebook"
+    },
+    {
+      "repo": "webadderallorg/Recordly",
+      "ai_share": 0.0661,
+      "ai": 43,
+      "total": 651,
+      "stars": 38257,
+      "language": "TypeScript"
     },
     {
       "repo": "colinhacks/zod",
@@ -5256,14 +5280,6 @@
       "language": "Python"
     },
     {
-      "repo": "webadderallorg/Recordly",
-      "ai_share": 0.0603,
-      "ai": 39,
-      "total": 647,
-      "stars": 38257,
-      "language": "TypeScript"
-    },
-    {
       "repo": "googleapis/mcp-toolbox",
       "ai_share": 0.0602,
       "ai": 13,
@@ -5411,7 +5427,7 @@
       "repo": "opensandbox-group/OpenSandbox",
       "ai_share": 0.0564,
       "ai": 134,
-      "total": 2374,
+      "total": 2375,
       "stars": 18283,
       "language": "Go"
     },
@@ -5480,14 +5496,6 @@
       "language": "Python"
     },
     {
-      "repo": "cupy/cupy",
-      "ai_share": 0.0546,
-      "ai": 28,
-      "total": 513,
-      "stars": 12435,
-      "language": "Python"
-    },
-    {
       "repo": "redis/redis-py",
       "ai_share": 0.0542,
       "ai": 15,
@@ -5510,6 +5518,14 @@
       "total": 1299,
       "stars": 96616,
       "language": "Rust"
+    },
+    {
+      "repo": "cupy/cupy",
+      "ai_share": 0.0539,
+      "ai": 28,
+      "total": 519,
+      "stars": 12435,
+      "language": "Python"
     },
     {
       "repo": "fathah/hermes-desktop",
@@ -6600,6 +6616,14 @@
       "language": "TypeScript"
     },
     {
+      "repo": "fyne-io/fyne",
+      "ai_share": 0.0339,
+      "ai": 13,
+      "total": 383,
+      "stars": 28904,
+      "language": "Go"
+    },
+    {
       "repo": "paperless-ngx/paperless-ngx",
       "ai_share": 0.0339,
       "ai": 12,
@@ -6702,14 +6726,6 @@
       "total": 156,
       "stars": 26090,
       "language": "C++"
-    },
-    {
-      "repo": "fyne-io/fyne",
-      "ai_share": 0.0316,
-      "ai": 12,
-      "total": 380,
-      "stars": 28904,
-      "language": "Go"
     },
     {
       "repo": "saltstack/salt",
@@ -7267,7 +7283,7 @@
       "repo": "ceph/ceph",
       "ai_share": 0.0227,
       "ai": 63,
-      "total": 2772,
+      "total": 2773,
       "stars": 17306,
       "language": "C++"
     },
@@ -7424,14 +7440,6 @@
       "language": "C++"
     },
     {
-      "repo": "rapid7/metasploit-framework",
-      "ai_share": 0.0207,
-      "ai": 17,
-      "total": 823,
-      "stars": 39784,
-      "language": "Ruby"
-    },
-    {
       "repo": "tradingview/lightweight-charts",
       "ai_share": 0.0207,
       "ai": 7,
@@ -7454,6 +7462,14 @@
       "total": 3468,
       "stars": 13506,
       "language": "JavaScript"
+    },
+    {
+      "repo": "rapid7/metasploit-framework",
+      "ai_share": 0.0205,
+      "ai": 17,
+      "total": 828,
+      "stars": 39784,
+      "language": "Ruby"
     },
     {
       "repo": "EKKOLearnAI/ekko-studio",
@@ -8200,14 +8216,6 @@
       "language": "Go"
     },
     {
-      "repo": "sandboxie-plus/Sandboxie",
-      "ai_share": 0.013,
-      "ai": 2,
-      "total": 154,
-      "stars": 20253,
-      "language": "C++"
-    },
-    {
       "repo": "organicmaps/organicmaps",
       "ai_share": 0.0129,
       "ai": 9,
@@ -8254,6 +8262,14 @@
       "total": 473,
       "stars": 48204,
       "language": "Python"
+    },
+    {
+      "repo": "sandboxie-plus/Sandboxie",
+      "ai_share": 0.0127,
+      "ai": 2,
+      "total": 157,
+      "stars": 20253,
+      "language": "C++"
     },
     {
       "repo": "qbittorrent/qBittorrent",
@@ -8507,7 +8523,7 @@
       "repo": "matplotlib/matplotlib",
       "ai_share": 0.0106,
       "ai": 3,
-      "total": 282,
+      "total": 283,
       "stars": 23629,
       "language": "Python"
     },
@@ -8739,7 +8755,7 @@
       "repo": "code-yeongyu/oh-my-openagent",
       "ai_share": 0.009,
       "ai": 154,
-      "total": 17085,
+      "total": 17112,
       "stars": 71417,
       "language": "TypeScript"
     },
@@ -8859,7 +8875,7 @@
       "repo": "fosrl/pangolin",
       "ai_share": 0.0082,
       "ai": 6,
-      "total": 728,
+      "total": 729,
       "stars": 24183,
       "language": "TypeScript"
     },
@@ -9608,20 +9624,20 @@
       "language": "C#"
     },
     {
-      "repo": "dagger/dagger",
-      "ai_share": 0.0048,
-      "ai": 22,
-      "total": 4620,
-      "stars": 16686,
-      "language": "Go"
-    },
-    {
       "repo": "penpot/penpot",
       "ai_share": 0.0048,
       "ai": 7,
       "total": 1445,
       "stars": 63337,
       "language": "Clojure"
+    },
+    {
+      "repo": "dagger/dagger",
+      "ai_share": 0.0047,
+      "ai": 22,
+      "total": 4632,
+      "stars": 16686,
+      "language": "Go"
     },
     {
       "repo": "Kilo-Org/kilocode",
@@ -9699,7 +9715,7 @@
       "repo": "xbtlin/ai-berkshire",
       "ai_share": 0.0044,
       "ai": 1,
-      "total": 226,
+      "total": 228,
       "stars": 17402,
       "language": "HTML"
     },
@@ -9899,7 +9915,7 @@
       "repo": "freeCodeCamp/devdocs",
       "ai_share": 0.0035,
       "ai": 1,
-      "total": 287,
+      "total": 288,
       "stars": 39707,
       "language": "Ruby"
     },
@@ -10187,7 +10203,7 @@
       "repo": "NixOS/nixpkgs",
       "ai_share": 0.0022,
       "ai": 86,
-      "total": 39321,
+      "total": 39342,
       "stars": 27112,
       "language": "Nix"
     },
@@ -10411,7 +10427,7 @@
       "repo": "arc53/DocsGPT",
       "ai_share": 0.0015,
       "ai": 5,
-      "total": 3437,
+      "total": 3439,
       "stars": 18412,
       "language": "Python"
     },
@@ -10531,7 +10547,7 @@
       "repo": "bitcoin/bitcoin",
       "ai_share": 0.0011,
       "ai": 1,
-      "total": 877,
+      "total": 878,
       "stars": 92255,
       "language": "C++"
     },
@@ -10774,6 +10790,14 @@
       "total": 403,
       "stars": 30396,
       "language": "Python"
+    },
+    {
+      "repo": "Genymobile/scrcpy",
+      "ai_share": 0.0,
+      "ai": 0,
+      "total": 148,
+      "stars": 156967,
+      "language": "C"
     },
     {
       "repo": "GoogleChrome/lighthouse",
@@ -12699,7 +12723,7 @@
       "repo": "rust-lang/cargo",
       "ai_share": 0.0,
       "ai": 0,
-      "total": 655,
+      "total": 661,
       "stars": 15902,
       "language": "Rust"
     },
@@ -12883,7 +12907,7 @@
       "repo": "the1812/Bilibili-Evolved",
       "ai_share": 0.0,
       "ai": 0,
-      "total": 178,
+      "total": 261,
       "stars": 31348,
       "language": "TypeScript"
     },
@@ -13265,13 +13289,6 @@
       "repos": 1
     },
     {
-      "org": "skizzophrenic",
-      "ai_share": 0.9306,
-      "ai": 737,
-      "total": 792,
-      "repos": 1
-    },
-    {
       "org": "jesseduffield",
       "ai_share": 0.9235,
       "ai": 543,
@@ -13283,6 +13300,13 @@
       "ai_share": 0.9216,
       "ai": 141,
       "total": 153,
+      "repos": 1
+    },
+    {
+      "org": "skizzophrenic",
+      "ai_share": 0.92,
+      "ai": 759,
+      "total": 825,
       "repos": 1
     },
     {
@@ -13938,9 +13962,9 @@
     },
     {
       "org": "ClickHouse",
-      "ai_share": 0.6055,
-      "ai": 20073,
-      "total": 33151,
+      "ai_share": 0.6061,
+      "ai": 20144,
+      "total": 33233,
       "repos": 1
     },
     {
@@ -14169,9 +14193,9 @@
     },
     {
       "org": "storybookjs",
-      "ai_share": 0.5081,
-      "ai": 2414,
-      "total": 4751,
+      "ai_share": 0.508,
+      "ai": 2421,
+      "total": 4766,
       "repos": 1
     },
     {
@@ -14267,9 +14291,9 @@
     },
     {
       "org": "nicolargo",
-      "ai_share": 0.4845,
+      "ai_share": 0.4835,
       "ai": 235,
-      "total": 485,
+      "total": 486,
       "repos": 1
     },
     {
@@ -14518,6 +14542,13 @@
       "repos": 1
     },
     {
+      "org": "wanghongenpin",
+      "ai_share": 0.3861,
+      "ai": 39,
+      "total": 101,
+      "repos": 1
+    },
+    {
       "org": "tursodatabase",
       "ai_share": 0.3828,
       "ai": 1501,
@@ -14596,9 +14627,9 @@
     },
     {
       "org": "backstage",
-      "ai_share": 0.3597,
+      "ai_share": 0.3589,
       "ai": 478,
-      "total": 1329,
+      "total": 1332,
       "repos": 1
     },
     {
@@ -14743,9 +14774,9 @@
     },
     {
       "org": "storytold",
-      "ai_share": 0.3317,
-      "ai": 14737,
-      "total": 44426,
+      "ai_share": 0.3311,
+      "ai": 14747,
+      "total": 44544,
       "repos": 8
     },
     {
@@ -14918,9 +14949,9 @@
     },
     {
       "org": "boykopovar",
-      "ai_share": 0.2998,
-      "ai": 9901,
-      "total": 33026,
+      "ai_share": 0.2996,
+      "ai": 9903,
+      "total": 33050,
       "repos": 1
     },
     {
@@ -15177,9 +15208,9 @@
     },
     {
       "org": "scylladb",
-      "ai_share": 0.239,
+      "ai_share": 0.2388,
       "ai": 866,
-      "total": 3624,
+      "total": 3626,
       "repos": 1
     },
     {
@@ -15253,6 +15284,13 @@
       "repos": 1
     },
     {
+      "org": "Shubhamsaboo",
+      "ai_share": 0.2288,
+      "ai": 35,
+      "total": 153,
+      "repos": 1
+    },
+    {
       "org": "sgl-project",
       "ai_share": 0.2278,
       "ai": 1412,
@@ -15274,17 +15312,17 @@
       "repos": 1
     },
     {
+      "org": "dolthub",
+      "ai_share": 0.222,
+      "ai": 206,
+      "total": 928,
+      "repos": 1
+    },
+    {
       "org": "MODSetter",
       "ai_share": 0.2217,
       "ai": 613,
       "total": 2765,
-      "repos": 1
-    },
-    {
-      "org": "dolthub",
-      "ai_share": 0.2203,
-      "ai": 204,
-      "total": 926,
       "repos": 1
     },
     {
@@ -15439,13 +15477,6 @@
       "ai_share": 0.2034,
       "ai": 445,
       "total": 2188,
-      "repos": 1
-    },
-    {
-      "org": "Shubhamsaboo",
-      "ai_share": 0.2027,
-      "ai": 30,
-      "total": 148,
       "repos": 1
     },
     {
@@ -15869,17 +15900,17 @@
       "repos": 3
     },
     {
-      "org": "urfave",
-      "ai_share": 0.1469,
-      "ai": 26,
-      "total": 177,
-      "repos": 1
-    },
-    {
       "org": "ToolJet",
       "ai_share": 0.1468,
       "ai": 381,
       "total": 2596,
+      "repos": 1
+    },
+    {
+      "org": "urfave",
+      "ai_share": 0.1461,
+      "ai": 26,
+      "total": 178,
       "repos": 1
     },
     {
@@ -15981,17 +16012,17 @@
       "repos": 1
     },
     {
+      "org": "chthollyphile",
+      "ai_share": 0.1384,
+      "ai": 304,
+      "total": 2196,
+      "repos": 1
+    },
+    {
       "org": "JustVugg",
       "ai_share": 0.1379,
       "ai": 427,
       "total": 3096,
-      "repos": 1
-    },
-    {
-      "org": "chthollyphile",
-      "ai_share": 0.1373,
-      "ai": 300,
-      "total": 2185,
       "repos": 1
     },
     {
@@ -16471,13 +16502,6 @@
       "repos": 1
     },
     {
-      "org": "Notsfsssf",
-      "ai_share": 0.1009,
-      "ai": 11,
-      "total": 109,
-      "repos": 1
-    },
-    {
       "org": "apache",
       "ai_share": 0.1005,
       "ai": 1257,
@@ -16496,6 +16520,13 @@
       "ai_share": 0.0986,
       "ai": 14,
       "total": 142,
+      "repos": 1
+    },
+    {
+      "org": "Notsfsssf",
+      "ai_share": 0.0982,
+      "ai": 11,
+      "total": 112,
       "repos": 1
     },
     {
@@ -16643,6 +16674,13 @@
       "ai_share": 0.0882,
       "ai": 315,
       "total": 3573,
+      "repos": 1
+    },
+    {
+      "org": "BigPizzaV3",
+      "ai_share": 0.0881,
+      "ai": 222,
+      "total": 2521,
       "repos": 1
     },
     {
@@ -16898,18 +16936,18 @@
       "repos": 1
     },
     {
-      "org": "pipecat-ai",
-      "ai_share": 0.0739,
-      "ai": 216,
-      "total": 2923,
-      "repos": 1
-    },
-    {
       "org": "PaddlePaddle",
       "ai_share": 0.0739,
       "ai": 13,
       "total": 176,
       "repos": 6
+    },
+    {
+      "org": "pipecat-ai",
+      "ai_share": 0.0738,
+      "ai": 216,
+      "total": 2925,
+      "repos": 1
     },
     {
       "org": "ParadevAI",
@@ -17112,6 +17150,13 @@
       "ai_share": 0.0671,
       "ai": 10,
       "total": 149,
+      "repos": 1
+    },
+    {
+      "org": "webadderallorg",
+      "ai_share": 0.0661,
+      "ai": 43,
+      "total": 651,
       "repos": 1
     },
     {
@@ -17325,13 +17370,6 @@
       "repos": 1
     },
     {
-      "org": "webadderallorg",
-      "ai_share": 0.0603,
-      "ai": 39,
-      "total": 647,
-      "repos": 1
-    },
-    {
       "org": "volcengine",
       "ai_share": 0.0598,
       "ai": 88,
@@ -17454,7 +17492,7 @@
       "org": "opensandbox-group",
       "ai_share": 0.0564,
       "ai": 134,
-      "total": 2374,
+      "total": 2375,
       "repos": 1
     },
     {
@@ -17521,13 +17559,6 @@
       "repos": 5
     },
     {
-      "org": "cupy",
-      "ai_share": 0.0546,
-      "ai": 28,
-      "total": 513,
-      "repos": 1
-    },
-    {
       "org": "surrealdb",
       "ai_share": 0.054,
       "ai": 47,
@@ -17539,6 +17570,13 @@
       "ai_share": 0.0539,
       "ai": 70,
       "total": 1299,
+      "repos": 1
+    },
+    {
+      "org": "cupy",
+      "ai_share": 0.0539,
+      "ai": 28,
+      "total": 519,
       "repos": 1
     },
     {
@@ -18326,6 +18364,13 @@
       "repos": 1
     },
     {
+      "org": "fyne-io",
+      "ai_share": 0.0339,
+      "ai": 13,
+      "total": 383,
+      "repos": 1
+    },
+    {
       "org": "paperless-ngx",
       "ai_share": 0.0339,
       "ai": 12,
@@ -18421,13 +18466,6 @@
       "ai_share": 0.0321,
       "ai": 5,
       "total": 156,
-      "repos": 1
-    },
-    {
-      "org": "fyne-io",
-      "ai_share": 0.0316,
-      "ai": 12,
-      "total": 380,
       "repos": 1
     },
     {
@@ -18833,7 +18871,7 @@
       "org": "ceph",
       "ai_share": 0.0227,
       "ai": 63,
-      "total": 2772,
+      "total": 2773,
       "repos": 1
     },
     {
@@ -18956,17 +18994,17 @@
       "repos": 1
     },
     {
-      "org": "rapid7",
-      "ai_share": 0.0207,
-      "ai": 17,
-      "total": 823,
-      "repos": 1
-    },
-    {
       "org": "tradingview",
       "ai_share": 0.0207,
       "ai": 7,
       "total": 338,
+      "repos": 1
+    },
+    {
+      "org": "rapid7",
+      "ai_share": 0.0205,
+      "ai": 17,
+      "total": 828,
       "repos": 1
     },
     {
@@ -19523,13 +19561,6 @@
       "repos": 1
     },
     {
-      "org": "sandboxie-plus",
-      "ai_share": 0.013,
-      "ai": 2,
-      "total": 154,
-      "repos": 1
-    },
-    {
       "org": "organicmaps",
       "ai_share": 0.0129,
       "ai": 9,
@@ -19576,6 +19607,13 @@
       "ai_share": 0.0127,
       "ai": 6,
       "total": 473,
+      "repos": 1
+    },
+    {
+      "org": "sandboxie-plus",
+      "ai_share": 0.0127,
+      "ai": 2,
+      "total": 157,
       "repos": 1
     },
     {
@@ -19785,7 +19823,7 @@
       "org": "matplotlib",
       "ai_share": 0.0106,
       "ai": 3,
-      "total": 282,
+      "total": 283,
       "repos": 1
     },
     {
@@ -19813,7 +19851,7 @@
       "org": "freeCodeCamp",
       "ai_share": 0.0102,
       "ai": 12,
-      "total": 1175,
+      "total": 1176,
       "repos": 2
     },
     {
@@ -19967,7 +20005,7 @@
       "org": "code-yeongyu",
       "ai_share": 0.009,
       "ai": 154,
-      "total": 17085,
+      "total": 17112,
       "repos": 1
     },
     {
@@ -20051,7 +20089,7 @@
       "org": "fosrl",
       "ai_share": 0.0082,
       "ai": 6,
-      "total": 728,
+      "total": 729,
       "repos": 1
     },
     {
@@ -20615,17 +20653,17 @@
       "repos": 2
     },
     {
-      "org": "dagger",
-      "ai_share": 0.0048,
-      "ai": 22,
-      "total": 4620,
-      "repos": 1
-    },
-    {
       "org": "penpot",
       "ai_share": 0.0048,
       "ai": 7,
       "total": 1445,
+      "repos": 1
+    },
+    {
+      "org": "dagger",
+      "ai_share": 0.0047,
+      "ai": 22,
+      "total": 4632,
       "repos": 1
     },
     {
@@ -20674,7 +20712,7 @@
       "org": "xbtlin",
       "ai_share": 0.0044,
       "ai": 1,
-      "total": 226,
+      "total": 228,
       "repos": 1
     },
     {
@@ -21094,7 +21132,7 @@
       "org": "NixOS",
       "ai_share": 0.0022,
       "ai": 89,
-      "total": 39829,
+      "total": 39850,
       "repos": 2
     },
     {
@@ -21276,7 +21314,7 @@
       "org": "arc53",
       "ai_share": 0.0015,
       "ai": 5,
-      "total": 3437,
+      "total": 3439,
       "repos": 1
     },
     {
@@ -21374,7 +21412,7 @@
       "org": "bitcoin",
       "ai_share": 0.0011,
       "ai": 1,
-      "total": 877,
+      "total": 878,
       "repos": 1
     },
     {
@@ -21423,7 +21461,7 @@
       "org": "rust-lang",
       "ai_share": 0.0006,
       "ai": 5,
-      "total": 7798,
+      "total": 7804,
       "repos": 7
     },
     {
@@ -21564,6 +21602,13 @@
       "ai_share": 0.0,
       "ai": 0,
       "total": 403,
+      "repos": 1
+    },
+    {
+      "org": "Genymobile",
+      "ai_share": 0.0,
+      "ai": 0,
+      "total": 148,
       "repos": 1
     },
     {
@@ -23047,7 +23092,7 @@
       "org": "the1812",
       "ai_share": 0.0,
       "ai": 0,
-      "total": 178,
+      "total": 261,
       "repos": 1
     },
     {
@@ -23272,22 +23317,22 @@
     {
       "language": "Python",
       "ai_share": 0.2211,
-      "ai": 69750,
-      "total": 315488,
+      "ai": 69755,
+      "total": 315506,
       "repos": 958
     },
     {
       "language": "C++",
-      "ai_share": 0.2134,
-      "ai": 39922,
-      "total": 187084,
+      "ai_share": 0.2137,
+      "ai": 40017,
+      "total": 187231,
       "repos": 254
     },
     {
       "language": "HTML",
-      "ai_share": 0.2109,
+      "ai_share": 0.2108,
       "ai": 1448,
-      "total": 6866,
+      "total": 6868,
       "repos": 86
     },
     {
@@ -23314,8 +23359,8 @@
     {
       "language": "TypeScript",
       "ai_share": 0.1662,
-      "ai": 89475,
-      "total": 538211,
+      "ai": 89490,
+      "total": 538365,
       "repos": 794
     },
     {
@@ -23327,16 +23372,16 @@
     },
     {
       "language": "Rust",
-      "ai_share": 0.1578,
-      "ai": 39677,
-      "total": 251364,
-      "repos": 269
+      "ai_share": 0.1571,
+      "ai": 39909,
+      "total": 254009,
+      "repos": 270
     },
     {
       "language": "Go",
       "ai_share": 0.1267,
-      "ai": 14733,
-      "total": 116262,
+      "ai": 14737,
+      "total": 116310,
       "repos": 399
     },
     {
@@ -23350,7 +23395,7 @@
       "language": "Ruby",
       "ai_share": 0.1174,
       "ai": 2864,
-      "total": 24395,
+      "total": 24401,
       "repos": 44
     },
     {
@@ -23364,7 +23409,7 @@
       "language": "Shell",
       "ai_share": 0.1032,
       "ai": 1404,
-      "total": 13603,
+      "total": 13604,
       "repos": 113
     },
     {
@@ -23425,9 +23470,9 @@
     },
     {
       "language": "Dart",
-      "ai_share": 0.0528,
+      "ai_share": 0.0527,
       "ai": 756,
-      "total": 14329,
+      "total": 14335,
       "repos": 31
     },
     {
@@ -23441,7 +23486,7 @@
       "language": "C",
       "ai_share": 0.0374,
       "ai": 4160,
-      "total": 111213,
+      "total": 111291,
       "repos": 153
     },
     {
@@ -23560,7 +23605,7 @@
       "language": "Nix",
       "ai_share": 0.0022,
       "ai": 86,
-      "total": 39321,
+      "total": 39342,
       "repos": 1
     },
     {
@@ -23616,7 +23661,7 @@
   "tools": [
     {
       "rule": "claude_trailer",
-      "ai": 251401
+      "ai": 251708
     },
     {
       "rule": "copilot_trailer",
@@ -23628,7 +23673,7 @@
     },
     {
       "rule": "cursor",
-      "ai": 14507
+      "ai": 14547
     },
     {
       "rule": "devin",
@@ -23636,7 +23681,7 @@
     },
     {
       "rule": "codex_trailer",
-      "ai": 6750
+      "ai": 6754
     },
     {
       "rule": "copilot_author",
@@ -23669,161 +23714,161 @@
       "ai": 421,
       "total": 194696,
       "ai_share": 0.0022,
-      "repos": 5100
+      "repos": 5101
     },
     {
       "month": "2025-02",
       "ai": 392,
       "total": 191037,
       "ai_share": 0.0021,
-      "repos": 5100
+      "repos": 5101
     },
     {
       "month": "2025-03",
       "ai": 1316,
-      "total": 211978,
-      "ai_share": 0.0062,
-      "repos": 5100
+      "total": 214776,
+      "ai_share": 0.0061,
+      "repos": 5102
     },
     {
       "month": "2025-04",
       "ai": 795,
-      "total": 214368,
+      "total": 214599,
       "ai_share": 0.0037,
-      "repos": 5102
+      "repos": 5104
     },
     {
       "month": "2025-05",
-      "ai": 1282,
-      "total": 207770,
-      "ai_share": 0.0062,
-      "repos": 5102
+      "ai": 1283,
+      "total": 211509,
+      "ai_share": 0.0061,
+      "repos": 5105
     },
     {
       "month": "2025-06",
       "ai": 2033,
-      "total": 210359,
+      "total": 210533,
       "ai_share": 0.0097,
-      "repos": 5104
+      "repos": 5106
     },
     {
       "month": "2025-07",
       "ai": 2850,
-      "total": 233157,
+      "total": 233547,
       "ai_share": 0.0122,
-      "repos": 5104
+      "repos": 5106
     },
     {
       "month": "2025-08",
       "ai": 3112,
-      "total": 233332,
+      "total": 233743,
       "ai_share": 0.0133,
-      "repos": 5104
+      "repos": 5106
     },
     {
       "month": "2025-09",
       "ai": 3234,
-      "total": 229268,
+      "total": 229639,
       "ai_share": 0.0141,
-      "repos": 5104
+      "repos": 5106
     },
     {
       "month": "2025-10",
       "ai": 5670,
-      "total": 231402,
-      "ai_share": 0.0245,
-      "repos": 5104
+      "total": 232404,
+      "ai_share": 0.0244,
+      "repos": 5107
     },
     {
       "month": "2025-11",
-      "ai": 5286,
-      "total": 205111,
-      "ai_share": 0.0258,
-      "repos": 5104
+      "ai": 5290,
+      "total": 205751,
+      "ai_share": 0.0257,
+      "repos": 5107
     },
     {
       "month": "2025-12",
-      "ai": 8767,
-      "total": 216774,
-      "ai_share": 0.0404,
-      "repos": 5104
+      "ai": 8770,
+      "total": 217517,
+      "ai_share": 0.0403,
+      "repos": 5107
     },
     {
       "month": "2026-01",
-      "ai": 16447,
-      "total": 253203,
-      "ai_share": 0.065,
-      "repos": 5105
+      "ai": 16449,
+      "total": 258252,
+      "ai_share": 0.0637,
+      "repos": 5108
     },
     {
       "month": "2026-02",
-      "ai": 23909,
-      "total": 265565,
-      "ai_share": 0.09,
-      "repos": 5106
+      "ai": 23932,
+      "total": 266443,
+      "ai_share": 0.0898,
+      "repos": 5108
     },
     {
       "month": "2026-03",
       "ai": 32689,
-      "total": 327676,
-      "ai_share": 0.0998,
-      "repos": 5107
+      "total": 336616,
+      "ai_share": 0.0971,
+      "repos": 5109
     },
     {
       "month": "2026-04",
       "ai": 32235,
-      "total": 325690,
+      "total": 325691,
       "ai_share": 0.099,
-      "repos": 5108
+      "repos": 5109
     },
     {
       "month": "2026-05",
-      "ai": 29037,
-      "total": 324251,
-      "ai_share": 0.0896,
-      "repos": 5108
+      "ai": 29045,
+      "total": 324472,
+      "ai_share": 0.0895,
+      "repos": 5109
     },
     {
       "month": "2026-06",
-      "ai": 36600,
-      "total": 341295,
+      "ai": 36611,
+      "total": 341502,
       "ai_share": 0.1072,
-      "repos": 5108
+      "repos": 5109
     },
     {
       "month": "2026-07",
-      "ai": 40890,
-      "total": 402133,
-      "ai_share": 0.1017,
-      "repos": 5110
-    },
-    {
-      "month": "2026-08",
-      "ai": 41562,
-      "total": 443312,
-      "ai_share": 0.0938,
+      "ai": 40913,
+      "total": 402524,
+      "ai_share": 0.1016,
       "repos": 5111
     },
     {
+      "month": "2026-08",
+      "ai": 41563,
+      "total": 443479,
+      "ai_share": 0.0937,
+      "repos": 5112
+    },
+    {
       "month": "2026-09",
-      "ai": 68422,
-      "total": 547624,
-      "ai_share": 0.1249,
-      "repos": 5113
+      "ai": 68488,
+      "total": 547933,
+      "ai_share": 0.125,
+      "repos": 5114
     },
     {
       "month": "2026-10",
-      "ai": 117130,
-      "total": 765275,
-      "ai_share": 0.1531,
-      "repos": 5115
+      "ai": 117154,
+      "total": 767791,
+      "ai_share": 0.1526,
+      "repos": 5116
     },
     {
       "month": "2026-11",
-      "ai": 116863,
-      "total": 765436,
-      "ai_share": 0.1527,
-      "repos": 5117
+      "ai": 119586,
+      "total": 769541,
+      "ai_share": 0.1554,
+      "repos": 5118
     }
   ]
 }

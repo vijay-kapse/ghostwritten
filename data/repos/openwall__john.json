@@ -5,7 +5,7 @@
   "language": "C",
   "stars": 14011,
   "default_branch": "bleeding-jumbo",
-  "scanned_at": "2026-12-12T18:30:20Z",
+  "scanned_at": "2026-12-13T18:01:18Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -171,11 +171,13 @@
       "by_rule": {}
     },
     "2026-12": {
-      "total": 1,
-      "ai": 0,
+      "total": 6,
+      "ai": 2,
       "automation": 0,
       "merges": 0,
-      "by_rule": {}
+      "by_rule": {
+        "claude_trailer": 2
+      }
     }
   }
 }

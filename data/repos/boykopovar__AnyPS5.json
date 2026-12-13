@@ -5,7 +5,7 @@
   "language": "C++",
   "stars": 63858,
   "default_branch": "main",
-  "scanned_at": "2026-12-12T18:41:56Z",
+  "scanned_at": "2026-12-13T18:14:48Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -40,7 +40,7 @@
       }
     },
     "2026-11": {
-      "total": 15782,
+      "total": 15784,
       "ai": 4285,
       "automation": 1,
       "merges": 11302,
@@ -55,12 +55,12 @@
       }
     },
     "2026-12": {
-      "total": 2961,
-      "ai": 818,
+      "total": 3187,
+      "ai": 868,
       "automation": 2,
-      "merges": 2231,
+      "merges": 2375,
       "by_rule": {
-        "claude_trailer": 805,
+        "claude_trailer": 855,
         "devin": 10,
         "codex_trailer": 2,
         "claude_generated": 1

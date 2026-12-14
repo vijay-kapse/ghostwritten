@@ -5,16 +5,40 @@
   "language": "TypeScript",
   "stars": 93176,
   "default_branch": "release/v3.8.56",
-  "scanned_at": "2026-12-13T18:19:05Z",
-  "window_start": "2026-07-28",
+  "scanned_at": "2026-12-14T20:00:25Z",
+  "window_start": "2026-05-19",
   "complete": false,
   "months": {
+    "2026-05": {
+      "total": 708,
+      "ai": 9,
+      "automation": 4,
+      "merges": 199,
+      "by_rule": {
+        "claude_trailer": 5,
+        "cursor": 2,
+        "gemini": 2
+      }
+    },
+    "2026-06": {
+      "total": 396,
+      "ai": 7,
+      "automation": 14,
+      "merges": 15,
+      "by_rule": {
+        "claude_trailer": 6,
+        "gemini": 1
+      }
+    },
     "2026-07": {
-      "total": 38,
-      "ai": 0,
-      "automation": 0,
-      "merges": 1,
-      "by_rule": {}
+      "total": 1375,
+      "ai": 14,
+      "automation": 23,
+      "merges": 5,
+      "by_rule": {
+        "claude_trailer": 11,
+        "cursor": 3
+      }
     },
     "2026-08": {
       "total": 1993,
@@ -50,19 +74,19 @@
       }
     },
     "2026-11": {
-      "total": 4210,
+      "total": 4215,
       "ai": 5,
       "automation": 21,
-      "merges": 2122,
+      "merges": 2123,
       "by_rule": {
         "cursor": 5
       }
     },
     "2026-12": {
-      "total": 1163,
+      "total": 1332,
       "ai": 0,
-      "automation": 7,
-      "merges": 902,
+      "automation": 8,
+      "merges": 965,
       "by_rule": {}
     }
   }

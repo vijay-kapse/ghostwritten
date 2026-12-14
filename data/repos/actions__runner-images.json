@@ -5,7 +5,7 @@
   "language": "PowerShell",
   "stars": 13646,
   "default_branch": "main",
-  "scanned_at": "2026-12-13T18:02:15Z",
+  "scanned_at": "2026-12-14T19:38:22Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -199,12 +199,12 @@
       }
     },
     "2026-12": {
-      "total": 15,
-      "ai": 1,
-      "automation": 14,
+      "total": 17,
+      "ai": 2,
+      "automation": 26,
       "merges": 0,
       "by_rule": {
-        "copilot_trailer": 1
+        "copilot_trailer": 2
       }
     }
   }

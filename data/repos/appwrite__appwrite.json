@@ -5,7 +5,7 @@
   "language": "TypeScript",
   "stars": 58891,
   "default_branch": "main",
-  "scanned_at": "2026-12-13T18:13:52Z",
+  "scanned_at": "2026-12-14T19:53:08Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -175,7 +175,7 @@
       }
     },
     "2026-07": {
-      "total": 1273,
+      "total": 1274,
       "ai": 244,
       "automation": 0,
       "merges": 376,
@@ -185,13 +185,13 @@
       }
     },
     "2026-08": {
-      "total": 1556,
-      "ai": 466,
+      "total": 1565,
+      "ai": 467,
       "automation": 0,
-      "merges": 450,
+      "merges": 452,
       "by_rule": {
         "claude_trailer": 292,
-        "cursor": 174
+        "cursor": 175
       }
     },
     "2026-09": {
@@ -206,34 +206,34 @@
       }
     },
     "2026-10": {
-      "total": 3549,
-      "ai": 1358,
+      "total": 3553,
+      "ai": 1359,
       "automation": 0,
-      "merges": 1325,
+      "merges": 1333,
       "by_rule": {
-        "claude_trailer": 1149,
+        "claude_trailer": 1150,
         "cursor": 208,
         "copilot_author": 1
       }
     },
     "2026-11": {
-      "total": 4355,
-      "ai": 1625,
-      "automation": 5,
-      "merges": 1475,
+      "total": 4363,
+      "ai": 1632,
+      "automation": 16,
+      "merges": 1481,
       "by_rule": {
-        "claude_trailer": 1582,
+        "claude_trailer": 1589,
         "cursor": 41,
         "copilot_author": 2
       }
     },
     "2026-12": {
-      "total": 1602,
-      "ai": 853,
-      "automation": 2,
-      "merges": 784,
+      "total": 1797,
+      "ai": 941,
+      "automation": 5,
+      "merges": 871,
       "by_rule": {
-        "claude_trailer": 853
+        "claude_trailer": 941
       }
     }
   }

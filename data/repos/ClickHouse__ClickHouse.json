@@ -5,29 +5,29 @@
   "language": "C++",
   "stars": 51489,
   "default_branch": "master",
-  "scanned_at": "2026-12-13T18:14:45Z",
-  "window_start": "2026-08-05",
+  "scanned_at": "2026-12-14T19:54:20Z",
+  "window_start": "2026-08-02",
   "complete": false,
   "months": {
     "2026-08": {
-      "total": 10168,
-      "ai": 2853,
-      "automation": 67,
-      "merges": 5636,
+      "total": 11491,
+      "ai": 3245,
+      "automation": 76,
+      "merges": 6422,
       "by_rule": {
-        "claude_trailer": 2810,
-        "cursor": 39,
+        "claude_trailer": 3192,
+        "cursor": 49,
         "copilot_trailer": 4,
         "copilot_author": 1
       }
     },
     "2026-09": {
-      "total": 11806,
-      "ai": 5514,
+      "total": 11812,
+      "ai": 5517,
       "automation": 93,
-      "merges": 6504,
+      "merges": 6510,
       "by_rule": {
-        "claude_trailer": 5435,
+        "claude_trailer": 5438,
         "cursor": 66,
         "copilot_trailer": 6,
         "amp_factory": 5,
@@ -35,35 +35,35 @@
       }
     },
     "2026-10": {
-      "total": 10286,
-      "ai": 7079,
+      "total": 10316,
+      "ai": 7109,
       "automation": 53,
-      "merges": 6077,
+      "merges": 6100,
       "by_rule": {
-        "claude_trailer": 7036,
+        "claude_trailer": 7066,
         "cursor": 32,
         "copilot_trailer": 10,
         "copilot_author": 1
       }
     },
     "2026-11": {
-      "total": 11170,
-      "ai": 7580,
+      "total": 11256,
+      "ai": 7658,
       "automation": 363,
-      "merges": 6326,
+      "merges": 6345,
       "by_rule": {
-        "claude_trailer": 7498,
-        "cursor": 81,
+        "claude_trailer": 7575,
+        "cursor": 82,
         "copilot_trailer": 2
       }
     },
     "2026-12": {
-      "total": 3899,
-      "ai": 2836,
+      "total": 4280,
+      "ai": 3122,
       "automation": 541,
-      "merges": 2990,
+      "merges": 3272,
       "by_rule": {
-        "claude_trailer": 2813,
+        "claude_trailer": 3099,
         "cursor": 24
       }
     }

@@ -5,12 +5,12 @@
   "language": "LLVM",
   "stars": 41764,
   "default_branch": "main",
-  "scanned_at": "2026-12-14T19:56:43Z",
-  "window_start": "2025-02-27",
+  "scanned_at": "2026-12-15T23:44:52Z",
+  "window_start": "2025-02-04",
   "complete": false,
   "months": {
     "2025-02": {
-      "total": 234,
+      "total": 2834,
       "ai": 0,
       "automation": 0,
       "merges": 0,
@@ -241,16 +241,16 @@
       }
     },
     "2026-12": {
-      "total": 2986,
-      "ai": 115,
-      "automation": 40,
+      "total": 3297,
+      "ai": 124,
+      "automation": 42,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 101,
+        "claude_trailer": 109,
         "claude_generated": 7,
         "cursor": 7,
-        "copilot_trailer": 3,
-        "codex_trailer": 2
+        "codex_trailer": 3,
+        "copilot_trailer": 3
       }
     }
   }

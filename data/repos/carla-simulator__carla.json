@@ -5,7 +5,7 @@
   "language": "C++",
   "stars": 14789,
   "default_branch": "ue58-dev",
-  "scanned_at": "2026-12-14T19:35:38Z",
+  "scanned_at": "2026-12-15T23:24:22Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -193,12 +193,13 @@
       }
     },
     "2026-12": {
-      "total": 41,
-      "ai": 25,
+      "total": 45,
+      "ai": 29,
       "automation": 0,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 25
+        "claude_trailer": 29,
+        "codex_trailer": 1
       }
     }
   }

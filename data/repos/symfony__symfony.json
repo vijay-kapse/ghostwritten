@@ -5,7 +5,7 @@
   "language": "PHP",
   "stars": 31538,
   "default_branch": "8.3",
-  "scanned_at": "2026-12-14T20:01:41Z",
+  "scanned_at": "2026-12-15T23:49:41Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -189,12 +189,12 @@
       }
     },
     "2026-12": {
-      "total": 719,
-      "ai": 10,
+      "total": 834,
+      "ai": 12,
       "automation": 1,
-      "merges": 780,
+      "merges": 901,
       "by_rule": {
-        "claude_trailer": 9,
+        "claude_trailer": 11,
         "devin": 1
       }
     }

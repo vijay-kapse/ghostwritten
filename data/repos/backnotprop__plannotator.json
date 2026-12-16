@@ -5,7 +5,7 @@
   "language": "TypeScript",
   "stars": 17028,
   "default_branch": "main",
-  "scanned_at": "2026-12-15T23:55:38Z",
+  "scanned_at": "2026-12-16T15:08:08Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -117,10 +117,10 @@
       }
     },
     "2026-11": {
-      "total": 6189,
+      "total": 6193,
       "ai": 305,
       "automation": 0,
-      "merges": 4321,
+      "merges": 4322,
       "by_rule": {
         "claude_trailer": 297,
         "claude_generated": 9,
@@ -128,12 +128,12 @@
       }
     },
     "2026-12": {
-      "total": 2998,
-      "ai": 29,
+      "total": 3109,
+      "ai": 30,
       "automation": 2,
-      "merges": 2146,
+      "merges": 2224,
       "by_rule": {
-        "claude_trailer": 28,
+        "claude_trailer": 29,
         "devin": 1
       }
     }

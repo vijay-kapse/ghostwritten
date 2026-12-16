@@ -5,7 +5,7 @@
   "language": "Nim",
   "stars": 18431,
   "default_branch": "devel",
-  "scanned_at": "2026-12-15T23:22:02Z",
+  "scanned_at": "2026-12-16T14:35:32Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -197,13 +197,13 @@
       }
     },
     "2026-12": {
-      "total": 114,
-      "ai": 76,
+      "total": 118,
+      "ai": 78,
       "automation": 0,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 76,
-        "claude_generated": 43,
+        "claude_trailer": 78,
+        "claude_generated": 45,
         "codex_trailer": 5
       }
     }

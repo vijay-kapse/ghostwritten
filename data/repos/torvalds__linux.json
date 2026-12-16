@@ -5,15 +5,15 @@
   "language": "C",
   "stars": 257604,
   "default_branch": "master",
-  "scanned_at": "2026-12-15T23:39:36Z",
-  "window_start": "2026-01-14",
+  "scanned_at": "2026-12-16T14:53:13Z",
+  "window_start": "2026-01-05",
   "complete": false,
   "months": {
     "2026-01": {
-      "total": 4838,
+      "total": 7589,
       "ai": 0,
       "automation": 0,
-      "merges": 441,
+      "merges": 590,
       "by_rule": {}
     },
     "2026-02": {
@@ -93,10 +93,10 @@
       }
     },
     "2026-12": {
-      "total": 764,
+      "total": 767,
       "ai": 1,
       "automation": 0,
-      "merges": 157,
+      "merges": 158,
       "by_rule": {
         "claude_trailer": 1
       }

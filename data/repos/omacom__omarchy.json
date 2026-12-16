@@ -5,7 +5,7 @@
   "language": "Shell",
   "stars": 48362,
   "default_branch": "quattro",
-  "scanned_at": "2026-12-15T23:43:40Z",
+  "scanned_at": "2026-12-16T14:56:38Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -167,25 +167,25 @@
       }
     },
     "2026-11": {
-      "total": 1102,
-      "ai": 542,
+      "total": 1108,
+      "ai": 548,
       "automation": 0,
       "merges": 73,
       "by_rule": {
-        "claude_trailer": 535,
+        "claude_trailer": 541,
         "codex_trailer": 47,
         "cursor": 9,
         "amp_factory": 1
       }
     },
     "2026-12": {
-      "total": 497,
-      "ai": 203,
+      "total": 559,
+      "ai": 227,
       "automation": 0,
-      "merges": 18,
+      "merges": 51,
       "by_rule": {
-        "claude_trailer": 148,
-        "codex_trailer": 118,
+        "claude_trailer": 168,
+        "codex_trailer": 126,
         "amp_factory": 2,
         "devin": 1
       }

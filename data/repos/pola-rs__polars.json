@@ -3,9 +3,9 @@
   "repo": "pola-rs/polars",
   "org": "pola-rs",
   "language": "Rust",
-  "stars": 40806,
+  "stars": 40795,
   "default_branch": "main",
-  "scanned_at": "2026-12-16T14:58:09Z",
+  "scanned_at": "2026-12-17T10:31:47Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -197,12 +197,12 @@
       }
     },
     "2026-12": {
-      "total": 174,
-      "ai": 30,
+      "total": 184,
+      "ai": 32,
       "automation": 0,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 30
+        "claude_trailer": 32
       }
     }
   }

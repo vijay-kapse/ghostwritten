@@ -3,9 +3,9 @@
   "repo": "abpframework/abp",
   "org": "abpframework",
   "language": "C#",
-  "stars": 14475,
+  "stars": 14480,
   "default_branch": "dev",
-  "scanned_at": "2026-12-16T14:38:16Z",
+  "scanned_at": "2026-12-17T10:12:00Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -228,11 +228,13 @@
       }
     },
     "2026-12": {
-      "total": 79,
-      "ai": 0,
+      "total": 80,
+      "ai": 1,
       "automation": 2,
-      "merges": 112,
-      "by_rule": {}
+      "merges": 113,
+      "by_rule": {
+        "claude_trailer": 1
+      }
     }
   }
 }

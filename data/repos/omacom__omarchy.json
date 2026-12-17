@@ -3,9 +3,9 @@
   "repo": "omacom/omarchy",
   "org": "omacom",
   "language": "Shell",
-  "stars": 48362,
+  "stars": 48679,
   "default_branch": "quattro",
-  "scanned_at": "2026-12-16T14:56:38Z",
+  "scanned_at": "2026-12-17T10:30:21Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -179,13 +179,13 @@
       }
     },
     "2026-12": {
-      "total": 559,
-      "ai": 227,
+      "total": 581,
+      "ai": 230,
       "automation": 0,
-      "merges": 51,
+      "merges": 68,
       "by_rule": {
         "claude_trailer": 168,
-        "codex_trailer": 126,
+        "codex_trailer": 129,
         "amp_factory": 2,
         "devin": 1
       }

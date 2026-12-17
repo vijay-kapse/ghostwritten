@@ -3,9 +3,9 @@
   "repo": "codecentric/spring-boot-admin",
   "org": "codecentric",
   "language": "Java",
-  "stars": 12854,
-  "default_branch": "master",
-  "scanned_at": "2026-12-10T18:41:05Z",
+  "stars": 12853,
+  "default_branch": "main",
+  "scanned_at": "2026-12-17T10:03:44Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -186,11 +186,13 @@
       }
     },
     "2026-12": {
-      "total": 40,
-      "ai": 0,
-      "automation": 47,
+      "total": 61,
+      "ai": 1,
+      "automation": 80,
       "merges": 0,
-      "by_rule": {}
+      "by_rule": {
+        "claude_trailer": 1
+      }
     }
   }
 }

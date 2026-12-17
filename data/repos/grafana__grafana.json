@@ -3,9 +3,9 @@
   "repo": "grafana/grafana",
   "org": "grafana",
   "language": "Go",
-  "stars": 78571,
+  "stars": 78581,
   "default_branch": "main",
-  "scanned_at": "2026-12-16T15:02:47Z",
+  "scanned_at": "2026-12-17T10:36:49Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -242,13 +242,13 @@
       }
     },
     "2026-12": {
-      "total": 697,
-      "ai": 176,
-      "automation": 147,
+      "total": 742,
+      "ai": 187,
+      "automation": 148,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 114,
-        "cursor": 62,
+        "claude_trailer": 124,
+        "cursor": 63,
         "copilot_trailer": 2
       }
     }

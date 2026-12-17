@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "repo": "openbot-hub/openbot",
+  "org": "openbot-hub",
+  "language": "TypeScript",
+  "stars": 17564,
+  "default_branch": "main",
+  "scanned_at": "2026-12-17T10:01:56Z",
+  "window_start": "2026-11-19",
+  "complete": false,
+  "months": {
+    "2026-11": {
+      "total": 1431,
+      "ai": 1042,
+      "automation": 8,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 1042
+      }
+    },
+    "2026-12": {
+      "total": 1556,
+      "ai": 974,
+      "automation": 5,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 974
+      }
+    }
+  }
+}

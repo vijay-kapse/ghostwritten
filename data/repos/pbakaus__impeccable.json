@@ -3,9 +3,9 @@
   "repo": "pbakaus/impeccable",
   "org": "pbakaus",
   "language": "Rust",
-  "stars": 124461,
+  "stars": 127511,
   "default_branch": "main",
-  "scanned_at": "2026-12-16T14:57:16Z",
+  "scanned_at": "2026-12-17T10:31:07Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -127,12 +127,12 @@
       }
     },
     "2026-12": {
-      "total": 1151,
-      "ai": 623,
+      "total": 1187,
+      "ai": 641,
       "automation": 6,
-      "merges": 473,
+      "merges": 485,
       "by_rule": {
-        "claude_trailer": 623
+        "claude_trailer": 641
       }
     }
   }

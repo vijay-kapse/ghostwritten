@@ -3,31 +3,32 @@
   "repo": "tangency-labs/solidcraft",
   "org": "tangency-labs",
   "language": "Rust",
-  "stars": 20713,
+  "stars": 21960,
   "default_branch": "main",
-  "scanned_at": "2026-12-16T14:42:45Z",
-  "window_start": "2026-10-30",
+  "scanned_at": "2026-12-17T10:16:36Z",
+  "window_start": "2026-10-23",
   "complete": false,
   "months": {
     "2026-10": {
-      "total": 491,
-      "ai": 156,
-      "automation": 33,
-      "merges": 3,
+      "total": 2799,
+      "ai": 1159,
+      "automation": 206,
+      "merges": 22,
       "by_rule": {
-        "claude_trailer": 150,
+        "claude_trailer": 1133,
+        "cursor": 18,
+        "copilot_trailer": 9,
         "claude_generated": 5,
-        "cursor": 2,
-        "codex_trailer": 1
+        "codex_trailer": 3
       }
     },
     "2026-11": {
-      "total": 12768,
-      "ai": 7893,
+      "total": 12771,
+      "ai": 7894,
       "automation": 136,
       "merges": 4914,
       "by_rule": {
-        "claude_trailer": 7695,
+        "claude_trailer": 7696,
         "codex_trailer": 156,
         "copilot_trailer": 33,
         "cursor": 27,
@@ -35,15 +36,15 @@
       }
     },
     "2026-12": {
-      "total": 13239,
-      "ai": 9082,
+      "total": 13494,
+      "ai": 9230,
       "automation": 0,
-      "merges": 9110,
+      "merges": 9287,
       "by_rule": {
-        "claude_trailer": 8530,
-        "codex_trailer": 517,
+        "claude_trailer": 8630,
+        "codex_trailer": 564,
         "copilot_trailer": 21,
-        "cursor": 11,
+        "cursor": 12,
         "openhands": 3
       }
     }

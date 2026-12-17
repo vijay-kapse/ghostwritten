@@ -3,9 +3,9 @@
   "repo": "temporalio/temporal",
   "org": "temporalio",
   "language": "Go",
-  "stars": 24971,
+  "stars": 25125,
   "default_branch": "main",
-  "scanned_at": "2026-12-16T15:08:14Z",
+  "scanned_at": "2026-12-17T10:43:08Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -216,13 +216,13 @@
       }
     },
     "2026-12": {
-      "total": 190,
-      "ai": 65,
+      "total": 207,
+      "ai": 78,
       "automation": 4,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 60,
-        "claude_generated": 10,
+        "claude_trailer": 73,
+        "claude_generated": 12,
         "copilot_trailer": 5
       }
     }

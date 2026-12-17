@@ -3,9 +3,9 @@
   "repo": "dyad-sh/dyad",
   "org": "dyad-sh",
   "language": "TypeScript",
-  "stars": 22561,
+  "stars": 22608,
   "default_branch": "main",
-  "scanned_at": "2026-12-16T14:31:09Z",
+  "scanned_at": "2026-12-17T10:05:27Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -200,13 +200,13 @@
       }
     },
     "2026-12": {
-      "total": 20,
-      "ai": 14,
+      "total": 28,
+      "ai": 20,
       "automation": 1,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 13,
-        "claude_generated": 4
+        "claude_trailer": 17,
+        "claude_generated": 8
       }
     }
   }

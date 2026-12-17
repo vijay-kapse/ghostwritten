@@ -3,9 +3,9 @@
   "repo": "bitwarden/clients",
   "org": "bitwarden",
   "language": "TypeScript",
-  "stars": 14419,
+  "stars": 14454,
   "default_branch": "main",
-  "scanned_at": "2026-12-16T14:38:47Z",
+  "scanned_at": "2026-12-17T10:12:32Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -198,12 +198,12 @@
       }
     },
     "2026-12": {
-      "total": 200,
-      "ai": 9,
-      "automation": 54,
+      "total": 217,
+      "ai": 10,
+      "automation": 58,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 9
+        "claude_trailer": 10
       }
     }
   }

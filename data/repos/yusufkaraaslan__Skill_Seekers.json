@@ -3,9 +3,9 @@
   "repo": "yusufkaraaslan/Skill_Seekers",
   "org": "yusufkaraaslan",
   "language": "Python",
-  "stars": 15452,
+  "stars": 15521,
   "default_branch": "development",
-  "scanned_at": "2026-12-16T14:36:14Z",
+  "scanned_at": "2026-12-17T10:10:02Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -132,7 +132,7 @@
       }
     },
     "2026-11": {
-      "total": 15,
+      "total": 19,
       "ai": 1,
       "automation": 0,
       "merges": 28,
@@ -141,11 +141,14 @@
       }
     },
     "2026-12": {
-      "total": 22,
-      "ai": 0,
+      "total": 52,
+      "ai": 2,
       "automation": 0,
-      "merges": 17,
-      "by_rule": {}
+      "merges": 41,
+      "by_rule": {
+        "claude_trailer": 1,
+        "devin": 1
+      }
     }
   }
 }

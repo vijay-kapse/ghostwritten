@@ -3,9 +3,9 @@
   "repo": "appwrite/appwrite",
   "org": "appwrite",
   "language": "TypeScript",
-  "stars": 58891,
+  "stars": 58988,
   "default_branch": "main",
-  "scanned_at": "2026-12-16T14:54:36Z",
+  "scanned_at": "2026-12-17T10:28:17Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -195,7 +195,7 @@
       }
     },
     "2026-09": {
-      "total": 3006,
+      "total": 3007,
       "ai": 798,
       "automation": 0,
       "merges": 1139,
@@ -206,10 +206,10 @@
       }
     },
     "2026-10": {
-      "total": 3554,
+      "total": 3558,
       "ai": 1359,
       "automation": 0,
-      "merges": 1337,
+      "merges": 1339,
       "by_rule": {
         "claude_trailer": 1150,
         "cursor": 208,
@@ -217,10 +217,10 @@
       }
     },
     "2026-11": {
-      "total": 4373,
+      "total": 4381,
       "ai": 1637,
       "automation": 16,
-      "merges": 1482,
+      "merges": 1483,
       "by_rule": {
         "claude_trailer": 1594,
         "cursor": 41,
@@ -228,13 +228,13 @@
       }
     },
     "2026-12": {
-      "total": 2287,
-      "ai": 1155,
+      "total": 2465,
+      "ai": 1192,
       "automation": 6,
-      "merges": 1096,
+      "merges": 1191,
       "by_rule": {
-        "claude_trailer": 1124,
-        "codex_trailer": 31
+        "claude_trailer": 1147,
+        "codex_trailer": 45
       }
     }
   }

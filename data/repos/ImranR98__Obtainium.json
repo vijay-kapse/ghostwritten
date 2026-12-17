@@ -3,9 +3,9 @@
   "repo": "ImranR98/Obtainium",
   "org": "ImranR98",
   "language": "Dart",
-  "stars": 22416,
+  "stars": 22709,
   "default_branch": "main",
-  "scanned_at": "2026-12-16T14:32:22Z",
+  "scanned_at": "2026-12-17T10:06:32Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -166,12 +166,21 @@
       }
     },
     "2026-11": {
-      "total": 54,
+      "total": 71,
       "ai": 6,
       "automation": 0,
-      "merges": 39,
+      "merges": 40,
       "by_rule": {
         "claude_trailer": 6
+      }
+    },
+    "2026-12": {
+      "total": 25,
+      "ai": 1,
+      "automation": 0,
+      "merges": 37,
+      "by_rule": {
+        "claude_trailer": 1
       }
     }
   }

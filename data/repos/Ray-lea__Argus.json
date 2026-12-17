@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "repo": "Ray-lea/Argus",
+  "org": "Ray-lea",
+  "language": "Rust",
+  "stars": 23668,
+  "default_branch": "main",
+  "scanned_at": "2026-12-17T10:01:27Z",
+  "window_start": "2025-01-01",
+  "complete": true,
+  "months": {
+    "2026-10": {
+      "total": 463,
+      "ai": 278,
+      "automation": 0,
+      "merges": 31,
+      "by_rule": {
+        "claude_trailer": 278
+      }
+    },
+    "2026-11": {
+      "total": 776,
+      "ai": 531,
+      "automation": 0,
+      "merges": 32,
+      "by_rule": {
+        "claude_trailer": 531
+      }
+    },
+    "2026-12": {
+      "total": 605,
+      "ai": 404,
+      "automation": 0,
+      "merges": 17,
+      "by_rule": {
+        "claude_trailer": 404
+      }
+    }
+  }
+}

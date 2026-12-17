@@ -3,9 +3,9 @@
   "repo": "n8n-io/n8n",
   "org": "n8n-io",
   "language": "TypeScript",
-  "stars": 213565,
+  "stars": 214418,
   "default_branch": "master",
-  "scanned_at": "2026-12-16T14:53:30Z",
+  "scanned_at": "2026-12-17T10:27:01Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -226,13 +226,13 @@
       }
     },
     "2026-12": {
-      "total": 996,
-      "ai": 455,
-      "automation": 234,
+      "total": 1045,
+      "ai": 476,
+      "automation": 249,
       "merges": 6,
       "by_rule": {
-        "claude_trailer": 434,
-        "cursor": 27
+        "claude_trailer": 455,
+        "cursor": 29
       }
     }
   }

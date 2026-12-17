@@ -3,9 +3,9 @@
   "repo": "dagger/dagger",
   "org": "dagger",
   "language": "Go",
-  "stars": 16686,
+  "stars": 16703,
   "default_branch": "main",
-  "scanned_at": "2026-12-16T14:45:47Z",
+  "scanned_at": "2026-12-17T10:19:36Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -169,7 +169,7 @@
       }
     },
     "2026-09": {
-      "total": 1573,
+      "total": 1575,
       "ai": 6,
       "automation": 0,
       "merges": 183,
@@ -196,12 +196,12 @@
       }
     },
     "2026-12": {
-      "total": 1460,
-      "ai": 2,
+      "total": 1513,
+      "ai": 3,
       "automation": 0,
-      "merges": 38,
+      "merges": 45,
       "by_rule": {
-        "claude_trailer": 2
+        "claude_trailer": 3
       }
     }
   }

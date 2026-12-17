@@ -3,9 +3,9 @@
   "repo": "RocketChat/Rocket.Chat",
   "org": "RocketChat",
   "language": "TypeScript",
-  "stars": 46562,
+  "stars": 46619,
   "default_branch": "develop",
-  "scanned_at": "2026-12-16T14:56:35Z",
+  "scanned_at": "2026-12-17T10:30:19Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -212,12 +212,12 @@
       }
     },
     "2026-12": {
-      "total": 185,
-      "ai": 25,
+      "total": 194,
+      "ai": 27,
       "automation": 2,
       "merges": 2,
       "by_rule": {
-        "claude_trailer": 24,
+        "claude_trailer": 26,
         "copilot_trailer": 1
       }
     }

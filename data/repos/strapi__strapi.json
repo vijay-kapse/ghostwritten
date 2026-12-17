@@ -3,9 +3,9 @@
   "repo": "strapi/strapi",
   "org": "strapi",
   "language": "TypeScript",
-  "stars": 73698,
+  "stars": 73628,
   "default_branch": "develop",
-  "scanned_at": "2026-12-16T15:03:09Z",
+  "scanned_at": "2026-12-17T10:37:21Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -201,12 +201,12 @@
       }
     },
     "2026-12": {
-      "total": 211,
-      "ai": 94,
+      "total": 223,
+      "ai": 96,
       "automation": 16,
-      "merges": 20,
+      "merges": 22,
       "by_rule": {
-        "claude_trailer": 94
+        "claude_trailer": 96
       }
     }
   }

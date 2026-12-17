@@ -3,9 +3,9 @@
   "repo": "open-gsd/gsd-core",
   "org": "open-gsd",
   "language": "JavaScript",
-  "stars": 12147,
+  "stars": 12350,
   "default_branch": "next",
-  "scanned_at": "2026-12-16T15:02:44Z",
+  "scanned_at": "2026-12-17T10:36:45Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -128,12 +128,12 @@
       }
     },
     "2026-12": {
-      "total": 147,
-      "ai": 109,
+      "total": 159,
+      "ai": 119,
       "automation": 5,
       "merges": 6,
       "by_rule": {
-        "claude_trailer": 106,
+        "claude_trailer": 116,
         "cursor": 2,
         "codex_trailer": 1
       }

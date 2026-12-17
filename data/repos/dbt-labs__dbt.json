@@ -3,9 +3,9 @@
   "repo": "dbt-labs/dbt",
   "org": "dbt-labs",
   "language": "Rust",
-  "stars": 14273,
+  "stars": 14300,
   "default_branch": "main",
-  "scanned_at": "2026-12-16T14:38:55Z",
+  "scanned_at": "2026-12-17T10:12:38Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -204,12 +204,12 @@
       }
     },
     "2026-12": {
-      "total": 138,
-      "ai": 65,
+      "total": 160,
+      "ai": 84,
       "automation": 0,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 63,
+        "claude_trailer": 82,
         "claude_generated": 2
       }
     }

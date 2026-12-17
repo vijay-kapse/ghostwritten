@@ -3,9 +3,9 @@
   "repo": "we-promise/sure",
   "org": "we-promise",
   "language": "Ruby",
-  "stars": 19387,
+  "stars": 19560,
   "default_branch": "main",
-  "scanned_at": "2026-12-16T15:02:42Z",
+  "scanned_at": "2026-12-17T10:36:42Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -233,13 +233,13 @@
       }
     },
     "2026-12": {
-      "total": 329,
-      "ai": 58,
+      "total": 335,
+      "ai": 59,
       "automation": 11,
       "merges": 40,
       "by_rule": {
-        "claude_trailer": 55,
-        "claude_generated": 43,
+        "claude_trailer": 56,
+        "claude_generated": 44,
         "copilot_trailer": 2
       }
     }

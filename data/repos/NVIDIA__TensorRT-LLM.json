@@ -3,9 +3,9 @@
   "repo": "NVIDIA/TensorRT-LLM",
   "org": "NVIDIA",
   "language": "Python",
-  "stars": 15230,
+  "stars": 15286,
   "default_branch": "main",
-  "scanned_at": "2026-12-16T14:36:51Z",
+  "scanned_at": "2026-12-17T10:10:39Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -203,13 +203,13 @@
       }
     },
     "2026-12": {
-      "total": 635,
-      "ai": 15,
+      "total": 677,
+      "ai": 16,
       "automation": 0,
       "merges": 0,
       "by_rule": {
         "claude_trailer": 13,
-        "devin": 2
+        "devin": 3
       }
     }
   }

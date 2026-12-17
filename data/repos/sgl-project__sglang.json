@@ -3,9 +3,9 @@
   "repo": "sgl-project/sglang",
   "org": "sgl-project",
   "language": "Python",
-  "stars": 39623,
+  "stars": 39937,
   "default_branch": "main",
-  "scanned_at": "2026-12-16T14:58:59Z",
+  "scanned_at": "2026-12-17T10:32:35Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -245,17 +245,17 @@
       }
     },
     "2026-12": {
-      "total": 1466,
-      "ai": 478,
+      "total": 1547,
+      "ai": 510,
       "automation": 0,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 429,
-        "copilot_trailer": 21,
-        "devin": 20,
+        "claude_trailer": 454,
+        "copilot_trailer": 26,
+        "devin": 21,
         "cursor": 16,
         "gemini": 5,
-        "codex_trailer": 3
+        "codex_trailer": 4
       }
     }
   }

@@ -3,17 +3,24 @@
   "repo": "torvalds/linux",
   "org": "torvalds",
   "language": "C",
-  "stars": 257604,
+  "stars": 257027,
   "default_branch": "master",
-  "scanned_at": "2026-12-16T14:53:13Z",
-  "window_start": "2026-01-05",
+  "scanned_at": "2026-12-17T10:26:46Z",
+  "window_start": "2025-12-14",
   "complete": false,
   "months": {
-    "2026-01": {
-      "total": 7589,
+    "2025-12": {
+      "total": 2221,
       "ai": 0,
       "automation": 0,
-      "merges": 590,
+      "merges": 150,
+      "by_rule": {}
+    },
+    "2026-01": {
+      "total": 8086,
+      "ai": 0,
+      "automation": 0,
+      "merges": 622,
       "by_rule": {}
     },
     "2026-02": {
@@ -84,7 +91,7 @@
       }
     },
     "2026-11": {
-      "total": 3805,
+      "total": 3811,
       "ai": 4,
       "automation": 0,
       "merges": 389,
@@ -93,10 +100,10 @@
       }
     },
     "2026-12": {
-      "total": 767,
+      "total": 792,
       "ai": 1,
       "automation": 0,
-      "merges": 158,
+      "merges": 164,
       "by_rule": {
         "claude_trailer": 1
       }

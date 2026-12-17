@@ -3,9 +3,9 @@
   "repo": "codewhale-hq/Codewhale",
   "org": "codewhale-hq",
   "language": "Rust",
-  "stars": 41234,
+  "stars": 41271,
   "default_branch": "main",
-  "scanned_at": "2026-12-16T14:57:56Z",
+  "scanned_at": "2026-12-17T10:31:33Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -128,12 +128,12 @@
       }
     },
     "2026-12": {
-      "total": 866,
-      "ai": 154,
-      "automation": 9,
-      "merges": 126,
+      "total": 901,
+      "ai": 174,
+      "automation": 14,
+      "merges": 141,
       "by_rule": {
-        "claude_trailer": 154
+        "claude_trailer": 174
       }
     }
   }

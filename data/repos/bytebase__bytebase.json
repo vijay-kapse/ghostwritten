@@ -3,9 +3,9 @@
   "repo": "bytebase/bytebase",
   "org": "bytebase",
   "language": "TypeScript",
-  "stars": 14777,
+  "stars": 14793,
   "default_branch": "main",
-  "scanned_at": "2026-12-16T14:37:48Z",
+  "scanned_at": "2026-12-17T10:11:35Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -224,13 +224,13 @@
       }
     },
     "2026-12": {
-      "total": 109,
-      "ai": 61,
+      "total": 130,
+      "ai": 78,
       "automation": 11,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 61,
-        "claude_generated": 54
+        "claude_trailer": 78,
+        "claude_generated": 71
       }
     }
   }

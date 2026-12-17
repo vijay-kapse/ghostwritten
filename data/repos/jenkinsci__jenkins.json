@@ -3,9 +3,9 @@
   "repo": "jenkinsci/jenkins",
   "org": "jenkinsci",
   "language": "Java",
-  "stars": 26864,
+  "stars": 26856,
   "default_branch": "master",
-  "scanned_at": "2026-12-16T15:05:55Z",
+  "scanned_at": "2026-12-17T10:40:31Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -191,12 +191,12 @@
       }
     },
     "2026-12": {
-      "total": 52,
-      "ai": 10,
-      "automation": 44,
+      "total": 61,
+      "ai": 16,
+      "automation": 45,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 8,
+        "claude_trailer": 14,
         "copilot_trailer": 3
       }
     }

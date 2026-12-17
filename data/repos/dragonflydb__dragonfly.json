@@ -3,9 +3,9 @@
   "repo": "dragonflydb/dragonfly",
   "org": "dragonflydb",
   "language": "C++",
-  "stars": 32079,
+  "stars": 32045,
   "default_branch": "main",
-  "scanned_at": "2026-12-16T15:02:03Z",
+  "scanned_at": "2026-12-17T10:35:58Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -214,11 +214,13 @@
       }
     },
     "2026-12": {
-      "total": 55,
-      "ai": 0,
-      "automation": 2,
+      "total": 59,
+      "ai": 1,
+      "automation": 5,
       "merges": 0,
-      "by_rule": {}
+      "by_rule": {
+        "claude_trailer": 1
+      }
     }
   }
 }

@@ -3,9 +3,9 @@
   "repo": "python/cpython",
   "org": "python",
   "language": "Python",
-  "stars": 77996,
+  "stars": 76804,
   "default_branch": "main",
-  "scanned_at": "2026-12-16T15:02:22Z",
+  "scanned_at": "2026-12-17T10:36:15Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -201,12 +201,12 @@
       }
     },
     "2026-12": {
-      "total": 233,
-      "ai": 24,
+      "total": 251,
+      "ai": 26,
       "automation": 0,
       "merges": 1,
       "by_rule": {
-        "claude_trailer": 24
+        "claude_trailer": 26
       }
     }
   }

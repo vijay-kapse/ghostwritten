@@ -3,9 +3,9 @@
   "repo": "NVIDIA/SkillSpector",
   "org": "NVIDIA",
   "language": "Python",
-  "stars": 29270,
+  "stars": 29910,
   "default_branch": "main",
-  "scanned_at": "2026-12-16T15:08:17Z",
+  "scanned_at": "2026-12-17T10:43:13Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -82,12 +82,12 @@
       }
     },
     "2026-12": {
-      "total": 157,
-      "ai": 7,
+      "total": 199,
+      "ai": 17,
       "automation": 0,
-      "merges": 65,
+      "merges": 272,
       "by_rule": {
-        "claude_trailer": 7
+        "claude_trailer": 17
       }
     }
   }

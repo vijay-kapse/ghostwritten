@@ -3,9 +3,9 @@
   "repo": "pypa/pipenv",
   "org": "pypa",
   "language": "Python",
-  "stars": 25015,
+  "stars": 25017,
   "default_branch": "main",
-  "scanned_at": "2026-12-16T15:07:27Z",
+  "scanned_at": "2026-12-17T10:42:16Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -181,12 +181,12 @@
       }
     },
     "2026-12": {
-      "total": 141,
-      "ai": 11,
+      "total": 144,
+      "ai": 12,
       "automation": 2,
-      "merges": 79,
+      "merges": 82,
       "by_rule": {
-        "claude_trailer": 9,
+        "claude_trailer": 10,
         "codex_trailer": 1,
         "copilot_trailer": 1
       }

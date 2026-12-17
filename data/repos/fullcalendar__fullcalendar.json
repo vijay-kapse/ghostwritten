@@ -3,9 +3,9 @@
   "repo": "fullcalendar/fullcalendar",
   "org": "fullcalendar",
   "language": "TypeScript",
-  "stars": 20833,
+  "stars": 20839,
   "default_branch": "main",
-  "scanned_at": "2026-12-16T14:32:55Z",
+  "scanned_at": "2026-12-17T10:07:01Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -76,6 +76,15 @@
       "merges": 0,
       "by_rule": {
         "claude_trailer": 24
+      }
+    },
+    "2026-12": {
+      "total": 64,
+      "ai": 44,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 44
       }
     }
   }

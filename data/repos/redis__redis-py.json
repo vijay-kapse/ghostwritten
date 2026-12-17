@@ -3,9 +3,9 @@
   "repo": "redis/redis-py",
   "org": "redis",
   "language": "Python",
-  "stars": 13672,
+  "stars": 13680,
   "default_branch": "master",
-  "scanned_at": "2026-12-16T14:40:20Z",
+  "scanned_at": "2026-12-17T10:14:03Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -205,11 +205,13 @@
       }
     },
     "2026-12": {
-      "total": 30,
-      "ai": 0,
+      "total": 40,
+      "ai": 1,
       "automation": 2,
       "merges": 0,
-      "by_rule": {}
+      "by_rule": {
+        "claude_trailer": 1
+      }
     }
   }
 }

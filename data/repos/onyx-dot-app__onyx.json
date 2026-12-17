@@ -3,9 +3,9 @@
   "repo": "onyx-dot-app/onyx",
   "org": "onyx-dot-app",
   "language": "Python",
-  "stars": 33733,
+  "stars": 33837,
   "default_branch": "main",
-  "scanned_at": "2026-12-16T15:01:25Z",
+  "scanned_at": "2026-12-17T10:35:01Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -223,14 +223,14 @@
       }
     },
     "2026-12": {
-      "total": 611,
-      "ai": 443,
+      "total": 668,
+      "ai": 474,
       "automation": 44,
       "merges": 0,
       "by_rule": {
-        "claude_generated": 376,
-        "claude_trailer": 325,
-        "devin": 64,
+        "claude_generated": 405,
+        "claude_trailer": 339,
+        "devin": 66,
         "other_bot_agent": 1
       }
     }

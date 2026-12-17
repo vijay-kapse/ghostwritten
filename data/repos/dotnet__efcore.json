@@ -3,9 +3,9 @@
   "repo": "dotnet/efcore",
   "org": "dotnet",
   "language": "C#",
-  "stars": 14827,
+  "stars": 14829,
   "default_branch": "main",
-  "scanned_at": "2026-12-16T14:37:24Z",
+  "scanned_at": "2026-12-17T10:11:10Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -216,10 +216,10 @@
       }
     },
     "2026-12": {
-      "total": 91,
+      "total": 100,
       "ai": 2,
-      "automation": 16,
-      "merges": 7,
+      "automation": 18,
+      "merges": 9,
       "by_rule": {
         "copilot_trailer": 2
       }

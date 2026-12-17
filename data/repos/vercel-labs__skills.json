@@ -3,9 +3,9 @@
   "repo": "vercel-labs/skills",
   "org": "vercel-labs",
   "language": "TypeScript",
-  "stars": 42942,
+  "stars": 43992,
   "default_branch": "main",
-  "scanned_at": "2026-12-16T14:59:09Z",
+  "scanned_at": "2026-12-17T10:32:45Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -108,12 +108,13 @@
       }
     },
     "2026-12": {
-      "total": 120,
-      "ai": 9,
+      "total": 131,
+      "ai": 10,
       "automation": 0,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 9
+        "claude_trailer": 9,
+        "copilot_trailer": 1
       }
     }
   }

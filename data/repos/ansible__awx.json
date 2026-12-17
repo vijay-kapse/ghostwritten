@@ -3,9 +3,9 @@
   "repo": "ansible/awx",
   "org": "ansible",
   "language": "Python",
-  "stars": 15665,
+  "stars": 15688,
   "default_branch": "devel",
-  "scanned_at": "2026-12-16T14:35:39Z",
+  "scanned_at": "2026-12-17T10:09:31Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -206,12 +206,12 @@
       }
     },
     "2026-12": {
-      "total": 18,
-      "ai": 7,
+      "total": 20,
+      "ai": 9,
       "automation": 1,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 7
+        "claude_trailer": 9
       }
     }
   }

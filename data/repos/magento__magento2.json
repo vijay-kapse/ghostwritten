@@ -3,9 +3,9 @@
   "repo": "magento/magento2",
   "org": "magento",
   "language": "PHP",
-  "stars": 12249,
+  "stars": 12250,
   "default_branch": "2.4-develop",
-  "scanned_at": "2026-12-16T14:49:41Z",
+  "scanned_at": "2026-12-17T10:23:14Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -129,7 +129,7 @@
       "total": 186,
       "ai": 1,
       "automation": 0,
-      "merges": 249,
+      "merges": 250,
       "by_rule": {
         "copilot_trailer": 1
       }
@@ -159,10 +159,10 @@
       "by_rule": {}
     },
     "2026-09": {
-      "total": 233,
+      "total": 234,
       "ai": 5,
       "automation": 0,
-      "merges": 205,
+      "merges": 207,
       "by_rule": {
         "claude_trailer": 5
       }
@@ -186,10 +186,10 @@
       }
     },
     "2026-12": {
-      "total": 18,
+      "total": 21,
       "ai": 7,
       "automation": 0,
-      "merges": 26,
+      "merges": 35,
       "by_rule": {
         "copilot_trailer": 7
       }

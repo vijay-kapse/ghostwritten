@@ -1,0 +1,109 @@
+{
+  "schema": 1,
+  "repo": "KnowifyLab/Understand-Anything",
+  "org": "KnowifyLab",
+  "language": "TypeScript",
+  "stars": 96736,
+  "default_branch": "main",
+  "scanned_at": "2026-12-17T10:01:14Z",
+  "window_start": "2025-01-01",
+  "complete": true,
+  "months": {
+    "2026-03": {
+      "total": 209,
+      "ai": 166,
+      "automation": 0,
+      "merges": 35,
+      "by_rule": {
+        "claude_trailer": 164,
+        "copilot_author": 2
+      }
+    },
+    "2026-04": {
+      "total": 134,
+      "ai": 108,
+      "automation": 0,
+      "merges": 20,
+      "by_rule": {
+        "claude_trailer": 108,
+        "other_bot_agent": 2
+      }
+    },
+    "2026-05": {
+      "total": 123,
+      "ai": 57,
+      "automation": 0,
+      "merges": 34,
+      "by_rule": {
+        "claude_trailer": 57
+      }
+    },
+    "2026-06": {
+      "total": 67,
+      "ai": 26,
+      "automation": 0,
+      "merges": 14,
+      "by_rule": {
+        "claude_trailer": 26
+      }
+    },
+    "2026-07": {
+      "total": 93,
+      "ai": 8,
+      "automation": 0,
+      "merges": 41,
+      "by_rule": {
+        "claude_trailer": 7,
+        "cursor": 1
+      }
+    },
+    "2026-08": {
+      "total": 5,
+      "ai": 1,
+      "automation": 0,
+      "merges": 4,
+      "by_rule": {
+        "cursor": 1
+      }
+    },
+    "2026-09": {
+      "total": 71,
+      "ai": 3,
+      "automation": 0,
+      "merges": 6,
+      "by_rule": {
+        "claude_trailer": 3
+      }
+    },
+    "2026-10": {
+      "total": 15,
+      "ai": 2,
+      "automation": 0,
+      "merges": 7,
+      "by_rule": {
+        "claude_trailer": 1,
+        "copilot_trailer": 1
+      }
+    },
+    "2026-11": {
+      "total": 59,
+      "ai": 17,
+      "automation": 0,
+      "merges": 10,
+      "by_rule": {
+        "claude_trailer": 8,
+        "copilot_trailer": 7,
+        "devin": 2
+      }
+    },
+    "2026-12": {
+      "total": 165,
+      "ai": 27,
+      "automation": 0,
+      "merges": 78,
+      "by_rule": {
+        "claude_trailer": 27
+      }
+    }
+  }
+}

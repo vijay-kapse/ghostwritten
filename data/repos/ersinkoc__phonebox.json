@@ -3,9 +3,9 @@
   "repo": "ersinkoc/phonebox",
   "org": "ersinkoc",
   "language": "JavaScript",
-  "stars": 14554,
+  "stars": 17524,
   "default_branch": "main",
-  "scanned_at": "2026-12-16T14:37:03Z",
+  "scanned_at": "2026-12-17T10:10:50Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -21,14 +21,14 @@
       }
     },
     "2026-12": {
-      "total": 584,
-      "ai": 123,
+      "total": 635,
+      "ai": 132,
       "automation": 26,
       "merges": 132,
       "by_rule": {
-        "claude_trailer": 114,
+        "claude_trailer": 122,
+        "codex_trailer": 4,
         "copilot_trailer": 4,
-        "codex_trailer": 3,
         "cursor": 2
       }
     }

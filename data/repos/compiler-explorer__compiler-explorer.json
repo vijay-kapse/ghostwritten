@@ -3,9 +3,9 @@
   "repo": "compiler-explorer/compiler-explorer",
   "org": "compiler-explorer",
   "language": "TypeScript",
-  "stars": 19226,
+  "stars": 19230,
   "default_branch": "main",
-  "scanned_at": "2026-12-16T14:34:22Z",
+  "scanned_at": "2026-12-17T10:08:18Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -239,13 +239,13 @@
       }
     },
     "2026-12": {
-      "total": 250,
-      "ai": 194,
+      "total": 255,
+      "ai": 199,
       "automation": 2,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 193,
-        "claude_generated": 180,
+        "claude_trailer": 198,
+        "claude_generated": 185,
         "copilot_trailer": 1
       }
     }

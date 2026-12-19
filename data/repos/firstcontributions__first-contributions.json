@@ -5,7 +5,7 @@
   "language": null,
   "stars": 57191,
   "default_branch": "main",
-  "scanned_at": "2026-12-18T10:08:37Z",
+  "scanned_at": "2026-12-19T09:38:32Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -163,39 +163,39 @@
       }
     },
     "2026-08": {
-      "total": 1704,
+      "total": 1740,
       "ai": 8,
       "automation": 0,
-      "merges": 133,
+      "merges": 145,
       "by_rule": {
         "claude_trailer": 7,
         "cursor": 1
       }
     },
     "2026-09": {
-      "total": 1337,
+      "total": 1426,
       "ai": 41,
       "automation": 0,
-      "merges": 0,
+      "merges": 10,
       "by_rule": {
         "claude_trailer": 41
       }
     },
     "2026-10": {
-      "total": 1453,
+      "total": 1587,
       "ai": 17,
       "automation": 0,
-      "merges": 1,
+      "merges": 14,
       "by_rule": {
         "claude_trailer": 13,
         "copilot_trailer": 4
       }
     },
     "2026-11": {
-      "total": 1374,
+      "total": 1393,
       "ai": 32,
       "automation": 0,
-      "merges": 139,
+      "merges": 150,
       "by_rule": {
         "claude_trailer": 30,
         "copilot_trailer": 1,
@@ -203,11 +203,12 @@
       }
     },
     "2026-12": {
-      "total": 135,
-      "ai": 1,
+      "total": 739,
+      "ai": 6,
       "automation": 0,
-      "merges": 169,
+      "merges": 979,
       "by_rule": {
+        "claude_trailer": 5,
         "cursor": 1
       }
     }

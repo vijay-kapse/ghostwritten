@@ -3,19 +3,36 @@
   "repo": "openbot-hub/openbot",
   "org": "openbot-hub",
   "language": "TypeScript",
-  "stars": 17564,
+  "stars": 18019,
   "default_branch": "main",
-  "scanned_at": "2026-12-18T09:43:57Z",
-  "window_start": "2026-10-22",
-  "complete": false,
+  "scanned_at": "2026-12-19T09:19:19Z",
+  "window_start": "2025-01-01",
+  "complete": true,
   "months": {
+    "2026-08": {
+      "total": 217,
+      "ai": 0,
+      "automation": 2,
+      "merges": 1,
+      "by_rule": {}
+    },
+    "2026-09": {
+      "total": 776,
+      "ai": 218,
+      "automation": 1,
+      "merges": 1,
+      "by_rule": {
+        "claude_trailer": 217,
+        "cursor": 1
+      }
+    },
     "2026-10": {
-      "total": 571,
-      "ai": 484,
-      "automation": 13,
+      "total": 1496,
+      "ai": 1199,
+      "automation": 14,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 484
+        "claude_trailer": 1199
       }
     },
     "2026-11": {
@@ -29,12 +46,12 @@
       }
     },
     "2026-12": {
-      "total": 1657,
-      "ai": 1020,
-      "automation": 6,
+      "total": 1729,
+      "ai": 1049,
+      "automation": 7,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 1020
+        "claude_trailer": 1049
       }
     }
   }

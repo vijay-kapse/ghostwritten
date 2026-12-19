@@ -5,7 +5,7 @@
   "language": "MLIR",
   "stars": 20769,
   "default_branch": "main",
-  "scanned_at": "2026-12-18T09:48:05Z",
+  "scanned_at": "2026-12-19T09:22:31Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -202,11 +202,13 @@
       }
     },
     "2026-12": {
-      "total": 128,
-      "ai": 0,
+      "total": 132,
+      "ai": 1,
       "automation": 0,
       "merges": 0,
-      "by_rule": {}
+      "by_rule": {
+        "claude_generated": 1
+      }
     }
   }
 }

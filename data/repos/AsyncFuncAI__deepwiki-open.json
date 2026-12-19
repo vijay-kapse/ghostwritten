@@ -5,7 +5,7 @@
   "language": "Python",
   "stars": 18623,
   "default_branch": "main",
-  "scanned_at": "2026-12-18T09:50:02Z",
+  "scanned_at": "2026-12-19T09:24:05Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -159,6 +159,15 @@
       "merges": 0,
       "by_rule": {
         "cursor": 1
+      }
+    },
+    "2026-12": {
+      "total": 2,
+      "ai": 2,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
+        "devin": 2
       }
     }
   }

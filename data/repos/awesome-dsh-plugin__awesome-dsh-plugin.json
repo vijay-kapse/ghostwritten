@@ -5,7 +5,7 @@
   "language": "JavaScript",
   "stars": 26772,
   "default_branch": "main",
-  "scanned_at": "2026-12-18T09:46:58Z",
+  "scanned_at": "2026-12-19T09:21:39Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -60,15 +60,15 @@
       }
     },
     "2026-12": {
-      "total": 3316,
-      "ai": 36,
-      "automation": 323,
+      "total": 3631,
+      "ai": 37,
+      "automation": 330,
       "merges": 0,
       "by_rule": {
         "claude_trailer": 25,
         "gemini": 5,
+        "cursor": 3,
         "codex_trailer": 2,
-        "cursor": 2,
         "amp_factory": 1,
         "copilot_trailer": 1
       }

@@ -5,7 +5,7 @@
   "language": "Rust",
   "stars": 84872,
   "default_branch": "main",
-  "scanned_at": "2026-12-19T09:45:00Z",
+  "scanned_at": "2026-12-20T09:50:46Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -31,24 +31,24 @@
       }
     },
     "2026-11": {
-      "total": 7023,
-      "ai": 1742,
+      "total": 7041,
+      "ai": 1749,
       "automation": 5,
-      "merges": 4971,
+      "merges": 5000,
       "by_rule": {
-        "claude_trailer": 1737,
+        "claude_trailer": 1744,
         "codex_trailer": 4,
         "claude_generated": 3,
         "devin": 1
       }
     },
     "2026-12": {
-      "total": 7291,
-      "ai": 3289,
-      "automation": 466,
-      "merges": 5996,
+      "total": 7495,
+      "ai": 3313,
+      "automation": 485,
+      "merges": 6155,
       "by_rule": {
-        "claude_trailer": 3204,
+        "claude_trailer": 3228,
         "cursor": 62,
         "codex_trailer": 18,
         "copilot_trailer": 7

@@ -5,7 +5,7 @@
   "language": "LLVM",
   "stars": 41849,
   "default_branch": "main",
-  "scanned_at": "2026-12-21T11:09:48Z",
+  "scanned_at": "2026-12-22T10:47:35Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -248,13 +248,13 @@
       }
     },
     "2026-12": {
-      "total": 4353,
-      "ai": 150,
-      "automation": 48,
+      "total": 4554,
+      "ai": 152,
+      "automation": 50,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 129,
-        "claude_generated": 10,
+        "claude_trailer": 131,
+        "claude_generated": 11,
         "cursor": 9,
         "copilot_trailer": 6,
         "codex_trailer": 3

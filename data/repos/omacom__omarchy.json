@@ -5,7 +5,7 @@
   "language": "Shell",
   "stars": 48679,
   "default_branch": "quattro",
-  "scanned_at": "2026-12-21T11:08:59Z",
+  "scanned_at": "2026-12-22T10:46:39Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -179,13 +179,13 @@
       }
     },
     "2026-12": {
-      "total": 713,
-      "ai": 252,
+      "total": 719,
+      "ai": 256,
       "automation": 0,
       "merges": 120,
       "by_rule": {
         "claude_trailer": 184,
-        "codex_trailer": 139,
+        "codex_trailer": 143,
         "amp_factory": 2,
         "devin": 1
       }

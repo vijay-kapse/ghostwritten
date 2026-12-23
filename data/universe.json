@@ -1,9 +1,18 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-22T10:21:46Z",
+  "generated_at": "2026-12-23T10:13:47Z",
   "top_refreshed_at": "2026-12-17T10:01:09Z",
   "selection": "top 5000 by stars (search stars:>1000, non-fork), plus on-demand lookups",
   "repos": [
+    {
+      "repo": "react/react",
+      "stars": 251604,
+      "language": "JavaScript",
+      "default_branch": "main",
+      "archived": false,
+      "fork": false,
+      "source": "request"
+    },
     {
       "repo": "openbot-hub/openbot",
       "stars": 18019,
@@ -27,6 +36,15 @@
       "stars": 445,
       "language": "C++",
       "default_branch": "master",
+      "archived": false,
+      "fork": false,
+      "source": "request"
+    },
+    {
+      "repo": "microsoft/onnxruntime",
+      "stars": 271,
+      "language": "C++",
+      "default_branch": "main",
       "archived": false,
       "fork": false,
       "source": "request"
@@ -225,15 +243,6 @@
       "stars": 257027,
       "language": "C",
       "default_branch": "master",
-      "archived": false,
-      "fork": false,
-      "source": "stars"
-    },
-    {
-      "repo": "react/react",
-      "stars": 251448,
-      "language": "JavaScript",
-      "default_branch": "main",
       "archived": false,
       "fork": false,
       "source": "stars"
@@ -45079,6 +45088,7 @@
     "ethanplusai/sellbird",
     "exo-explore/exo",
     "experientiallabs/experiential",
+    "facebook/react",
     "fission-ai/openspec",
     "foambubble/foam",
     "foundry376/mailspring",
@@ -45122,6 +45132,7 @@
     "mattermost/mattermost",
     "mattpocock/skills",
     "meta/docusaurus",
+    "microsoft/onnxruntime",
     "microsoft/pyright",
     "microsoft/vscode",
     "mifi/lossless-cut",

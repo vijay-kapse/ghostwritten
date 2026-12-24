@@ -3,20 +3,21 @@
   "repo": "openclaw/openclaw",
   "org": "openclaw",
   "language": "TypeScript",
-  "stars": 396345,
+  "stars": 396702,
   "default_branch": "main",
-  "scanned_at": "2026-12-23T10:35:37Z",
-  "window_start": "2026-04-26",
+  "scanned_at": "2026-12-24T10:54:51Z",
+  "window_start": "2026-04-22",
   "complete": false,
   "months": {
     "2026-04": {
-      "total": 2608,
-      "ai": 10,
-      "automation": 148,
-      "merges": 5,
+      "total": 5071,
+      "ai": 18,
+      "automation": 182,
+      "merges": 8,
       "by_rule": {
-        "claude_trailer": 8,
-        "copilot_trailer": 2
+        "claude_trailer": 15,
+        "copilot_trailer": 2,
+        "codex_trailer": 1
       }
     },
     "2026-05": {
@@ -108,9 +109,9 @@
       }
     },
     "2026-12": {
-      "total": 12759,
+      "total": 13186,
       "ai": 17,
-      "automation": 229,
+      "automation": 232,
       "merges": 0,
       "by_rule": {
         "claude_trailer": 12,

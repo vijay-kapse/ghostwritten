@@ -3,9 +3,9 @@
   "repo": "cli/cli",
   "org": "cli",
   "language": "Go",
-  "stars": 47592,
+  "stars": 47767,
   "default_branch": "trunk",
-  "scanned_at": "2026-12-23T10:35:17Z",
+  "scanned_at": "2026-12-24T10:54:33Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -220,9 +220,9 @@
       }
     },
     "2026-12": {
-      "total": 75,
+      "total": 77,
       "ai": 54,
-      "automation": 19,
+      "automation": 23,
       "merges": 39,
       "by_rule": {
         "copilot_trailer": 54

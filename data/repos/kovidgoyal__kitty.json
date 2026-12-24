@@ -2,10 +2,10 @@
   "schema": 1,
   "repo": "kovidgoyal/kitty",
   "org": "kovidgoyal",
-  "language": "Python",
-  "stars": 36114,
+  "language": "Go",
+  "stars": 36226,
   "default_branch": "master",
-  "scanned_at": "2026-12-23T10:42:46Z",
+  "scanned_at": "2026-12-24T11:01:28Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -206,12 +206,12 @@
       }
     },
     "2026-12": {
-      "total": 677,
-      "ai": 5,
+      "total": 814,
+      "ai": 9,
       "automation": 5,
-      "merges": 134,
+      "merges": 194,
       "by_rule": {
-        "claude_trailer": 4,
+        "claude_trailer": 8,
         "codex_trailer": 1
       }
     }

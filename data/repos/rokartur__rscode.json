@@ -3,20 +3,32 @@
   "repo": "rokartur/rscode",
   "org": "rokartur",
   "language": "Rust",
-  "stars": 12225,
+  "stars": 15694,
   "default_branch": "main",
-  "scanned_at": "2026-12-23T10:14:32Z",
-  "window_start": "2026-04-17",
+  "scanned_at": "2026-12-24T10:35:57Z",
+  "window_start": "2026-03-19",
   "complete": false,
   "months": {
-    "2026-04": {
-      "total": 958,
-      "ai": 393,
+    "2026-03": {
+      "total": 1220,
+      "ai": 266,
       "automation": 30,
-      "merges": 172,
+      "merges": 188,
       "by_rule": {
-        "copilot_trailer": 388,
-        "copilot_author": 8
+        "copilot_trailer": 253,
+        "copilot_author": 22,
+        "claude_trailer": 1
+      }
+    },
+    "2026-04": {
+      "total": 2215,
+      "ai": 679,
+      "automation": 62,
+      "merges": 345,
+      "by_rule": {
+        "copilot_trailer": 650,
+        "copilot_author": 38,
+        "claude_trailer": 1
       }
     },
     "2026-05": {
@@ -100,12 +112,12 @@
       }
     },
     "2026-12": {
-      "total": 1272,
-      "ai": 84,
+      "total": 1337,
+      "ai": 99,
       "automation": 16,
       "merges": 208,
       "by_rule": {
-        "claude_trailer": 73,
+        "claude_trailer": 88,
         "cursor": 10,
         "devin": 1
       }

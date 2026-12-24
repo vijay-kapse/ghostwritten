@@ -3,9 +3,9 @@
   "repo": "JuneYaooo/rea-video",
   "org": "JuneYaooo",
   "language": "Python",
-  "stars": 19734,
+  "stars": 21535,
   "default_branch": "main",
-  "scanned_at": "2026-12-23T10:42:35Z",
+  "scanned_at": "2026-12-24T11:01:18Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -26,11 +26,12 @@
       }
     },
     "2026-12": {
-      "total": 75,
-      "ai": 1,
+      "total": 80,
+      "ai": 4,
       "automation": 0,
       "merges": 0,
       "by_rule": {
+        "claude_trailer": 3,
         "devin": 1
       }
     }

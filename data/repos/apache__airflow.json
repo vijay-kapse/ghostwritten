@@ -3,9 +3,9 @@
   "repo": "apache/airflow",
   "org": "apache",
   "language": "Python",
-  "stars": 47960,
+  "stars": 48062,
   "default_branch": "main",
-  "scanned_at": "2026-12-23T10:39:16Z",
+  "scanned_at": "2026-12-24T10:58:06Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -225,12 +225,12 @@
       }
     },
     "2026-12": {
-      "total": 758,
-      "ai": 54,
-      "automation": 37,
+      "total": 799,
+      "ai": 55,
+      "automation": 40,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 49,
+        "claude_trailer": 50,
         "copilot_trailer": 4,
         "cursor": 1
       }

@@ -3,9 +3,9 @@
   "repo": "fail2ban/fail2ban",
   "org": "fail2ban",
   "language": "Python",
-  "stars": 19272,
+  "stars": 19344,
   "default_branch": "master",
-  "scanned_at": "2026-12-23T10:19:01Z",
+  "scanned_at": "2026-12-24T10:39:59Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -166,10 +166,10 @@
       }
     },
     "2026-12": {
-      "total": 27,
+      "total": 33,
       "ai": 0,
       "automation": 0,
-      "merges": 5,
+      "merges": 7,
       "by_rule": {}
     }
   }

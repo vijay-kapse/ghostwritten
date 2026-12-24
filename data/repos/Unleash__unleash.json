@@ -3,9 +3,9 @@
   "repo": "Unleash/unleash",
   "org": "Unleash",
   "language": "TypeScript",
-  "stars": 14396,
+  "stars": 14406,
   "default_branch": "main",
-  "scanned_at": "2026-12-23T10:23:24Z",
+  "scanned_at": "2026-12-24T10:43:54Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -224,13 +224,13 @@
       }
     },
     "2026-12": {
-      "total": 297,
-      "ai": 47,
-      "automation": 6,
-      "merges": 2,
+      "total": 314,
+      "ai": 49,
+      "automation": 11,
+      "merges": 3,
       "by_rule": {
-        "claude_trailer": 46,
-        "claude_generated": 11,
+        "claude_trailer": 48,
+        "claude_generated": 13,
         "copilot_trailer": 1
       }
     }

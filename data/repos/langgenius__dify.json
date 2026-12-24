@@ -3,9 +3,9 @@
   "repo": "langgenius/dify",
   "org": "langgenius",
   "language": "Python",
-  "stars": 163218,
+  "stars": 163637,
   "default_branch": "main",
-  "scanned_at": "2026-12-23T10:36:23Z",
+  "scanned_at": "2026-12-24T10:55:21Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -259,12 +259,12 @@
       }
     },
     "2026-12": {
-      "total": 855,
-      "ai": 29,
-      "automation": 13,
+      "total": 981,
+      "ai": 31,
+      "automation": 15,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 19,
+        "claude_trailer": 21,
         "devin": 8,
         "codex_trailer": 2
       }

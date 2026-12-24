@@ -3,9 +3,9 @@
   "repo": "datahub-project/datahub",
   "org": "datahub-project",
   "language": "Python",
-  "stars": 13132,
+  "stars": 13149,
   "default_branch": "master",
-  "scanned_at": "2026-12-23T10:25:57Z",
+  "scanned_at": "2026-12-24T10:46:22Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -232,13 +232,13 @@
       }
     },
     "2026-12": {
-      "total": 481,
-      "ai": 309,
-      "automation": 17,
+      "total": 503,
+      "ai": 313,
+      "automation": 19,
       "merges": 1,
       "by_rule": {
-        "claude_trailer": 276,
-        "cursor": 61
+        "claude_trailer": 280,
+        "cursor": 62
       }
     }
   }

@@ -3,9 +3,9 @@
   "repo": "espanso/espanso",
   "org": "espanso",
   "language": "Rust",
-  "stars": 14950,
+  "stars": 15006,
   "default_branch": "dev",
-  "scanned_at": "2026-12-23T10:21:51Z",
+  "scanned_at": "2026-12-24T10:42:32Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -142,12 +142,12 @@
       "by_rule": {}
     },
     "2026-12": {
-      "total": 21,
-      "ai": 8,
+      "total": 23,
+      "ai": 9,
       "automation": 3,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 8
+        "claude_trailer": 9
       }
     }
   }

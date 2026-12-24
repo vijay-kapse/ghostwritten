@@ -3,9 +3,9 @@
   "repo": "gin-gonic/gin",
   "org": "gin-gonic",
   "language": "Go",
-  "stars": 89732,
+  "stars": 89836,
   "default_branch": "master",
-  "scanned_at": "2026-12-23T10:42:50Z",
+  "scanned_at": "2026-12-24T11:01:33Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -166,12 +166,12 @@
       "by_rule": {}
     },
     "2026-12": {
-      "total": 6,
-      "ai": 4,
+      "total": 12,
+      "ai": 5,
       "automation": 0,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 4
+        "claude_trailer": 5
       }
     }
   }

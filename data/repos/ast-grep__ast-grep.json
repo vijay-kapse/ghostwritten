@@ -3,9 +3,9 @@
   "repo": "ast-grep/ast-grep",
   "org": "ast-grep",
   "language": "Rust",
-  "stars": 17118,
+  "stars": 17192,
   "default_branch": "main",
-  "scanned_at": "2026-12-23T10:29:26Z",
+  "scanned_at": "2026-12-24T10:49:23Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -189,12 +189,12 @@
       }
     },
     "2026-12": {
-      "total": 25,
-      "ai": 3,
+      "total": 26,
+      "ai": 4,
       "automation": 19,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 1,
+        "claude_trailer": 2,
         "codex_trailer": 1,
         "cursor": 1
       }

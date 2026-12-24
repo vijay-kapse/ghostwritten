@@ -3,9 +3,9 @@
   "repo": "microsoft/PowerToys",
   "org": "microsoft",
   "language": "C",
-  "stars": 142449,
+  "stars": 142868,
   "default_branch": "main",
-  "scanned_at": "2026-12-23T10:36:34Z",
+  "scanned_at": "2026-12-24T10:55:30Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -246,14 +246,14 @@
       }
     },
     "2026-12": {
-      "total": 148,
-      "ai": 80,
+      "total": 156,
+      "ai": 84,
       "automation": 2,
       "merges": 0,
       "by_rule": {
-        "copilot_trailer": 52,
-        "claude_trailer": 30,
-        "claude_generated": 29
+        "copilot_trailer": 53,
+        "claude_trailer": 33,
+        "claude_generated": 32
       }
     }
   }

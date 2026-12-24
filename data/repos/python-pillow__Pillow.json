@@ -3,9 +3,9 @@
   "repo": "python-pillow/Pillow",
   "org": "python-pillow",
   "language": "Python",
-  "stars": 14088,
+  "stars": 14130,
   "default_branch": "main",
-  "scanned_at": "2026-12-23T10:23:18Z",
+  "scanned_at": "2026-12-24T10:43:49Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -188,14 +188,14 @@
       }
     },
     "2026-12": {
-      "total": 237,
-      "ai": 43,
+      "total": 247,
+      "ai": 44,
       "automation": 9,
       "merges": 21,
       "by_rule": {
         "claude_trailer": 26,
         "copilot_trailer": 12,
-        "codex_trailer": 5
+        "codex_trailer": 6
       }
     }
   }

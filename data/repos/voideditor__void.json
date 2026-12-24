@@ -2,10 +2,10 @@
   "schema": 1,
   "repo": "voideditor/void",
   "org": "voideditor",
-  "language": "TypeScript",
-  "stars": 28694,
+  "language": "JavaScript",
+  "stars": 28677,
   "default_branch": "main",
-  "scanned_at": "2026-12-23T10:47:21Z",
+  "scanned_at": "2026-12-24T11:05:48Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -91,12 +91,12 @@
       }
     },
     "2026-12": {
-      "total": 783,
-      "ai": 635,
-      "automation": 1,
-      "merges": 144,
+      "total": 1166,
+      "ai": 672,
+      "automation": 2,
+      "merges": 270,
       "by_rule": {
-        "claude_trailer": 635
+        "claude_trailer": 672
       }
     }
   }

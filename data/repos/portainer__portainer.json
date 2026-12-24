@@ -3,9 +3,9 @@
   "repo": "portainer/portainer",
   "org": "portainer",
   "language": "TypeScript",
-  "stars": 39009,
+  "stars": 39066,
   "default_branch": "release/2.45",
-  "scanned_at": "2026-12-23T10:41:29Z",
+  "scanned_at": "2026-12-24T11:00:13Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -202,12 +202,12 @@
       }
     },
     "2026-12": {
-      "total": 69,
-      "ai": 35,
+      "total": 71,
+      "ai": 37,
       "automation": 0,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 35,
+        "claude_trailer": 37,
         "copilot_trailer": 1
       }
     }

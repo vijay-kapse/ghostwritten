@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "repo": "makecindy/cindy",
+  "org": "makecindy",
+  "language": "TypeScript",
+  "stars": 11492,
+  "default_branch": "main",
+  "scanned_at": "2026-12-24T10:35:09Z",
+  "window_start": "2026-12-13",
+  "complete": false,
+  "months": {
+    "2026-12": {
+      "total": 3000,
+      "ai": 22,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 20,
+        "codex_trailer": 1,
+        "openhands": 1
+      }
+    }
+  }
+}

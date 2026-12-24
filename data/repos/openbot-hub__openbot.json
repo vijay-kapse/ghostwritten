@@ -3,9 +3,9 @@
   "repo": "openbot-hub/openbot",
   "org": "openbot-hub",
   "language": "TypeScript",
-  "stars": 18019,
+  "stars": 19120,
   "default_branch": "main",
-  "scanned_at": "2026-12-23T10:14:05Z",
+  "scanned_at": "2026-12-24T10:35:33Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -45,12 +45,12 @@
       }
     },
     "2026-12": {
-      "total": 2445,
-      "ai": 1588,
-      "automation": 9,
+      "total": 2929,
+      "ai": 2020,
+      "automation": 10,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 1588
+        "claude_trailer": 2020
       }
     }
   }

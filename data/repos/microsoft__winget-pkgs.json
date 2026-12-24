@@ -3,19 +3,19 @@
   "repo": "microsoft/winget-pkgs",
   "org": "microsoft",
   "language": null,
-  "stars": 11455,
+  "stars": 11494,
   "default_branch": "master",
-  "scanned_at": "2026-12-23T10:35:01Z",
-  "window_start": "2026-05-21",
+  "scanned_at": "2026-12-24T10:54:21Z",
+  "window_start": "2026-05-15",
   "complete": false,
   "months": {
     "2026-05": {
-      "total": 3872,
-      "ai": 5,
-      "automation": 1,
+      "total": 6071,
+      "ai": 9,
+      "automation": 2,
       "merges": 0,
       "by_rule": {
-        "copilot_trailer": 4,
+        "copilot_trailer": 8,
         "claude_trailer": 1
       }
     },
@@ -90,15 +90,15 @@
       }
     },
     "2026-12": {
-      "total": 16168,
-      "ai": 194,
+      "total": 16881,
+      "ai": 210,
       "automation": 76,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 160,
+        "claude_trailer": 176,
         "copilot_trailer": 29,
         "cursor": 6,
-        "codex_trailer": 3
+        "codex_trailer": 4
       }
     }
   }

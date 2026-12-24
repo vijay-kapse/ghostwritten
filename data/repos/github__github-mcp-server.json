@@ -3,9 +3,9 @@
   "repo": "github/github-mcp-server",
   "org": "github",
   "language": "Go",
-  "stars": 35338,
+  "stars": 35511,
   "default_branch": "main",
-  "scanned_at": "2026-12-23T10:43:14Z",
+  "scanned_at": "2026-12-24T11:01:56Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -220,12 +220,13 @@
       }
     },
     "2026-12": {
-      "total": 36,
-      "ai": 27,
+      "total": 43,
+      "ai": 30,
       "automation": 11,
       "merges": 0,
       "by_rule": {
-        "copilot_trailer": 27
+        "copilot_trailer": 30,
+        "copilot_author": 1
       }
     }
   }

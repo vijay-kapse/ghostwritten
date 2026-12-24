@@ -3,9 +3,9 @@
   "repo": "gitbutlerapp/gitbutler",
   "org": "gitbutlerapp",
   "language": "Rust",
-  "stars": 22107,
+  "stars": 22135,
   "default_branch": "master",
-  "scanned_at": "2026-12-23T10:16:53Z",
+  "scanned_at": "2026-12-24T10:38:00Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -188,7 +188,7 @@
       }
     },
     "2026-08": {
-      "total": 729,
+      "total": 730,
       "ai": 2,
       "automation": 18,
       "merges": 405,
@@ -224,10 +224,10 @@
       }
     },
     "2026-12": {
-      "total": 214,
+      "total": 245,
       "ai": 2,
       "automation": 0,
-      "merges": 102,
+      "merges": 119,
       "by_rule": {
         "claude_trailer": 2
       }

@@ -3,9 +3,9 @@
   "repo": "symfony/symfony",
   "org": "symfony",
   "language": "PHP",
-  "stars": 31471,
+  "stars": 31509,
   "default_branch": "8.3",
-  "scanned_at": "2026-12-23T10:44:46Z",
+  "scanned_at": "2026-12-24T11:03:32Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -189,12 +189,12 @@
       }
     },
     "2026-12": {
-      "total": 1203,
-      "ai": 22,
+      "total": 1349,
+      "ai": 24,
       "automation": 1,
-      "merges": 1310,
+      "merges": 1459,
       "by_rule": {
-        "claude_trailer": 21,
+        "claude_trailer": 23,
         "devin": 1
       }
     }

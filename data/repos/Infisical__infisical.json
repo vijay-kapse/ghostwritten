@@ -3,9 +3,9 @@
   "repo": "Infisical/infisical",
   "org": "Infisical",
   "language": "TypeScript",
-  "stars": 34227,
+  "stars": 34460,
   "default_branch": "main",
-  "scanned_at": "2026-12-23T10:46:21Z",
+  "scanned_at": "2026-12-24T11:04:49Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -214,14 +214,14 @@
       }
     },
     "2026-12": {
-      "total": 1818,
-      "ai": 342,
+      "total": 1840,
+      "ai": 344,
       "automation": 27,
-      "merges": 559,
+      "merges": 560,
       "by_rule": {
-        "claude_trailer": 312,
+        "claude_trailer": 313,
         "devin": 26,
-        "cursor": 3,
+        "cursor": 4,
         "other_bot_agent": 3
       }
     }

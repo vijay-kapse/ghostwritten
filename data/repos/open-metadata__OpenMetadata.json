@@ -3,9 +3,9 @@
   "repo": "open-metadata/OpenMetadata",
   "org": "open-metadata",
   "language": "Java",
-  "stars": 16075,
+  "stars": 16173,
   "default_branch": "main",
-  "scanned_at": "2026-12-23T10:31:13Z",
+  "scanned_at": "2026-12-24T10:50:53Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -253,12 +253,12 @@
       }
     },
     "2026-12": {
-      "total": 873,
-      "ai": 64,
-      "automation": 110,
+      "total": 913,
+      "ai": 67,
+      "automation": 126,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 64
+        "claude_trailer": 67
       }
     }
   }

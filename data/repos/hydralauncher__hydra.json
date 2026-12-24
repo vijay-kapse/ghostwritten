@@ -3,18 +3,141 @@
   "repo": "hydralauncher/hydra",
   "org": "hydralauncher",
   "language": "Rust",
-  "stars": 18078,
+  "stars": 18139,
   "default_branch": "main",
-  "scanned_at": "2026-12-23T10:27:59Z",
-  "window_start": "2026-07-31",
+  "scanned_at": "2026-12-24T10:48:04Z",
+  "window_start": "2025-03-11",
   "complete": false,
   "months": {
-    "2026-07": {
-      "total": 16,
+    "2025-03": {
+      "total": 56,
       "ai": 0,
       "automation": 0,
-      "merges": 5,
+      "merges": 18,
       "by_rule": {}
+    },
+    "2025-04": {
+      "total": 134,
+      "ai": 0,
+      "automation": 0,
+      "merges": 53,
+      "by_rule": {}
+    },
+    "2025-05": {
+      "total": 141,
+      "ai": 0,
+      "automation": 0,
+      "merges": 49,
+      "by_rule": {}
+    },
+    "2025-06": {
+      "total": 25,
+      "ai": 0,
+      "automation": 0,
+      "merges": 4,
+      "by_rule": {}
+    },
+    "2025-07": {
+      "total": 8,
+      "ai": 0,
+      "automation": 0,
+      "merges": 2,
+      "by_rule": {}
+    },
+    "2025-08": {
+      "total": 2,
+      "ai": 0,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {}
+    },
+    "2025-09": {
+      "total": 132,
+      "ai": 0,
+      "automation": 0,
+      "merges": 52,
+      "by_rule": {}
+    },
+    "2025-10": {
+      "total": 254,
+      "ai": 0,
+      "automation": 0,
+      "merges": 89,
+      "by_rule": {}
+    },
+    "2025-11": {
+      "total": 103,
+      "ai": 0,
+      "automation": 2,
+      "merges": 66,
+      "by_rule": {}
+    },
+    "2025-12": {
+      "total": 61,
+      "ai": 0,
+      "automation": 1,
+      "merges": 43,
+      "by_rule": {}
+    },
+    "2026-01": {
+      "total": 101,
+      "ai": 0,
+      "automation": 3,
+      "merges": 78,
+      "by_rule": {}
+    },
+    "2026-02": {
+      "total": 87,
+      "ai": 0,
+      "automation": 3,
+      "merges": 64,
+      "by_rule": {}
+    },
+    "2026-03": {
+      "total": 94,
+      "ai": 2,
+      "automation": 6,
+      "merges": 70,
+      "by_rule": {
+        "claude_trailer": 1,
+        "copilot_trailer": 1
+      }
+    },
+    "2026-04": {
+      "total": 31,
+      "ai": 1,
+      "automation": 7,
+      "merges": 14,
+      "by_rule": {
+        "copilot_trailer": 1
+      }
+    },
+    "2026-05": {
+      "total": 56,
+      "ai": 3,
+      "automation": 4,
+      "merges": 11,
+      "by_rule": {
+        "claude_trailer": 3
+      }
+    },
+    "2026-06": {
+      "total": 326,
+      "ai": 15,
+      "automation": 3,
+      "merges": 54,
+      "by_rule": {
+        "claude_trailer": 15
+      }
+    },
+    "2026-07": {
+      "total": 355,
+      "ai": 3,
+      "automation": 0,
+      "merges": 159,
+      "by_rule": {
+        "claude_trailer": 3
+      }
     },
     "2026-08": {
       "total": 238,
@@ -51,12 +174,12 @@
       }
     },
     "2026-12": {
-      "total": 302,
-      "ai": 210,
+      "total": 419,
+      "ai": 326,
       "automation": 4,
-      "merges": 86,
+      "merges": 129,
       "by_rule": {
-        "claude_trailer": 210
+        "claude_trailer": 326
       }
     }
   }

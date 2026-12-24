@@ -3,9 +3,9 @@
   "repo": "QuipNetwork/quip-solver",
   "org": "QuipNetwork",
   "language": "Rust",
-  "stars": 11587,
+  "stars": 11589,
   "default_branch": "main",
-  "scanned_at": "2026-12-23T10:34:07Z",
+  "scanned_at": "2026-12-24T10:53:32Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -135,10 +135,10 @@
       "by_rule": {}
     },
     "2026-12": {
-      "total": 16,
+      "total": 22,
       "ai": 1,
       "automation": 0,
-      "merges": 6,
+      "merges": 9,
       "by_rule": {
         "claude_trailer": 1
       }

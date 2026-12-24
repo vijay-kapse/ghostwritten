@@ -3,9 +3,9 @@
   "repo": "jnMetaCode/agency-agents-zh",
   "org": "jnMetaCode",
   "language": "Shell",
-  "stars": 22779,
+  "stars": 22929,
   "default_branch": "main",
-  "scanned_at": "2026-12-23T10:16:50Z",
+  "scanned_at": "2026-12-24T10:37:57Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -89,11 +89,13 @@
       "by_rule": {}
     },
     "2026-12": {
-      "total": 4,
-      "ai": 0,
+      "total": 5,
+      "ai": 1,
       "automation": 0,
       "merges": 0,
-      "by_rule": {}
+      "by_rule": {
+        "claude_trailer": 1
+      }
     }
   }
 }

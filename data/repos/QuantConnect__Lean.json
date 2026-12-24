@@ -3,9 +3,9 @@
   "repo": "QuantConnect/Lean",
   "org": "QuantConnect",
   "language": "C#",
-  "stars": 23059,
+  "stars": 23156,
   "default_branch": "master",
-  "scanned_at": "2026-12-23T10:15:56Z",
+  "scanned_at": "2026-12-24T10:37:06Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -190,12 +190,12 @@
       }
     },
     "2026-12": {
-      "total": 30,
-      "ai": 22,
-      "automation": 16,
+      "total": 42,
+      "ai": 32,
+      "automation": 18,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 21,
+        "claude_trailer": 31,
         "copilot_trailer": 1
       }
     }

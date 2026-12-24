@@ -3,9 +3,9 @@
   "repo": "msitarzewski/agency-agents",
   "org": "msitarzewski",
   "language": "Shell",
-  "stars": 176569,
+  "stars": 177706,
   "default_branch": "main",
-  "scanned_at": "2026-12-23T10:36:19Z",
+  "scanned_at": "2026-12-24T10:55:17Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -96,12 +96,12 @@
       }
     },
     "2026-12": {
-      "total": 13,
-      "ai": 8,
+      "total": 15,
+      "ai": 10,
       "automation": 0,
-      "merges": 15,
+      "merges": 17,
       "by_rule": {
-        "claude_trailer": 8
+        "claude_trailer": 10
       }
     }
   }

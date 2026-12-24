@@ -3,9 +3,9 @@
   "repo": "meta/astryx",
   "org": "meta",
   "language": "TypeScript",
-  "stars": 36518,
+  "stars": 37160,
   "default_branch": "main",
-  "scanned_at": "2026-12-23T10:23:45Z",
+  "scanned_at": "2026-12-24T10:44:14Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -105,12 +105,13 @@
       }
     },
     "2026-12": {
-      "total": 922,
-      "ai": 1,
-      "automation": 21,
+      "total": 1020,
+      "ai": 2,
+      "automation": 22,
       "merges": 0,
       "by_rule": {
         "claude_trailer": 1,
+        "cursor": 1,
         "devin": 1
       }
     }

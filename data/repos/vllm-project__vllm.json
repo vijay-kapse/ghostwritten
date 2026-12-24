@@ -3,9 +3,9 @@
   "repo": "vllm-project/vllm",
   "org": "vllm-project",
   "language": "Python",
-  "stars": 99012,
+  "stars": 99506,
   "default_branch": "main",
-  "scanned_at": "2026-12-23T10:40:51Z",
+  "scanned_at": "2026-12-24T10:59:38Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -262,15 +262,15 @@
       }
     },
     "2026-12": {
-      "total": 1791,
-      "ai": 936,
+      "total": 1880,
+      "ai": 978,
       "automation": 0,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 757,
-        "codex_trailer": 157,
-        "cursor": 53,
-        "copilot_trailer": 25,
+        "claude_trailer": 791,
+        "codex_trailer": 164,
+        "cursor": 56,
+        "copilot_trailer": 26,
         "devin": 2
       }
     }

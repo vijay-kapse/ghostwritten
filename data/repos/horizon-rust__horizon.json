@@ -3,29 +3,29 @@
   "repo": "horizon-rust/horizon",
   "org": "horizon-rust",
   "language": "Rust",
-  "stars": 15043,
+  "stars": 15993,
   "default_branch": "main",
-  "scanned_at": "2026-12-23T10:14:52Z",
+  "scanned_at": "2026-12-24T10:36:14Z",
   "window_start": "2026-11-07",
   "complete": false,
   "months": {
     "2026-11": {
-      "total": 12298,
-      "ai": 4488,
+      "total": 13708,
+      "ai": 5019,
       "automation": 2,
-      "merges": 7366,
+      "merges": 8556,
       "by_rule": {
-        "claude_trailer": 3622,
-        "codex_trailer": 1046
+        "claude_trailer": 4025,
+        "codex_trailer": 1182
       }
     },
     "2026-12": {
-      "total": 3712,
-      "ai": 338,
+      "total": 4074,
+      "ai": 344,
       "automation": 0,
       "merges": 398,
       "by_rule": {
-        "claude_trailer": 332,
+        "claude_trailer": 338,
         "codex_trailer": 20,
         "devin": 1
       }

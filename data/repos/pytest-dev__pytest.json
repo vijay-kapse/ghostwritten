@@ -3,9 +3,9 @@
   "repo": "pytest-dev/pytest",
   "org": "pytest-dev",
   "language": "Python",
-  "stars": 14901,
+  "stars": 15029,
   "default_branch": "main",
-  "scanned_at": "2026-12-23T10:21:59Z",
+  "scanned_at": "2026-12-24T10:42:41Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -191,7 +191,7 @@
       }
     },
     "2026-11": {
-      "total": 52,
+      "total": 55,
       "ai": 35,
       "automation": 13,
       "merges": 32,
@@ -202,13 +202,13 @@
       }
     },
     "2026-12": {
-      "total": 91,
-      "ai": 23,
+      "total": 99,
+      "ai": 28,
       "automation": 7,
-      "merges": 49,
+      "merges": 55,
       "by_rule": {
-        "claude_trailer": 15,
-        "codex_trailer": 6,
+        "claude_trailer": 17,
+        "codex_trailer": 9,
         "cursor": 3
       }
     }

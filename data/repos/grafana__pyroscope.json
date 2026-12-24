@@ -3,9 +3,9 @@
   "repo": "grafana/pyroscope",
   "org": "grafana",
   "language": "Go",
-  "stars": 11761,
+  "stars": 11773,
   "default_branch": "main",
-  "scanned_at": "2026-12-23T10:33:47Z",
+  "scanned_at": "2026-12-24T10:53:15Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -205,9 +205,9 @@
       }
     },
     "2026-12": {
-      "total": 42,
+      "total": 43,
       "ai": 2,
-      "automation": 28,
+      "automation": 29,
       "merges": 0,
       "by_rule": {
         "claude_trailer": 2

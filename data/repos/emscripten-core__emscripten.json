@@ -3,9 +3,9 @@
   "repo": "emscripten-core/emscripten",
   "org": "emscripten-core",
   "language": "C++",
-  "stars": 27824,
+  "stars": 27843,
   "default_branch": "main",
-  "scanned_at": "2026-12-23T10:47:57Z",
+  "scanned_at": "2026-12-24T11:06:20Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -177,13 +177,13 @@
       }
     },
     "2026-12": {
-      "total": 191,
-      "ai": 27,
+      "total": 199,
+      "ai": 28,
       "automation": 2,
       "merges": 0,
       "by_rule": {
         "claude_trailer": 27,
-        "claude_generated": 1
+        "claude_generated": 2
       }
     }
   }

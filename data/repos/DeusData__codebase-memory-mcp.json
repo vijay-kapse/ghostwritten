@@ -3,9 +3,9 @@
   "repo": "DeusData/codebase-memory-mcp",
   "org": "DeusData",
   "language": "C",
-  "stars": 50102,
+  "stars": 50339,
   "default_branch": "main",
-  "scanned_at": "2026-12-23T10:38:58Z",
+  "scanned_at": "2026-12-24T10:57:50Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -92,7 +92,7 @@
       }
     },
     "2026-11": {
-      "total": 335,
+      "total": 338,
       "ai": 4,
       "automation": 15,
       "merges": 313,
@@ -101,12 +101,12 @@
       }
     },
     "2026-12": {
-      "total": 486,
-      "ai": 18,
+      "total": 543,
+      "ai": 19,
       "automation": 9,
-      "merges": 427,
+      "merges": 464,
       "by_rule": {
-        "claude_trailer": 18
+        "claude_trailer": 19
       }
     }
   }

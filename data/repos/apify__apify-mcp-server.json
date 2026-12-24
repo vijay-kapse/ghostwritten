@@ -3,9 +3,9 @@
   "repo": "apify/apify-mcp-server",
   "org": "apify",
   "language": "TypeScript",
-  "stars": 21234,
+  "stars": 22272,
   "default_branch": "master",
-  "scanned_at": "2026-12-23T10:22:41Z",
+  "scanned_at": "2026-12-24T10:43:18Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -217,13 +217,13 @@
       }
     },
     "2026-12": {
-      "total": 81,
-      "ai": 62,
-      "automation": 35,
+      "total": 90,
+      "ai": 71,
+      "automation": 37,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 60,
-        "claude_generated": 45,
+        "claude_trailer": 69,
+        "claude_generated": 54,
         "copilot_trailer": 2
       }
     }

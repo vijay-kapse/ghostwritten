@@ -3,9 +3,9 @@
   "repo": "wagtail/wagtail",
   "org": "wagtail",
   "language": "Python",
-  "stars": 20784,
+  "stars": 20902,
   "default_branch": "main",
-  "scanned_at": "2026-12-23T10:17:49Z",
+  "scanned_at": "2026-12-24T10:38:51Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -94,7 +94,7 @@
       "by_rule": {}
     },
     "2026-01": {
-      "total": 114,
+      "total": 115,
       "ai": 0,
       "automation": 4,
       "merges": 0,
@@ -187,10 +187,10 @@
       }
     },
     "2026-12": {
-      "total": 61,
+      "total": 69,
       "ai": 4,
       "automation": 0,
-      "merges": 0,
+      "merges": 1,
       "by_rule": {
         "claude_trailer": 3,
         "cursor": 1

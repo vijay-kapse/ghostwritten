@@ -3,9 +3,9 @@
   "repo": "OpenHands/OpenHands",
   "org": "OpenHands",
   "language": "TypeScript",
-  "stars": 95749,
+  "stars": 96255,
   "default_branch": "main",
-  "scanned_at": "2026-12-23T10:41:32Z",
+  "scanned_at": "2026-12-24T11:00:16Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -249,13 +249,13 @@
       }
     },
     "2026-12": {
-      "total": 190,
-      "ai": 91,
-      "automation": 124,
+      "total": 205,
+      "ai": 105,
+      "automation": 130,
       "merges": 0,
       "by_rule": {
-        "openhands": 51,
-        "claude_trailer": 48,
+        "openhands": 60,
+        "claude_trailer": 56,
         "codex_trailer": 3
       }
     }

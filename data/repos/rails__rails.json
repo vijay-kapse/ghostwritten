@@ -3,9 +3,9 @@
   "repo": "rails/rails",
   "org": "rails",
   "language": "Ruby",
-  "stars": 59096,
+  "stars": 59185,
   "default_branch": "main",
-  "scanned_at": "2026-12-23T10:37:20Z",
+  "scanned_at": "2026-12-24T10:56:12Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -198,12 +198,12 @@
       }
     },
     "2026-12": {
-      "total": 618,
-      "ai": 95,
+      "total": 686,
+      "ai": 104,
       "automation": 0,
-      "merges": 477,
+      "merges": 529,
       "by_rule": {
-        "claude_trailer": 89,
+        "claude_trailer": 98,
         "gemini": 6,
         "cursor": 1
       }

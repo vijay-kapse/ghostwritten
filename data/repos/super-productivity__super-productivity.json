@@ -3,9 +3,9 @@
   "repo": "super-productivity/super-productivity",
   "org": "super-productivity",
   "language": "TypeScript",
-  "stars": 24713,
+  "stars": 24900,
   "default_branch": "master",
-  "scanned_at": "2026-12-23T10:15:08Z",
+  "scanned_at": "2026-12-24T10:36:23Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -215,14 +215,14 @@
       }
     },
     "2026-12": {
-      "total": 347,
-      "ai": 154,
-      "automation": 9,
-      "merges": 6,
+      "total": 429,
+      "ai": 200,
+      "automation": 10,
+      "merges": 9,
       "by_rule": {
-        "claude_trailer": 149,
+        "claude_trailer": 191,
+        "cursor": 5,
         "copilot_trailer": 3,
-        "cursor": 1,
         "devin": 1
       }
     }

@@ -3,9 +3,9 @@
   "repo": "duckdb/duckdb",
   "org": "duckdb",
   "language": "C++",
-  "stars": 44049,
+  "stars": 44367,
   "default_branch": "main",
-  "scanned_at": "2026-12-23T10:40:02Z",
+  "scanned_at": "2026-12-24T10:58:50Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -194,7 +194,7 @@
       }
     },
     "2026-11": {
-      "total": 3189,
+      "total": 3190,
       "ai": 11,
       "automation": 0,
       "merges": 1432,
@@ -203,10 +203,10 @@
       }
     },
     "2026-12": {
-      "total": 2147,
+      "total": 2229,
       "ai": 2,
       "automation": 0,
-      "merges": 813,
+      "merges": 853,
       "by_rule": {
         "claude_trailer": 2
       }

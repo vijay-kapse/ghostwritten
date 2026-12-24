@@ -3,9 +3,9 @@
   "repo": "grpc-ecosystem/grpc-gateway",
   "org": "grpc-ecosystem",
   "language": "Go",
-  "stars": 20019,
+  "stars": 20023,
   "default_branch": "main",
-  "scanned_at": "2026-12-23T10:18:23Z",
+  "scanned_at": "2026-12-24T10:39:24Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -202,11 +202,12 @@
       }
     },
     "2026-12": {
-      "total": 64,
-      "ai": 1,
+      "total": 69,
+      "ai": 2,
       "automation": 71,
       "merges": 0,
       "by_rule": {
+        "claude_trailer": 1,
         "devin": 1
       }
     }

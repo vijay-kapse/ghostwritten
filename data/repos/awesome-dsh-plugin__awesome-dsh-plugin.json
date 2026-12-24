@@ -3,9 +3,9 @@
   "repo": "awesome-dsh-plugin/awesome-dsh-plugin",
   "org": "awesome-dsh-plugin",
   "language": "JavaScript",
-  "stars": 26772,
+  "stars": 27058,
   "default_branch": "main",
-  "scanned_at": "2026-12-23T10:16:50Z",
+  "scanned_at": "2026-12-24T10:37:56Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -60,17 +60,17 @@
       }
     },
     "2026-12": {
-      "total": 4599,
-      "ai": 50,
-      "automation": 386,
+      "total": 4851,
+      "ai": 53,
+      "automation": 388,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 37,
+        "claude_trailer": 39,
         "gemini": 5,
         "cursor": 4,
         "codex_trailer": 2,
-        "amp_factory": 1,
-        "copilot_trailer": 1
+        "copilot_trailer": 2,
+        "amp_factory": 1
       }
     }
   }

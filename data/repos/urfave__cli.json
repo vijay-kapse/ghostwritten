@@ -3,9 +3,9 @@
   "repo": "urfave/cli",
   "org": "urfave",
   "language": "Go",
-  "stars": 24338,
+  "stars": 24342,
   "default_branch": "main",
-  "scanned_at": "2026-12-23T10:50:24Z",
+  "scanned_at": "2026-12-24T11:08:21Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -189,12 +189,12 @@
       }
     },
     "2026-12": {
-      "total": 63,
-      "ai": 3,
+      "total": 104,
+      "ai": 4,
       "automation": 2,
-      "merges": 70,
+      "merges": 96,
       "by_rule": {
-        "claude_trailer": 2,
+        "claude_trailer": 3,
         "codex_trailer": 1
       }
     }

@@ -3,20 +3,20 @@
   "repo": "tangency-labs/solidcraft",
   "org": "tangency-labs",
   "language": "Rust",
-  "stars": 21960,
+  "stars": 22815,
   "default_branch": "main",
-  "scanned_at": "2026-12-23T10:26:23Z",
+  "scanned_at": "2026-12-24T10:46:43Z",
   "window_start": "2026-12-21",
   "complete": false,
   "months": {
     "2026-12": {
-      "total": 1294,
-      "ai": 1006,
+      "total": 2635,
+      "ai": 1893,
       "automation": 0,
-      "merges": 1606,
+      "merges": 2578,
       "by_rule": {
-        "claude_trailer": 929,
-        "codex_trailer": 65,
+        "claude_trailer": 1797,
+        "codex_trailer": 85,
         "copilot_trailer": 12
       }
     }

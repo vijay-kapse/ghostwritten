@@ -3,9 +3,9 @@
   "repo": "vega/vega",
   "org": "vega",
   "language": "JavaScript",
-  "stars": 12078,
+  "stars": 12086,
   "default_branch": "main",
-  "scanned_at": "2026-12-23T10:32:59Z",
+  "scanned_at": "2026-12-24T10:52:34Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -194,13 +194,14 @@
       }
     },
     "2026-12": {
-      "total": 28,
-      "ai": 3,
+      "total": 63,
+      "ai": 4,
       "automation": 3,
       "merges": 0,
       "by_rule": {
         "claude_trailer": 3,
-        "claude_generated": 2
+        "claude_generated": 2,
+        "copilot_trailer": 1
       }
     }
   }

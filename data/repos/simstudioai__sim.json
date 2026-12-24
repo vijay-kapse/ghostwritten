@@ -3,9 +3,9 @@
   "repo": "simstudioai/sim",
   "org": "simstudioai",
   "language": "TypeScript",
-  "stars": 30325,
+  "stars": 30364,
   "default_branch": "main",
-  "scanned_at": "2026-12-23T10:46:35Z",
+  "scanned_at": "2026-12-24T11:05:01Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -205,12 +205,12 @@
       }
     },
     "2026-12": {
-      "total": 1064,
-      "ai": 73,
+      "total": 1095,
+      "ai": 75,
       "automation": 6,
-      "merges": 24,
+      "merges": 25,
       "by_rule": {
-        "claude_trailer": 73
+        "claude_trailer": 75
       }
     }
   }

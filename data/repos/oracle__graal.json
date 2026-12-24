@@ -3,9 +3,9 @@
   "repo": "oracle/graal",
   "org": "oracle",
   "language": "Java",
-  "stars": 21775,
+  "stars": 21779,
   "default_branch": "master",
-  "scanned_at": "2026-12-23T10:17:05Z",
+  "scanned_at": "2026-12-24T10:38:12Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -152,7 +152,7 @@
       }
     },
     "2026-09": {
-      "total": 402,
+      "total": 403,
       "ai": 1,
       "automation": 0,
       "merges": 177,
@@ -179,12 +179,12 @@
       }
     },
     "2026-12": {
-      "total": 451,
-      "ai": 18,
+      "total": 481,
+      "ai": 24,
       "automation": 0,
-      "merges": 170,
+      "merges": 181,
       "by_rule": {
-        "claude_trailer": 18
+        "claude_trailer": 24
       }
     }
   }

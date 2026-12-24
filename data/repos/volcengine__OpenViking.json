@@ -3,9 +3,9 @@
   "repo": "volcengine/OpenViking",
   "org": "volcengine",
   "language": "Python",
-  "stars": 43789,
+  "stars": 44050,
   "default_branch": "main",
-  "scanned_at": "2026-12-23T10:40:21Z",
+  "scanned_at": "2026-12-24T10:59:15Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -118,12 +118,12 @@
       }
     },
     "2026-12": {
-      "total": 287,
-      "ai": 5,
+      "total": 309,
+      "ai": 8,
       "automation": 0,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 4,
+        "claude_trailer": 7,
         "copilot_trailer": 1
       }
     }

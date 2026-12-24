@@ -3,9 +3,9 @@
   "repo": "ImageMagick/ImageMagick",
   "org": "ImageMagick",
   "language": "C",
-  "stars": 18104,
+  "stars": 18150,
   "default_branch": "main",
-  "scanned_at": "2026-12-23T10:27:27Z",
+  "scanned_at": "2026-12-24T10:47:38Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -179,12 +179,13 @@
       "by_rule": {}
     },
     "2026-12": {
-      "total": 309,
-      "ai": 2,
+      "total": 332,
+      "ai": 3,
       "automation": 8,
       "merges": 0,
       "by_rule": {
-        "codex_trailer": 2
+        "codex_trailer": 2,
+        "claude_trailer": 1
       }
     }
   }

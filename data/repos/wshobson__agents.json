@@ -3,9 +3,9 @@
   "repo": "wshobson/agents",
   "org": "wshobson",
   "language": "Python",
-  "stars": 43866,
+  "stars": 44080,
   "default_branch": "main",
-  "scanned_at": "2026-12-23T10:40:14Z",
+  "scanned_at": "2026-12-24T10:59:08Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -157,12 +157,12 @@
       }
     },
     "2026-12": {
-      "total": 36,
-      "ai": 7,
+      "total": 54,
+      "ai": 11,
       "automation": 9,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 6,
+        "claude_trailer": 10,
         "cursor": 2
       }
     }

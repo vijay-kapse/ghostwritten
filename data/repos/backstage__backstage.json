@@ -3,9 +3,9 @@
   "repo": "backstage/backstage",
   "org": "backstage",
   "language": "TypeScript",
-  "stars": 35072,
+  "stars": 35118,
   "default_branch": "master",
-  "scanned_at": "2026-12-23T10:43:04Z",
+  "scanned_at": "2026-12-24T11:01:47Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -222,10 +222,10 @@
       }
     },
     "2026-11": {
-      "total": 608,
+      "total": 611,
       "ai": 183,
       "automation": 129,
-      "merges": 236,
+      "merges": 237,
       "by_rule": {
         "claude_trailer": 159,
         "claude_generated": 12,
@@ -236,12 +236,12 @@
       }
     },
     "2026-12": {
-      "total": 631,
-      "ai": 307,
+      "total": 641,
+      "ai": 310,
       "automation": 170,
-      "merges": 356,
+      "merges": 362,
       "by_rule": {
-        "claude_trailer": 294,
+        "claude_trailer": 297,
         "claude_generated": 72,
         "codex_trailer": 7,
         "copilot_trailer": 6,

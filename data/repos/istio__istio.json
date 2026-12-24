@@ -3,9 +3,9 @@
   "repo": "istio/istio",
   "org": "istio",
   "language": "Go",
-  "stars": 38601,
+  "stars": 38636,
   "default_branch": "master",
-  "scanned_at": "2026-12-23T10:41:34Z",
+  "scanned_at": "2026-12-24T11:00:20Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -196,13 +196,13 @@
       }
     },
     "2026-12": {
-      "total": 145,
-      "ai": 10,
+      "total": 168,
+      "ai": 12,
       "automation": 0,
       "merges": 0,
       "by_rule": {
+        "claude_trailer": 5,
         "copilot_trailer": 5,
-        "claude_trailer": 3,
         "cursor": 2
       }
     }

@@ -3,9 +3,9 @@
   "repo": "mikefarah/yq",
   "org": "mikefarah",
   "language": "Go",
-  "stars": 16472,
+  "stars": 16518,
   "default_branch": "master",
-  "scanned_at": "2026-12-23T10:29:46Z",
+  "scanned_at": "2026-12-24T10:49:44Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -186,12 +186,12 @@
       }
     },
     "2026-12": {
-      "total": 17,
-      "ai": 12,
+      "total": 32,
+      "ai": 26,
       "automation": 17,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 9,
+        "claude_trailer": 23,
         "copilot_trailer": 4
       }
     }

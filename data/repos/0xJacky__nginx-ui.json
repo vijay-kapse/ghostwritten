@@ -3,9 +3,9 @@
   "repo": "0xJacky/nginx-ui",
   "org": "0xJacky",
   "language": "Go",
-  "stars": 11971,
+  "stars": 11989,
   "default_branch": "dev",
-  "scanned_at": "2026-12-23T10:33:42Z",
+  "scanned_at": "2026-12-24T10:53:12Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -195,12 +195,12 @@
       }
     },
     "2026-12": {
-      "total": 166,
-      "ai": 127,
+      "total": 178,
+      "ai": 138,
       "automation": 16,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 124,
+        "claude_trailer": 135,
         "copilot_trailer": 4
       }
     }

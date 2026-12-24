@@ -3,9 +3,9 @@
   "repo": "quickwit-oss/quickwit",
   "org": "quickwit-oss",
   "language": "Rust",
-  "stars": 11874,
+  "stars": 11887,
   "default_branch": "main",
-  "scanned_at": "2026-12-23T10:33:39Z",
+  "scanned_at": "2026-12-24T10:53:08Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -190,12 +190,13 @@
       }
     },
     "2026-12": {
-      "total": 54,
-      "ai": 2,
+      "total": 57,
+      "ai": 3,
       "automation": 18,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 2
+        "claude_trailer": 2,
+        "cursor": 1
       }
     }
   }

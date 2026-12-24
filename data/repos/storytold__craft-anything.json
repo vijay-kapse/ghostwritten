@@ -3,9 +3,9 @@
   "repo": "storytold/craft-anything",
   "org": "storytold",
   "language": "Rust",
-  "stars": 53502,
+  "stars": 55502,
   "default_branch": "main",
-  "scanned_at": "2026-12-23T10:44:50Z",
+  "scanned_at": "2026-12-24T11:03:35Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -29,12 +29,12 @@
       }
     },
     "2026-12": {
-      "total": 275,
-      "ai": 86,
+      "total": 327,
+      "ai": 89,
       "automation": 13,
       "merges": 58,
       "by_rule": {
-        "claude_trailer": 86
+        "claude_trailer": 89
       }
     }
   }

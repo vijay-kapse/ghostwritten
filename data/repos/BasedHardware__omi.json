@@ -3,9 +3,9 @@
   "repo": "BasedHardware/omi",
   "org": "BasedHardware",
   "language": "Python",
-  "stars": 14193,
+  "stars": 14236,
   "default_branch": "main",
-  "scanned_at": "2026-12-23T10:23:38Z",
+  "scanned_at": "2026-12-24T10:44:08Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -231,12 +231,12 @@
       }
     },
     "2026-11": {
-      "total": 6538,
-      "ai": 2334,
+      "total": 6540,
+      "ai": 2336,
       "automation": 26,
-      "merges": 2715,
+      "merges": 2716,
       "by_rule": {
-        "claude_trailer": 2317,
+        "claude_trailer": 2319,
         "cursor": 8,
         "codex_trailer": 7,
         "gemini": 3,
@@ -244,15 +244,15 @@
       }
     },
     "2026-12": {
-      "total": 6689,
-      "ai": 2734,
-      "automation": 9,
-      "merges": 3662,
+      "total": 7339,
+      "ai": 3147,
+      "automation": 11,
+      "merges": 4016,
       "by_rule": {
-        "claude_trailer": 2690,
+        "claude_trailer": 3102,
         "cursor": 32,
         "codex_trailer": 7,
-        "devin": 5
+        "devin": 6
       }
     }
   }

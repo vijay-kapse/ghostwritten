@@ -3,9 +3,9 @@
   "repo": "markedjs/marked",
   "org": "markedjs",
   "language": "JavaScript",
-  "stars": 37367,
+  "stars": 37379,
   "default_branch": "master",
-  "scanned_at": "2026-12-23T10:42:05Z",
+  "scanned_at": "2026-12-24T11:00:50Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -188,13 +188,13 @@
       }
     },
     "2026-12": {
-      "total": 215,
-      "ai": 10,
+      "total": 217,
+      "ai": 11,
       "automation": 17,
       "merges": 3,
       "by_rule": {
         "claude_trailer": 6,
-        "codex_trailer": 4
+        "codex_trailer": 5
       }
     }
   }

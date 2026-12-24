@@ -3,9 +3,9 @@
   "repo": "grafana/loki",
   "org": "grafana",
   "language": "Go",
-  "stars": 29613,
+  "stars": 29677,
   "default_branch": "main",
-  "scanned_at": "2026-12-23T10:46:56Z",
+  "scanned_at": "2026-12-24T11:05:24Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -213,9 +213,9 @@
       }
     },
     "2026-12": {
-      "total": 195,
+      "total": 198,
       "ai": 29,
-      "automation": 64,
+      "automation": 65,
       "merges": 0,
       "by_rule": {
         "claude_trailer": 20,

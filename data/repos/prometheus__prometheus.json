@@ -3,9 +3,9 @@
   "repo": "prometheus/prometheus",
   "org": "prometheus",
   "language": "Go",
-  "stars": 68409,
+  "stars": 68420,
   "default_branch": "main",
-  "scanned_at": "2026-12-23T10:45:59Z",
+  "scanned_at": "2026-12-24T11:04:30Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -204,12 +204,12 @@
       }
     },
     "2026-12": {
-      "total": 182,
-      "ai": 1,
-      "automation": 14,
-      "merges": 74,
+      "total": 188,
+      "ai": 2,
+      "automation": 15,
+      "merges": 75,
       "by_rule": {
-        "claude_trailer": 1
+        "claude_trailer": 2
       }
     }
   }

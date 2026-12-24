@@ -3,9 +3,9 @@
   "repo": "espressif/arduino-esp32",
   "org": "espressif",
   "language": "C++",
-  "stars": 18008,
+  "stars": 18039,
   "default_branch": "master",
-  "scanned_at": "2026-12-23T10:27:34Z",
+  "scanned_at": "2026-12-24T10:47:43Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -222,13 +222,13 @@
       }
     },
     "2026-12": {
-      "total": 46,
-      "ai": 6,
+      "total": 54,
+      "ai": 8,
       "automation": 0,
       "merges": 0,
       "by_rule": {
+        "copilot_trailer": 4,
         "claude_trailer": 2,
-        "copilot_trailer": 2,
         "cursor": 2
       }
     }

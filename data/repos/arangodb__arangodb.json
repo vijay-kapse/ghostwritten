@@ -3,9 +3,9 @@
   "repo": "arangodb/arangodb",
   "org": "arangodb",
   "language": "C++",
-  "stars": 14315,
+  "stars": 14313,
   "default_branch": "devel",
-  "scanned_at": "2026-12-23T10:22:44Z",
+  "scanned_at": "2026-12-24T10:43:21Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -193,10 +193,10 @@
       "by_rule": {}
     },
     "2026-12": {
-      "total": 267,
+      "total": 270,
       "ai": 4,
-      "automation": 5,
-      "merges": 119,
+      "automation": 6,
+      "merges": 120,
       "by_rule": {
         "claude_trailer": 4
       }

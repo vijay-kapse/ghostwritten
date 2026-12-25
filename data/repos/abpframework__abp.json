@@ -5,7 +5,7 @@
   "language": "C#",
   "stars": 14482,
   "default_branch": "dev",
-  "scanned_at": "2026-12-24T10:43:07Z",
+  "scanned_at": "2026-12-25T10:49:37Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -228,12 +228,12 @@
       }
     },
     "2026-12": {
-      "total": 125,
-      "ai": 14,
-      "automation": 15,
-      "merges": 196,
+      "total": 139,
+      "ai": 20,
+      "automation": 20,
+      "merges": 211,
       "by_rule": {
-        "claude_trailer": 9,
+        "claude_trailer": 15,
         "cursor": 5
       }
     }

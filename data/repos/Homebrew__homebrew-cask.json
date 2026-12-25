@@ -5,15 +5,15 @@
   "language": "Ruby",
   "stars": 22360,
   "default_branch": "main",
-  "scanned_at": "2026-12-24T10:37:41Z",
+  "scanned_at": "2026-12-25T10:44:33Z",
   "window_start": "2026-08-31",
   "complete": false,
   "months": {
     "2026-08": {
-      "total": 621,
+      "total": 3018,
       "ai": 0,
       "automation": 0,
-      "merges": 148,
+      "merges": 151,
       "by_rule": {}
     },
     "2026-09": {
@@ -46,10 +46,10 @@
       }
     },
     "2026-12": {
-      "total": 7064,
+      "total": 7319,
       "ai": 24,
-      "automation": 3,
-      "merges": 6818,
+      "automation": 4,
+      "merges": 7068,
       "by_rule": {
         "claude_trailer": 23,
         "codex_trailer": 1

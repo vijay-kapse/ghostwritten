@@ -3,9 +3,9 @@
   "repo": "pytorch/pytorch",
   "org": "pytorch",
   "language": "Python",
-  "stars": 106065,
+  "stars": 106288,
   "default_branch": "main",
-  "scanned_at": "2026-12-23T10:39:40Z",
+  "scanned_at": "2026-12-25T10:41:16Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -238,13 +238,13 @@
       }
     },
     "2026-12": {
-      "total": 1437,
-      "ai": 170,
+      "total": 1505,
+      "ai": 185,
       "automation": 1,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 138,
-        "claude_generated": 68,
+        "claude_trailer": 152,
+        "claude_generated": 69,
         "cursor": 14
       }
     }

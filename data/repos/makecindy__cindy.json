@@ -5,26 +5,27 @@
   "language": "TypeScript",
   "stars": 11492,
   "default_branch": "main",
-  "scanned_at": "2026-12-26T10:09:57Z",
-  "window_start": "2026-11-23",
+  "scanned_at": "2026-12-27T10:24:53Z",
+  "window_start": "2026-11-18",
   "complete": false,
   "months": {
     "2026-11": {
-      "total": 1630,
-      "ai": 30,
+      "total": 3243,
+      "ai": 46,
       "automation": 0,
-      "merges": 632,
+      "merges": 1419,
       "by_rule": {
-        "claude_trailer": 30
+        "claude_trailer": 45,
+        "amp_factory": 1
       }
     },
     "2026-12": {
-      "total": 6617,
-      "ai": 54,
+      "total": 7176,
+      "ai": 56,
       "automation": 0,
       "merges": 22,
       "by_rule": {
-        "claude_trailer": 48,
+        "claude_trailer": 50,
         "amp_factory": 4,
         "devin": 2,
         "codex_trailer": 1,

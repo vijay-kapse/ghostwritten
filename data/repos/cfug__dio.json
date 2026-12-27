@@ -5,7 +5,7 @@
   "language": "Dart",
   "stars": 12836,
   "default_branch": "main",
-  "scanned_at": "2026-12-26T10:19:13Z",
+  "scanned_at": "2026-12-27T10:36:25Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -111,10 +111,10 @@
       }
     },
     "2026-05": {
-      "total": 9,
+      "total": 12,
       "ai": 4,
       "automation": 4,
-      "merges": 0,
+      "merges": 1,
       "by_rule": {
         "copilot_trailer": 3,
         "copilot_author": 2,
@@ -122,10 +122,10 @@
       }
     },
     "2026-06": {
-      "total": 10,
+      "total": 11,
       "ai": 4,
       "automation": 7,
-      "merges": 0,
+      "merges": 1,
       "by_rule": {
         "copilot_trailer": 4,
         "claude_trailer": 1
@@ -163,12 +163,13 @@
       }
     },
     "2026-10": {
-      "total": 4,
-      "ai": 3,
+      "total": 5,
+      "ai": 4,
       "automation": 3,
-      "merges": 0,
+      "merges": 1,
       "by_rule": {
-        "claude_trailer": 3
+        "claude_trailer": 3,
+        "codex_trailer": 1
       }
     },
     "2026-11": {
@@ -181,13 +182,13 @@
       }
     },
     "2026-12": {
-      "total": 9,
-      "ai": 7,
+      "total": 27,
+      "ai": 23,
       "automation": 7,
-      "merges": 34,
+      "merges": 48,
       "by_rule": {
-        "codex_trailer": 5,
-        "claude_trailer": 2
+        "codex_trailer": 14,
+        "claude_trailer": 9
       }
     }
   }

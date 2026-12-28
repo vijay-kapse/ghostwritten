@@ -5,7 +5,7 @@
   "language": "C",
   "stars": 25234,
   "default_branch": "main",
-  "scanned_at": "2026-12-27T10:57:12Z",
+  "scanned_at": "2026-12-28T12:17:44Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -191,20 +191,21 @@
       }
     },
     "2026-11": {
-      "total": 449,
+      "total": 450,
       "ai": 2,
       "automation": 0,
-      "merges": 398,
+      "merges": 401,
       "by_rule": {
         "cursor": 2
       }
     },
     "2026-12": {
-      "total": 232,
-      "ai": 1,
+      "total": 431,
+      "ai": 6,
       "automation": 0,
-      "merges": 184,
+      "merges": 368,
       "by_rule": {
+        "cursor": 5,
         "codex_trailer": 1
       }
     }

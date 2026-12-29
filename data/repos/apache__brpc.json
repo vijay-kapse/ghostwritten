@@ -5,7 +5,7 @@
   "language": "C++",
   "stars": 17662,
   "default_branch": "master",
-  "scanned_at": "2026-12-28T11:55:10Z",
+  "scanned_at": "2026-12-29T11:24:16Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -186,12 +186,13 @@
       "by_rule": {}
     },
     "2026-12": {
-      "total": 82,
-      "ai": 8,
+      "total": 88,
+      "ai": 9,
       "automation": 0,
       "merges": 1,
       "by_rule": {
         "claude_trailer": 7,
+        "copilot_trailer": 1,
         "cursor": 1
       }
     }

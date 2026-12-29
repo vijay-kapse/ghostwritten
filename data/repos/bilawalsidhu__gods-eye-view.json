@@ -5,7 +5,7 @@
   "language": "JavaScript",
   "stars": 70101,
   "default_branch": "main",
-  "scanned_at": "2026-12-28T12:04:05Z",
+  "scanned_at": "2026-12-29T11:32:54Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -42,10 +42,10 @@
       }
     },
     "2026-10": {
-      "total": 1288,
+      "total": 1290,
       "ai": 440,
       "automation": 3,
-      "merges": 861,
+      "merges": 865,
       "by_rule": {
         "claude_trailer": 430,
         "cursor": 8,
@@ -53,21 +53,21 @@
       }
     },
     "2026-11": {
-      "total": 2577,
+      "total": 2580,
       "ai": 136,
       "automation": 0,
-      "merges": 1141,
+      "merges": 1146,
       "by_rule": {
         "claude_trailer": 136
       }
     },
     "2026-12": {
-      "total": 2098,
-      "ai": 18,
+      "total": 2365,
+      "ai": 29,
       "automation": 0,
-      "merges": 1057,
+      "merges": 1179,
       "by_rule": {
-        "claude_trailer": 18
+        "claude_trailer": 29
       }
     }
   }

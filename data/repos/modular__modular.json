@@ -5,7 +5,7 @@
   "language": "Mojo",
   "stars": 30322,
   "default_branch": "main",
-  "scanned_at": "2026-12-29T11:42:34Z",
+  "scanned_at": "2026-12-30T11:20:49Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -213,13 +213,13 @@
       }
     },
     "2026-12": {
-      "total": 2099,
-      "ai": 51,
+      "total": 2214,
+      "ai": 55,
       "automation": 0,
-      "merges": 24,
+      "merges": 25,
       "by_rule": {
-        "cursor": 44,
-        "other_bot_agent": 5,
+        "cursor": 46,
+        "other_bot_agent": 7,
         "claude_trailer": 1,
         "copilot_trailer": 1
       }

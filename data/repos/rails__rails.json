@@ -5,7 +5,7 @@
   "language": "Ruby",
   "stars": 59185,
   "default_branch": "main",
-  "scanned_at": "2026-12-29T11:33:20Z",
+  "scanned_at": "2026-12-30T11:12:02Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -198,12 +198,12 @@
       }
     },
     "2026-12": {
-      "total": 830,
-      "ai": 130,
+      "total": 858,
+      "ai": 136,
       "automation": 0,
-      "merges": 645,
+      "merges": 671,
       "by_rule": {
-        "claude_trailer": 124,
+        "claude_trailer": 130,
         "gemini": 6,
         "cursor": 1
       }

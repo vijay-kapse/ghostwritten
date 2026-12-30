@@ -5,19 +5,18 @@
   "language": "Rust",
   "stars": 22815,
   "default_branch": "main",
-  "scanned_at": "2026-12-29T11:22:54Z",
-  "window_start": "2026-12-23",
+  "scanned_at": "2026-12-30T11:02:31Z",
+  "window_start": "2026-12-28",
   "complete": false,
   "months": {
     "2026-12": {
-      "total": 7321,
-      "ai": 5116,
+      "total": 1344,
+      "ai": 1001,
       "automation": 0,
-      "merges": 5929,
+      "merges": 1556,
       "by_rule": {
-        "claude_trailer": 5044,
-        "codex_trailer": 71,
-        "openhands": 1
+        "claude_trailer": 994,
+        "codex_trailer": 7
       }
     }
   }

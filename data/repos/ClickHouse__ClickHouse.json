@@ -5,18 +5,18 @@
   "language": "C++",
   "stars": 51755,
   "default_branch": "master",
-  "scanned_at": "2026-12-29T11:34:28Z",
-  "window_start": "2026-05-27",
+  "scanned_at": "2026-12-30T11:13:05Z",
+  "window_start": "2026-05-19",
   "complete": false,
   "months": {
     "2026-05": {
-      "total": 611,
-      "ai": 256,
-      "automation": 0,
-      "merges": 319,
+      "total": 2152,
+      "ai": 604,
+      "automation": 2,
+      "merges": 1076,
       "by_rule": {
-        "claude_trailer": 251,
-        "cursor": 5
+        "claude_trailer": 593,
+        "cursor": 11
       }
     },
     "2026-06": {
@@ -55,12 +55,12 @@
       }
     },
     "2026-09": {
-      "total": 12066,
-      "ai": 5635,
+      "total": 12091,
+      "ai": 5637,
       "automation": 93,
-      "merges": 6610,
+      "merges": 6616,
       "by_rule": {
-        "claude_trailer": 5553,
+        "claude_trailer": 5555,
         "cursor": 66,
         "amp_factory": 7,
         "copilot_trailer": 7,
@@ -68,36 +68,36 @@
       }
     },
     "2026-10": {
-      "total": 10785,
-      "ai": 7473,
+      "total": 10790,
+      "ai": 7478,
       "automation": 53,
-      "merges": 6316,
+      "merges": 6318,
       "by_rule": {
-        "claude_trailer": 7424,
+        "claude_trailer": 7429,
         "cursor": 38,
         "copilot_trailer": 10,
         "copilot_author": 1
       }
     },
     "2026-11": {
-      "total": 12424,
-      "ai": 8501,
+      "total": 12444,
+      "ai": 8516,
       "automation": 363,
-      "merges": 6719,
+      "merges": 6730,
       "by_rule": {
-        "claude_trailer": 8406,
+        "claude_trailer": 8421,
         "cursor": 92,
         "copilot_trailer": 3,
         "devin": 1
       }
     },
     "2026-12": {
-      "total": 11672,
-      "ai": 7851,
+      "total": 12079,
+      "ai": 8105,
       "automation": 554,
-      "merges": 8718,
+      "merges": 8942,
       "by_rule": {
-        "claude_trailer": 7803,
+        "claude_trailer": 8057,
         "cursor": 50,
         "codex_trailer": 1
       }

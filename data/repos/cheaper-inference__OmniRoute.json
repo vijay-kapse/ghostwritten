@@ -5,33 +5,42 @@
   "language": "TypeScript",
   "stars": 96008,
   "default_branch": "release/v3.8.57",
-  "scanned_at": "2026-12-29T11:39:46Z",
-  "window_start": "2026-10-17",
+  "scanned_at": "2026-12-30T11:18:02Z",
+  "window_start": "2026-09-19",
   "complete": false,
   "months": {
-    "2026-10": {
-      "total": 1171,
+    "2026-09": {
+      "total": 671,
       "ai": 1,
-      "automation": 10,
-      "merges": 175,
+      "automation": 11,
+      "merges": 12,
+      "by_rule": {
+        "claude_trailer": 1
+      }
+    },
+    "2026-10": {
+      "total": 2413,
+      "ai": 1,
+      "automation": 27,
+      "merges": 225,
       "by_rule": {
         "claude_trailer": 1
       }
     },
     "2026-11": {
-      "total": 4875,
+      "total": 4986,
       "ai": 5,
-      "automation": 24,
-      "merges": 2308,
+      "automation": 25,
+      "merges": 2336,
       "by_rule": {
         "cursor": 5
       }
     },
     "2026-12": {
-      "total": 5761,
+      "total": 6203,
       "ai": 1,
       "automation": 23,
-      "merges": 3443,
+      "merges": 3802,
       "by_rule": {
         "cursor": 1
       }

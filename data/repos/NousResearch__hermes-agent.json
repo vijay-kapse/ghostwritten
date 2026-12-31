@@ -3,20 +3,20 @@
   "repo": "NousResearch/hermes-agent",
   "org": "NousResearch",
   "language": "Python",
-  "stars": 275859,
+  "stars": 278467,
   "default_branch": "main",
-  "scanned_at": "2026-12-30T10:51:34Z",
-  "window_start": "2026-09-21",
+  "scanned_at": "2026-12-31T11:12:06Z",
+  "window_start": "2026-09-19",
   "complete": false,
   "months": {
     "2026-09": {
-      "total": 5845,
-      "ai": 71,
-      "automation": 61,
-      "merges": 249,
+      "total": 7165,
+      "ai": 86,
+      "automation": 62,
+      "merges": 328,
       "by_rule": {
-        "claude_trailer": 47,
-        "cursor": 21,
+        "claude_trailer": 58,
+        "cursor": 25,
         "codex_trailer": 2,
         "devin": 1
       }
@@ -51,12 +51,12 @@
       }
     },
     "2026-12": {
-      "total": 19841,
-      "ai": 460,
-      "automation": 19,
-      "merges": 743,
+      "total": 21276,
+      "ai": 465,
+      "automation": 20,
+      "merges": 864,
       "by_rule": {
-        "claude_trailer": 453,
+        "claude_trailer": 458,
         "codex_trailer": 5,
         "cursor": 2,
         "copilot_trailer": 1

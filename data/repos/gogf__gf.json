@@ -3,9 +3,9 @@
   "repo": "gogf/gf",
   "org": "gogf",
   "language": "Go",
-  "stars": 13345,
+  "stars": 13351,
   "default_branch": "master",
-  "scanned_at": "2026-12-30T11:01:23Z",
+  "scanned_at": "2026-12-31T11:21:21Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -185,12 +185,13 @@
       }
     },
     "2026-12": {
-      "total": 70,
-      "ai": 2,
+      "total": 72,
+      "ai": 3,
       "automation": 9,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 1,
+        "claude_trailer": 2,
+        "claude_generated": 1,
         "copilot_trailer": 1
       }
     }

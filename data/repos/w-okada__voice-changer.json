@@ -3,19 +3,19 @@
   "repo": "w-okada/voice-changer",
   "org": "w-okada",
   "language": "Rust",
-  "stars": 21703,
+  "stars": 21805,
   "default_branch": "v.3",
-  "scanned_at": "2026-12-30T10:54:15Z",
+  "scanned_at": "2026-12-31T11:14:53Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
     "2026-12": {
-      "total": 49,
-      "ai": 1,
+      "total": 50,
+      "ai": 2,
       "automation": 0,
-      "merges": 10,
+      "merges": 11,
       "by_rule": {
-        "claude_trailer": 1
+        "claude_trailer": 2
       }
     }
   }

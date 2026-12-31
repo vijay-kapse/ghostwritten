@@ -3,9 +3,9 @@
   "repo": "getsops/sops",
   "org": "getsops",
   "language": "Go",
-  "stars": 24138,
+  "stars": 24199,
   "default_branch": "main",
-  "scanned_at": "2026-12-30T11:24:51Z",
+  "scanned_at": "2026-12-31T11:43:59Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -174,10 +174,10 @@
       "by_rule": {}
     },
     "2026-12": {
-      "total": 102,
+      "total": 129,
       "ai": 41,
       "automation": 5,
-      "merges": 159,
+      "merges": 182,
       "by_rule": {
         "claude_trailer": 41
       }

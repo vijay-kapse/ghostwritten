@@ -3,9 +3,9 @@
   "repo": "opensandbox-group/OpenSandbox",
   "org": "opensandbox-group",
   "language": "Go",
-  "stars": 18603,
+  "stars": 18716,
   "default_branch": "main",
-  "scanned_at": "2026-12-30T11:05:17Z",
+  "scanned_at": "2026-12-31T11:24:55Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -137,13 +137,13 @@
       }
     },
     "2026-12": {
-      "total": 1004,
-      "ai": 41,
+      "total": 1049,
+      "ai": 44,
       "automation": 4,
       "merges": 338,
       "by_rule": {
-        "claude_trailer": 28,
-        "copilot_trailer": 7,
+        "claude_trailer": 29,
+        "copilot_trailer": 9,
         "cursor": 5,
         "codex_trailer": 1
       }

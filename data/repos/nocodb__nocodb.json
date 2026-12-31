@@ -3,9 +3,9 @@
   "repo": "nocodb/nocodb",
   "org": "nocodb",
   "language": "TypeScript",
-  "stars": 65816,
+  "stars": 65869,
   "default_branch": "develop",
-  "scanned_at": "2026-12-30T11:11:28Z",
+  "scanned_at": "2026-12-31T11:30:44Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -206,12 +206,12 @@
       }
     },
     "2026-12": {
-      "total": 231,
-      "ai": 19,
+      "total": 240,
+      "ai": 26,
       "automation": 1,
-      "merges": 89,
+      "merges": 92,
       "by_rule": {
-        "claude_trailer": 19
+        "claude_trailer": 26
       }
     }
   }

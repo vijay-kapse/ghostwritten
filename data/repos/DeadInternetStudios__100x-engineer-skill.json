@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "repo": "DeadInternetStudios/100x-engineer-skill",
+  "org": "DeadInternetStudios",
+  "language": "JavaScript",
+  "stars": 12833,
+  "default_branch": "main",
+  "scanned_at": "2026-12-31T11:10:23Z",
+  "window_start": "2025-01-01",
+  "complete": true,
+  "months": {
+    "2026-11": {
+      "total": 125,
+      "ai": 46,
+      "automation": 1,
+      "merges": 12,
+      "by_rule": {
+        "claude_trailer": 46
+      }
+    },
+    "2026-12": {
+      "total": 184,
+      "ai": 15,
+      "automation": 11,
+      "merges": 100,
+      "by_rule": {
+        "claude_trailer": 12,
+        "cursor": 3
+      }
+    }
+  }
+}

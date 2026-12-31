@@ -3,9 +3,9 @@
   "repo": "aws/aws-cdk",
   "org": "aws",
   "language": "TypeScript",
-  "stars": 13006,
+  "stars": 13030,
   "default_branch": "main",
-  "scanned_at": "2026-12-30T11:02:08Z",
+  "scanned_at": "2026-12-31T11:22:06Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -179,10 +179,10 @@
       }
     },
     "2026-12": {
-      "total": 168,
+      "total": 175,
       "ai": 2,
       "automation": 4,
-      "merges": 10,
+      "merges": 13,
       "by_rule": {
         "claude_generated": 2
       }

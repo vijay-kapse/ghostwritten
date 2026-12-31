@@ -3,9 +3,9 @@
   "repo": "jaegertracing/jaeger",
   "org": "jaegertracing",
   "language": "Go",
-  "stars": 23582,
+  "stars": 23585,
   "default_branch": "main",
-  "scanned_at": "2026-12-30T10:52:22Z",
+  "scanned_at": "2026-12-31T11:13:01Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -227,13 +227,13 @@
       }
     },
     "2026-12": {
-      "total": 168,
-      "ai": 120,
+      "total": 169,
+      "ai": 121,
       "automation": 14,
       "merges": 0,
       "by_rule": {
-        "claude_generated": 119,
-        "claude_trailer": 117,
+        "claude_generated": 120,
+        "claude_trailer": 118,
         "copilot_trailer": 1
       }
     }

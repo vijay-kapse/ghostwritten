@@ -3,9 +3,9 @@
   "repo": "zulip/zulip",
   "org": "zulip",
   "language": "Python",
-  "stars": 26547,
+  "stars": 26587,
   "default_branch": "main",
-  "scanned_at": "2026-12-30T11:23:13Z",
+  "scanned_at": "2026-12-31T11:42:29Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -191,12 +191,12 @@
       }
     },
     "2026-12": {
-      "total": 370,
-      "ai": 268,
+      "total": 373,
+      "ai": 270,
       "automation": 0,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 268
+        "claude_trailer": 270
       }
     }
   }

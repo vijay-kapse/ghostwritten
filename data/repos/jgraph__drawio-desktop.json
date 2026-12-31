@@ -3,9 +3,9 @@
   "repo": "jgraph/drawio-desktop",
   "org": "jgraph",
   "language": "JavaScript",
-  "stars": 64599,
+  "stars": 64691,
   "default_branch": "dev",
-  "scanned_at": "2026-12-30T11:11:39Z",
+  "scanned_at": "2026-12-31T11:30:54Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -191,11 +191,13 @@
       }
     },
     "2026-12": {
-      "total": 4,
-      "ai": 0,
+      "total": 5,
+      "ai": 1,
       "automation": 0,
       "merges": 0,
-      "by_rule": {}
+      "by_rule": {
+        "claude_trailer": 1
+      }
     }
   }
 }

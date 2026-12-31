@@ -3,9 +3,9 @@
   "repo": "air-verse/air",
   "org": "air-verse",
   "language": "Go",
-  "stars": 24212,
+  "stars": 24215,
   "default_branch": "master",
-  "scanned_at": "2026-12-30T11:24:45Z",
+  "scanned_at": "2026-12-31T11:43:54Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -105,12 +105,12 @@
       "by_rule": {}
     },
     "2026-12": {
-      "total": 51,
-      "ai": 7,
+      "total": 71,
+      "ai": 15,
       "automation": 1,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 7
+        "claude_trailer": 15
       }
     }
   }

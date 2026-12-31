@@ -3,19 +3,20 @@
   "repo": "NixOS/nixpkgs",
   "org": "NixOS",
   "language": "Nix",
-  "stars": 27332,
+  "stars": 27472,
   "default_branch": "master",
-  "scanned_at": "2026-12-30T11:23:02Z",
-  "window_start": "2026-06-26",
+  "scanned_at": "2026-12-31T11:42:16Z",
+  "window_start": "2026-06-22",
   "complete": false,
   "months": {
     "2026-06": {
-      "total": 1578,
-      "ai": 2,
-      "automation": 1,
-      "merges": 1359,
+      "total": 2847,
+      "ai": 5,
+      "automation": 2,
+      "merges": 2389,
       "by_rule": {
-        "claude_trailer": 2
+        "claude_trailer": 4,
+        "cursor": 1
       }
     },
     "2026-07": {
@@ -48,7 +49,7 @@
       }
     },
     "2026-10": {
-      "total": 15778,
+      "total": 15780,
       "ai": 41,
       "automation": 16,
       "merges": 9684,
@@ -58,7 +59,7 @@
       }
     },
     "2026-11": {
-      "total": 14980,
+      "total": 14983,
       "ai": 24,
       "automation": 12,
       "merges": 10504,
@@ -69,12 +70,12 @@
       }
     },
     "2026-12": {
-      "total": 10771,
-      "ai": 23,
+      "total": 11115,
+      "ai": 24,
       "automation": 7,
-      "merges": 8308,
+      "merges": 8583,
       "by_rule": {
-        "claude_trailer": 23
+        "claude_trailer": 24
       }
     }
   }

@@ -3,9 +3,9 @@
   "repo": "github/gitignore",
   "org": "github",
   "language": null,
-  "stars": 176670,
+  "stars": 176957,
   "default_branch": "main",
-  "scanned_at": "2026-12-30T11:11:16Z",
+  "scanned_at": "2026-12-31T11:30:31Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -182,12 +182,13 @@
       }
     },
     "2026-12": {
-      "total": 13,
-      "ai": 2,
+      "total": 26,
+      "ai": 3,
       "automation": 0,
-      "merges": 12,
+      "merges": 25,
       "by_rule": {
-        "copilot_trailer": 2
+        "copilot_trailer": 2,
+        "claude_trailer": 1
       }
     }
   }

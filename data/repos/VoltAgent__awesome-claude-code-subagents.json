@@ -3,9 +3,9 @@
   "repo": "VoltAgent/awesome-claude-code-subagents",
   "org": "VoltAgent",
   "language": "Shell",
-  "stars": 27494,
+  "stars": 27622,
   "default_branch": "main",
-  "scanned_at": "2026-12-30T11:22:36Z",
+  "scanned_at": "2026-12-31T11:41:46Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -150,11 +150,13 @@
       "by_rule": {}
     },
     "2026-12": {
-      "total": 4,
-      "ai": 0,
+      "total": 29,
+      "ai": 1,
       "automation": 0,
-      "merges": 14,
-      "by_rule": {}
+      "merges": 33,
+      "by_rule": {
+        "claude_trailer": 1
+      }
     }
   }
 }

@@ -3,9 +3,9 @@
   "repo": "Thysrael/Horizon",
   "org": "Thysrael",
   "language": "Python",
-  "stars": 16537,
+  "stars": 24790,
   "default_branch": "main",
-  "scanned_at": "2026-12-30T11:19:24Z",
+  "scanned_at": "2026-12-31T11:38:41Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -93,12 +93,12 @@
       }
     },
     "2026-12": {
-      "total": 242,
-      "ai": 44,
+      "total": 289,
+      "ai": 48,
       "automation": 1,
-      "merges": 1,
+      "merges": 9,
       "by_rule": {
-        "claude_trailer": 42,
+        "claude_trailer": 46,
         "codex_trailer": 1,
         "devin": 1
       }

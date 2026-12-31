@@ -3,9 +3,9 @@
   "repo": "apache/superset",
   "org": "apache",
   "language": "Python",
-  "stars": 76105,
+  "stars": 76158,
   "default_branch": "master",
-  "scanned_at": "2026-12-30T11:20:00Z",
+  "scanned_at": "2026-12-31T11:39:22Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -230,15 +230,15 @@
       }
     },
     "2026-12": {
-      "total": 1306,
-      "ai": 755,
-      "automation": 131,
+      "total": 1452,
+      "ai": 811,
+      "automation": 141,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 738,
-        "cursor": 12,
+        "claude_trailer": 791,
+        "cursor": 14,
+        "amp_factory": 3,
         "copilot_trailer": 3,
-        "amp_factory": 2,
         "devin": 2,
         "codex_trailer": 1
       }

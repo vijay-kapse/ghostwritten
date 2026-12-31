@@ -3,9 +3,9 @@
   "repo": "promptfoo/promptfoo",
   "org": "promptfoo",
   "language": "TypeScript",
-  "stars": 28796,
+  "stars": 29084,
   "default_branch": "main",
-  "scanned_at": "2026-12-30T11:22:34Z",
+  "scanned_at": "2026-12-31T11:41:44Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -237,13 +237,14 @@
       }
     },
     "2026-12": {
-      "total": 497,
-      "ai": 30,
-      "automation": 184,
+      "total": 527,
+      "ai": 33,
+      "automation": 188,
       "merges": 0,
       "by_rule": {
         "codex_trailer": 21,
-        "claude_trailer": 10
+        "claude_trailer": 12,
+        "cursor": 1
       }
     }
   }

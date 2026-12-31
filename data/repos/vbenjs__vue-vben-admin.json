@@ -3,9 +3,9 @@
   "repo": "vbenjs/vue-vben-admin",
   "org": "vbenjs",
   "language": "TypeScript",
-  "stars": 33972,
+  "stars": 34005,
   "default_branch": "main",
-  "scanned_at": "2026-12-30T11:17:38Z",
+  "scanned_at": "2026-12-31T11:37:02Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -187,11 +187,13 @@
       }
     },
     "2026-12": {
-      "total": 26,
-      "ai": 0,
+      "total": 31,
+      "ai": 1,
       "automation": 0,
       "merges": 0,
-      "by_rule": {}
+      "by_rule": {
+        "claude_trailer": 1
+      }
     }
   }
 }

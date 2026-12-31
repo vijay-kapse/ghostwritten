@@ -3,9 +3,9 @@
   "repo": "raspberrypi/linux",
   "org": "raspberrypi",
   "language": "C",
-  "stars": 13428,
+  "stars": 13449,
   "default_branch": "rpi-6.18.y",
-  "scanned_at": "2026-12-30T11:01:19Z",
+  "scanned_at": "2026-12-31T11:21:17Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -175,10 +175,10 @@
       }
     },
     "2026-12": {
-      "total": 2371,
+      "total": 2714,
       "ai": 5,
       "automation": 0,
-      "merges": 4,
+      "merges": 5,
       "by_rule": {
         "claude_trailer": 5
       }

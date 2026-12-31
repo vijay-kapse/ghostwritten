@@ -3,9 +3,9 @@
   "repo": "huggingface/transformers",
   "org": "huggingface",
   "language": "Python",
-  "stars": 170190,
+  "stars": 170554,
   "default_branch": "main",
-  "scanned_at": "2026-12-30T11:11:17Z",
+  "scanned_at": "2026-12-31T11:30:32Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -225,14 +225,15 @@
       }
     },
     "2026-12": {
-      "total": 397,
-      "ai": 77,
+      "total": 407,
+      "ai": 79,
       "automation": 11,
       "merges": 0,
       "by_rule": {
         "claude_trailer": 75,
-        "codex_trailer": 2,
-        "claude_generated": 1
+        "codex_trailer": 3,
+        "claude_generated": 1,
+        "copilot_trailer": 1
       }
     }
   }

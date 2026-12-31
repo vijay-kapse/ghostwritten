@@ -3,9 +3,9 @@
   "repo": "code-yeongyu/oh-my-openagent",
   "org": "code-yeongyu",
   "language": "TypeScript",
-  "stars": 71631,
+  "stars": 71677,
   "default_branch": "dev",
-  "scanned_at": "2026-12-30T11:20:13Z",
+  "scanned_at": "2026-12-31T11:39:34Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -132,12 +132,13 @@
       }
     },
     "2026-12": {
-      "total": 4159,
-      "ai": 63,
+      "total": 4286,
+      "ai": 66,
       "automation": 49,
-      "merges": 3628,
+      "merges": 3725,
       "by_rule": {
-        "claude_trailer": 63
+        "claude_trailer": 63,
+        "cursor": 3
       }
     }
   }

@@ -3,9 +3,9 @@
   "repo": "anomalyco/opencode",
   "org": "anomalyco",
   "language": "Rust",
-  "stars": 235807,
+  "stars": 238166,
   "default_branch": "dev",
-  "scanned_at": "2026-12-30T11:11:07Z",
+  "scanned_at": "2026-12-31T11:30:20Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -191,9 +191,9 @@
       }
     },
     "2026-12": {
-      "total": 5500,
+      "total": 5576,
       "ai": 1,
-      "automation": 326,
+      "automation": 352,
       "merges": 1,
       "by_rule": {
         "claude_trailer": 1

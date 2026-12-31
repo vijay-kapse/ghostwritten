@@ -3,9 +3,9 @@
   "repo": "actions/runner-images",
   "org": "actions",
   "language": "PowerShell",
-  "stars": 13670,
+  "stars": 13682,
   "default_branch": "main",
-  "scanned_at": "2026-12-30T11:00:51Z",
+  "scanned_at": "2026-12-31T11:20:51Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -199,12 +199,12 @@
       }
     },
     "2026-12": {
-      "total": 46,
-      "ai": 7,
+      "total": 49,
+      "ai": 9,
       "automation": 41,
-      "merges": 15,
+      "merges": 16,
       "by_rule": {
-        "copilot_trailer": 7
+        "copilot_trailer": 9
       }
     }
   }

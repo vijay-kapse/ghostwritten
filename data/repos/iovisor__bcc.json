@@ -3,9 +3,9 @@
   "repo": "iovisor/bcc",
   "org": "iovisor",
   "language": "C",
-  "stars": 22794,
+  "stars": 22798,
   "default_branch": "master",
-  "scanned_at": "2026-12-30T10:52:51Z",
+  "scanned_at": "2026-12-31T11:13:31Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -175,11 +175,13 @@
       "by_rule": {}
     },
     "2026-12": {
-      "total": 7,
-      "ai": 0,
+      "total": 9,
+      "ai": 1,
       "automation": 0,
       "merges": 0,
-      "by_rule": {}
+      "by_rule": {
+        "copilot_trailer": 1
+      }
     }
   }
 }

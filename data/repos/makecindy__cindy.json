@@ -3,19 +3,20 @@
   "repo": "makecindy/cindy",
   "org": "makecindy",
   "language": "TypeScript",
-  "stars": 11492,
+  "stars": 11880,
   "default_branch": "main",
-  "scanned_at": "2026-12-30T10:51:22Z",
-  "window_start": "2026-10-30",
+  "scanned_at": "2026-12-31T11:11:53Z",
+  "window_start": "2026-10-22",
   "complete": false,
   "months": {
     "2026-10": {
-      "total": 536,
-      "ai": 3,
+      "total": 2197,
+      "ai": 5,
       "automation": 0,
-      "merges": 353,
+      "merges": 1292,
       "by_rule": {
-        "cursor": 3
+        "cursor": 3,
+        "claude_trailer": 2
       }
     },
     "2026-11": {
@@ -31,12 +32,12 @@
       }
     },
     "2026-12": {
-      "total": 8308,
-      "ai": 59,
+      "total": 8665,
+      "ai": 62,
       "automation": 0,
       "merges": 22,
       "by_rule": {
-        "claude_trailer": 52,
+        "claude_trailer": 55,
         "amp_factory": 4,
         "devin": 2,
         "codex_trailer": 1,

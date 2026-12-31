@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "repo": "PopostAI/popost",
+  "org": "PopostAI",
+  "language": "TypeScript",
+  "stars": 13880,
+  "default_branch": "main",
+  "scanned_at": "2026-12-31T11:10:17Z",
+  "window_start": "2025-01-01",
+  "complete": true,
+  "months": {
+    "2026-11": {
+      "total": 171,
+      "ai": 125,
+      "automation": 0,
+      "merges": 50,
+      "by_rule": {
+        "claude_trailer": 125
+      }
+    },
+    "2026-12": {
+      "total": 289,
+      "ai": 239,
+      "automation": 0,
+      "merges": 65,
+      "by_rule": {
+        "claude_trailer": 239
+      }
+    }
+  }
+}

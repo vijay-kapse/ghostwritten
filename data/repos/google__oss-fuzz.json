@@ -3,9 +3,9 @@
   "repo": "google/oss-fuzz",
   "org": "google",
   "language": "Shell",
-  "stars": 13050,
+  "stars": 13075,
   "default_branch": "master",
-  "scanned_at": "2026-12-30T11:02:33Z",
+  "scanned_at": "2026-12-31T11:22:31Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -181,12 +181,12 @@
       }
     },
     "2026-12": {
-      "total": 91,
-      "ai": 1,
+      "total": 98,
+      "ai": 3,
       "automation": 0,
       "merges": 0,
       "by_rule": {
-        "claude_generated": 1
+        "claude_generated": 3
       }
     }
   }

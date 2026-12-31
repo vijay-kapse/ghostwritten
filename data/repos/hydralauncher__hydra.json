@@ -3,9 +3,9 @@
   "repo": "hydralauncher/hydra",
   "org": "hydralauncher",
   "language": "Rust",
-  "stars": 18139,
+  "stars": 18188,
   "default_branch": "main",
-  "scanned_at": "2026-12-30T11:03:49Z",
+  "scanned_at": "2026-12-31T11:23:38Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -188,12 +188,12 @@
       }
     },
     "2026-12": {
-      "total": 528,
-      "ai": 414,
+      "total": 562,
+      "ai": 442,
       "automation": 4,
-      "merges": 167,
+      "merges": 178,
       "by_rule": {
-        "claude_trailer": 414
+        "claude_trailer": 442
       }
     }
   }

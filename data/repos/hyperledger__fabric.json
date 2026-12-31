@@ -3,9 +3,9 @@
   "repo": "hyperledger/fabric",
   "org": "hyperledger",
   "language": "Go",
-  "stars": 16799,
+  "stars": 16798,
   "default_branch": "main",
-  "scanned_at": "2026-12-30T11:04:49Z",
+  "scanned_at": "2026-12-31T11:24:31Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -175,9 +175,9 @@
       }
     },
     "2026-12": {
-      "total": 39,
+      "total": 45,
       "ai": 1,
-      "automation": 0,
+      "automation": 1,
       "merges": 0,
       "by_rule": {
         "claude_trailer": 1

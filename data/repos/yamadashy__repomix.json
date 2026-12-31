@@ -3,9 +3,9 @@
   "repo": "yamadashy/repomix",
   "org": "yamadashy",
   "language": "TypeScript",
-  "stars": 30102,
+  "stars": 30241,
   "default_branch": "main",
-  "scanned_at": "2026-12-30T11:21:10Z",
+  "scanned_at": "2026-12-31T11:40:30Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -223,13 +223,13 @@
       }
     },
     "2026-12": {
-      "total": 548,
-      "ai": 543,
+      "total": 659,
+      "ai": 651,
       "automation": 40,
-      "merges": 178,
+      "merges": 227,
       "by_rule": {
-        "codex_trailer": 322,
-        "claude_trailer": 223
+        "codex_trailer": 381,
+        "claude_trailer": 272
       }
     }
   }

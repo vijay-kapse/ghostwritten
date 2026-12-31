@@ -3,9 +3,9 @@
   "repo": "siteboon/claudecodeui",
   "org": "siteboon",
   "language": "TypeScript",
-  "stars": 15113,
+  "stars": 15181,
   "default_branch": "main",
-  "scanned_at": "2026-12-30T10:58:45Z",
+  "scanned_at": "2026-12-31T11:19:10Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -166,12 +166,13 @@
       }
     },
     "2026-12": {
-      "total": 94,
-      "ai": 4,
+      "total": 96,
+      "ai": 5,
       "automation": 0,
       "merges": 3,
       "by_rule": {
-        "claude_trailer": 4
+        "claude_trailer": 5,
+        "copilot_trailer": 1
       }
     }
   }

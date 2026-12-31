@@ -3,9 +3,9 @@
   "repo": "dotnet/core",
   "org": "dotnet",
   "language": "PowerShell",
-  "stars": 22076,
+  "stars": 22085,
   "default_branch": "main",
-  "scanned_at": "2026-12-30T10:53:50Z",
+  "scanned_at": "2026-12-31T11:14:26Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -216,7 +216,7 @@
     "2026-12": {
       "total": 1,
       "ai": 1,
-      "automation": 0,
+      "automation": 1,
       "merges": 0,
       "by_rule": {
         "copilot_trailer": 1

@@ -3,9 +3,9 @@
   "repo": "numpy/numpy",
   "org": "numpy",
   "language": "Python",
-  "stars": 33748,
+  "stars": 33801,
   "default_branch": "main",
-  "scanned_at": "2026-12-30T11:18:11Z",
+  "scanned_at": "2026-12-31T11:37:29Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -194,12 +194,12 @@
       }
     },
     "2026-12": {
-      "total": 110,
-      "ai": 1,
-      "automation": 4,
-      "merges": 13,
+      "total": 120,
+      "ai": 2,
+      "automation": 5,
+      "merges": 15,
       "by_rule": {
-        "claude_trailer": 1
+        "claude_trailer": 2
       }
     }
   }

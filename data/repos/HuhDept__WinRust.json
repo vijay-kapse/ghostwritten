@@ -3,9 +3,9 @@
   "repo": "HuhDept/WinRust",
   "org": "HuhDept",
   "language": "Rust",
-  "stars": 12290,
+  "stars": 21462,
   "default_branch": "main",
-  "scanned_at": "2026-12-30T10:51:07Z",
+  "scanned_at": "2026-12-31T11:11:36Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -17,14 +17,15 @@
       "by_rule": {}
     },
     "2026-12": {
-      "total": 2490,
-      "ai": 80,
+      "total": 2652,
+      "ai": 81,
       "automation": 0,
       "merges": 20,
       "by_rule": {
         "claude_trailer": 75,
         "codex_trailer": 4,
-        "claude_generated": 1
+        "claude_generated": 1,
+        "copilot_trailer": 1
       }
     }
   }

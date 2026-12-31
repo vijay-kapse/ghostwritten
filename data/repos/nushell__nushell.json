@@ -3,9 +3,9 @@
   "repo": "nushell/nushell",
   "org": "nushell",
   "language": "Rust",
-  "stars": 41399,
+  "stars": 41502,
   "default_branch": "main",
-  "scanned_at": "2026-12-30T11:15:02Z",
+  "scanned_at": "2026-12-31T11:34:29Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -214,14 +214,14 @@
       }
     },
     "2026-12": {
-      "total": 548,
-      "ai": 91,
-      "automation": 13,
+      "total": 575,
+      "ai": 93,
+      "automation": 16,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 90,
-        "claude_generated": 80,
-        "codex_trailer": 1
+        "claude_trailer": 91,
+        "claude_generated": 81,
+        "codex_trailer": 2
       }
     }
   }

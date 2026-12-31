@@ -3,9 +3,9 @@
   "repo": "hadolint/hadolint",
   "org": "hadolint",
   "language": "Haskell",
-  "stars": 12601,
+  "stars": 12624,
   "default_branch": "master",
-  "scanned_at": "2026-12-30T11:07:25Z",
+  "scanned_at": "2026-12-31T11:26:49Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -150,12 +150,12 @@
       "by_rule": {}
     },
     "2026-12": {
-      "total": 56,
-      "ai": 12,
+      "total": 65,
+      "ai": 13,
       "automation": 0,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 8,
+        "claude_trailer": 9,
         "devin": 3,
         "cursor": 1
       }

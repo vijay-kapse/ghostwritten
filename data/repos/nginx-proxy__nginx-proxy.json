@@ -3,9 +3,9 @@
   "repo": "nginx-proxy/nginx-proxy",
   "org": "nginx-proxy",
   "language": "Python",
-  "stars": 19961,
+  "stars": 19964,
   "default_branch": "main",
-  "scanned_at": "2026-12-30T10:55:17Z",
+  "scanned_at": "2026-12-31T11:15:52Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -168,10 +168,10 @@
       }
     },
     "2026-12": {
-      "total": 14,
+      "total": 15,
       "ai": 6,
       "automation": 1,
-      "merges": 13,
+      "merges": 14,
       "by_rule": {
         "claude_trailer": 5,
         "devin": 1

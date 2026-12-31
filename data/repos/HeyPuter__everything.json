@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "repo": "HeyPuter/everything",
+  "org": "HeyPuter",
+  "language": "JavaScript",
+  "stars": 19065,
+  "default_branch": "main",
+  "scanned_at": "2026-12-31T11:10:09Z",
+  "window_start": "2025-01-01",
+  "complete": true,
+  "months": {
+    "2026-10": {
+      "total": 245,
+      "ai": 104,
+      "automation": 0,
+      "merges": 10,
+      "by_rule": {
+        "claude_trailer": 104
+      }
+    },
+    "2026-11": {
+      "total": 650,
+      "ai": 11,
+      "automation": 0,
+      "merges": 10,
+      "by_rule": {
+        "claude_trailer": 11
+      }
+    },
+    "2026-12": {
+      "total": 7,
+      "ai": 0,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {}
+    }
+  }
+}

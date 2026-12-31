@@ -3,33 +3,46 @@
   "repo": "horizon-rust/horizon",
   "org": "horizon-rust",
   "language": "Rust",
-  "stars": 15993,
+  "stars": 16419,
   "default_branch": "main",
-  "scanned_at": "2026-12-30T10:52:12Z",
-  "window_start": "2026-11-01",
+  "scanned_at": "2026-12-31T11:12:50Z",
+  "window_start": "2026-10-31",
   "complete": false,
   "months": {
-    "2026-11": {
-      "total": 22137,
-      "ai": 8904,
-      "automation": 3,
-      "merges": 16026,
+    "2026-10": {
+      "total": 864,
+      "ai": 496,
+      "automation": 0,
+      "merges": 977,
       "by_rule": {
-        "claude_trailer": 7076,
-        "codex_trailer": 1970,
+        "claude_trailer": 443,
+        "codex_trailer": 41,
+        "devin": 8,
+        "copilot_trailer": 3,
+        "cursor": 2
+      }
+    },
+    "2026-11": {
+      "total": 22477,
+      "ai": 9203,
+      "automation": 4,
+      "merges": 16344,
+      "by_rule": {
+        "claude_trailer": 7358,
+        "codex_trailer": 1988,
         "cursor": 42,
-        "copilot_trailer": 17,
+        "copilot_trailer": 18,
         "devin": 15,
         "copilot_author": 1
       }
     },
     "2026-12": {
-      "total": 5842,
-      "ai": 392,
+      "total": 6298,
+      "ai": 394,
       "automation": 0,
       "merges": 398,
       "by_rule": {
-        "claude_trailer": 384,
+        "claude_trailer": 386,
         "codex_trailer": 20,
         "copilot_trailer": 1,
         "cursor": 1,

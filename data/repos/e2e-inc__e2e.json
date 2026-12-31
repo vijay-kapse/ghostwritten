@@ -3,9 +3,9 @@
   "repo": "e2e-inc/e2e",
   "org": "e2e-inc",
   "language": "TypeScript",
-  "stars": 15360,
+  "stars": 15488,
   "default_branch": "main",
-  "scanned_at": "2026-12-30T11:24:31Z",
+  "scanned_at": "2026-12-31T11:43:39Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -56,15 +56,15 @@
       }
     },
     "2026-12": {
-      "total": 1455,
-      "ai": 757,
-      "automation": 20,
+      "total": 1511,
+      "ai": 790,
+      "automation": 21,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 694,
-        "claude_generated": 605,
+        "claude_trailer": 726,
+        "claude_generated": 637,
         "gemini": 49,
-        "amp_factory": 14,
+        "amp_factory": 15,
         "copilot_trailer": 1,
         "cursor": 1
       }

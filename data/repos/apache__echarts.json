@@ -3,9 +3,9 @@
   "repo": "apache/echarts",
   "org": "apache",
   "language": "TypeScript",
-  "stars": 68034,
+  "stars": 68177,
   "default_branch": "master",
-  "scanned_at": "2026-12-30T11:20:17Z",
+  "scanned_at": "2026-12-31T11:39:38Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -175,12 +175,12 @@
       }
     },
     "2026-12": {
-      "total": 18,
-      "ai": 2,
+      "total": 22,
+      "ai": 3,
       "automation": 2,
-      "merges": 20,
+      "merges": 24,
       "by_rule": {
-        "claude_trailer": 2
+        "claude_trailer": 3
       }
     }
   }

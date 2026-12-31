@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "repo": "openfilm/openfilm",
+  "org": "openfilm",
+  "language": "JavaScript",
+  "stars": 12678,
+  "default_branch": "main",
+  "scanned_at": "2026-12-31T11:10:26Z",
+  "window_start": "2025-01-01",
+  "complete": true,
+  "months": {
+    "2026-10": {
+      "total": 199,
+      "ai": 121,
+      "automation": 13,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 121,
+        "claude_generated": 84
+      }
+    },
+    "2026-11": {
+      "total": 94,
+      "ai": 22,
+      "automation": 3,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 22,
+        "claude_generated": 16
+      }
+    },
+    "2026-12": {
+      "total": 203,
+      "ai": 42,
+      "automation": 3,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 41,
+        "claude_generated": 21
+      }
+    }
+  }
+}

@@ -3,9 +3,9 @@
   "repo": "dotnet/runtime",
   "org": "dotnet",
   "language": "C#",
-  "stars": 18563,
+  "stars": 18568,
   "default_branch": "main",
-  "scanned_at": "2026-12-30T10:56:29Z",
+  "scanned_at": "2026-12-31T11:17:00Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -247,14 +247,14 @@
       }
     },
     "2026-12": {
-      "total": 490,
-      "ai": 308,
+      "total": 507,
+      "ai": 317,
       "automation": 11,
       "merges": 0,
       "by_rule": {
-        "copilot_trailer": 290,
+        "copilot_trailer": 298,
         "claude_trailer": 13,
-        "cursor": 11,
+        "cursor": 12,
         "claude_generated": 4,
         "copilot_author": 2
       }

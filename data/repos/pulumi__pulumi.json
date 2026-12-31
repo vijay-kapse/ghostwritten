@@ -3,9 +3,9 @@
   "repo": "pulumi/pulumi",
   "org": "pulumi",
   "language": "Go",
-  "stars": 26059,
+  "stars": 26050,
   "default_branch": "master",
-  "scanned_at": "2026-12-30T11:23:20Z",
+  "scanned_at": "2026-12-31T11:42:36Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -212,13 +212,13 @@
       }
     },
     "2026-12": {
-      "total": 241,
-      "ai": 60,
+      "total": 250,
+      "ai": 62,
       "automation": 4,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 57,
-        "claude_generated": 50
+        "claude_trailer": 59,
+        "claude_generated": 52
       }
     }
   }

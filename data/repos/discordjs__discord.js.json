@@ -3,9 +3,9 @@
   "repo": "discordjs/discord.js",
   "org": "discordjs",
   "language": "TypeScript",
-  "stars": 26862,
+  "stars": 26868,
   "default_branch": "main",
-  "scanned_at": "2026-12-30T11:22:39Z",
+  "scanned_at": "2026-12-31T11:41:50Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -183,12 +183,12 @@
       "by_rule": {}
     },
     "2026-12": {
-      "total": 46,
-      "ai": 1,
+      "total": 73,
+      "ai": 5,
       "automation": 0,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 1
+        "claude_trailer": 5
       }
     }
   }

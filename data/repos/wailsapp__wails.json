@@ -3,9 +3,9 @@
   "repo": "wailsapp/wails",
   "org": "wailsapp",
   "language": "Go",
-  "stars": 37414,
+  "stars": 37475,
   "default_branch": "master",
-  "scanned_at": "2026-12-30T11:16:24Z",
+  "scanned_at": "2026-12-31T11:35:54Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -229,13 +229,13 @@
       }
     },
     "2026-12": {
-      "total": 491,
-      "ai": 289,
-      "automation": 28,
-      "merges": 137,
+      "total": 541,
+      "ai": 339,
+      "automation": 30,
+      "merges": 162,
       "by_rule": {
-        "claude_trailer": 288,
-        "copilot_trailer": 1
+        "claude_trailer": 337,
+        "copilot_trailer": 2
       }
     }
   }

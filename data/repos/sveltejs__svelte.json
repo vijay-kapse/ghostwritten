@@ -3,9 +3,9 @@
   "repo": "sveltejs/svelte",
   "org": "sveltejs",
   "language": "JavaScript",
-  "stars": 90309,
+  "stars": 90598,
   "default_branch": "main",
-  "scanned_at": "2026-12-30T11:16:59Z",
+  "scanned_at": "2026-12-31T11:36:27Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -195,15 +195,15 @@
       }
     },
     "2026-12": {
-      "total": 229,
-      "ai": 22,
-      "automation": 74,
+      "total": 244,
+      "ai": 25,
+      "automation": 75,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 17,
-        "claude_generated": 7,
+        "claude_trailer": 19,
+        "claude_generated": 8,
         "amp_factory": 2,
-        "codex_trailer": 1,
+        "codex_trailer": 2,
         "copilot_trailer": 1
       }
     }

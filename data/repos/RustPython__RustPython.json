@@ -3,9 +3,9 @@
   "repo": "RustPython/RustPython",
   "org": "RustPython",
   "language": "Rust",
-  "stars": 22577,
+  "stars": 22608,
   "default_branch": "main",
-  "scanned_at": "2026-12-30T10:53:06Z",
+  "scanned_at": "2026-12-31T11:13:45Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -211,13 +211,13 @@
       }
     },
     "2026-12": {
-      "total": 428,
-      "ai": 39,
+      "total": 444,
+      "ai": 41,
       "automation": 42,
       "merges": 0,
       "by_rule": {
         "claude_trailer": 34,
-        "codex_trailer": 5
+        "codex_trailer": 7
       }
     }
   }

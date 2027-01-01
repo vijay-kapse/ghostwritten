@@ -5,7 +5,7 @@
   "language": "JavaScript",
   "stars": 24886,
   "default_branch": "master",
-  "scanned_at": "2026-12-31T11:43:25Z",
+  "scanned_at": "2027-01-01T11:41:56Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -182,10 +182,17 @@
       }
     },
     "2026-12": {
-      "total": 243,
+      "total": 245,
       "ai": 0,
       "automation": 1,
       "merges": 22,
+      "by_rule": {}
+    },
+    "2027-01": {
+      "total": 1,
+      "ai": 0,
+      "automation": 0,
+      "merges": 0,
       "by_rule": {}
     }
   }

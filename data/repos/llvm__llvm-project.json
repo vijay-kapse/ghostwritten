@@ -5,7 +5,7 @@
   "language": "LLVM",
   "stars": 42048,
   "default_branch": "main",
-  "scanned_at": "2026-12-31T11:34:18Z",
+  "scanned_at": "2027-01-01T11:34:35Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -248,7 +248,7 @@
       }
     },
     "2026-12": {
-      "total": 5540,
+      "total": 5608,
       "ai": 173,
       "automation": 50,
       "merges": 0,
@@ -259,6 +259,13 @@
         "copilot_trailer": 6,
         "codex_trailer": 3
       }
+    },
+    "2027-01": {
+      "total": 42,
+      "ai": 0,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {}
     }
   }
 }

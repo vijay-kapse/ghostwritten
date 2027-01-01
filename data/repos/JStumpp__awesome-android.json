@@ -5,7 +5,7 @@
   "language": null,
   "stars": 12579,
   "default_branch": "main",
-  "scanned_at": "2026-12-31T11:27:00Z",
+  "scanned_at": "2027-01-01T11:28:24Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -45,6 +45,15 @@
       "ai": 1,
       "automation": 0,
       "merges": 0,
+      "by_rule": {
+        "cursor": 1
+      }
+    },
+    "2027-01": {
+      "total": 2,
+      "ai": 1,
+      "automation": 0,
+      "merges": 1,
       "by_rule": {
         "cursor": 1
       }

@@ -5,7 +5,7 @@
   "language": "Java",
   "stars": 12857,
   "default_branch": "main",
-  "scanned_at": "2026-12-31T11:12:51Z",
+  "scanned_at": "2027-01-01T11:16:04Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -188,11 +188,18 @@
     "2026-12": {
       "total": 62,
       "ai": 1,
-      "automation": 145,
+      "automation": 146,
       "merges": 0,
       "by_rule": {
         "claude_trailer": 1
       }
+    },
+    "2027-01": {
+      "total": 0,
+      "ai": 0,
+      "automation": 3,
+      "merges": 0,
+      "by_rule": {}
     }
   }
 }

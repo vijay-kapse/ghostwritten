@@ -5,7 +5,7 @@
   "language": "C",
   "stars": 42062,
   "default_branch": "master",
-  "scanned_at": "2026-12-31T11:34:14Z",
+  "scanned_at": "2027-01-01T11:34:32Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -176,13 +176,20 @@
       }
     },
     "2026-12": {
-      "total": 396,
+      "total": 400,
       "ai": 2,
       "automation": 0,
-      "merges": 628,
+      "merges": 630,
       "by_rule": {
         "claude_trailer": 2
       }
+    },
+    "2027-01": {
+      "total": 2,
+      "ai": 0,
+      "automation": 0,
+      "merges": 2,
+      "by_rule": {}
     }
   }
 }

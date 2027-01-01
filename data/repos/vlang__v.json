@@ -5,7 +5,7 @@
   "language": "V",
   "stars": 38335,
   "default_branch": "master",
-  "scanned_at": "2026-12-31T11:35:36Z",
+  "scanned_at": "2027-01-01T11:35:39Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -193,15 +193,22 @@
       }
     },
     "2026-12": {
-      "total": 7975,
-      "ai": 123,
+      "total": 8057,
+      "ai": 131,
       "automation": 9,
       "merges": 0,
       "by_rule": {
-        "claude_trailer": 119,
+        "claude_trailer": 127,
         "copilot_trailer": 3,
         "codex_trailer": 1
       }
+    },
+    "2027-01": {
+      "total": 14,
+      "ai": 0,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {}
     }
   }
 }

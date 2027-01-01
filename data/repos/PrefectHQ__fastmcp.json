@@ -5,7 +5,7 @@
   "language": "Python",
   "stars": 29186,
   "default_branch": "main",
-  "scanned_at": "2026-12-31T11:41:08Z",
+  "scanned_at": "2027-01-01T11:39:59Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -233,7 +233,7 @@
       }
     },
     "2026-12": {
-      "total": 695,
+      "total": 696,
       "ai": 315,
       "automation": 116,
       "merges": 0,
@@ -241,6 +241,15 @@
         "claude_trailer": 313,
         "claude_generated": 1,
         "copilot_trailer": 1
+      }
+    },
+    "2027-01": {
+      "total": 14,
+      "ai": 2,
+      "automation": 4,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 2
       }
     }
   }

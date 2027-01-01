@@ -5,24 +5,24 @@
   "language": "C",
   "stars": 258494,
   "default_branch": "master",
-  "scanned_at": "2026-12-31T11:30:18Z",
-  "window_start": "2026-11-09",
+  "scanned_at": "2027-01-01T11:31:25Z",
+  "window_start": "2026-11-03",
   "complete": false,
   "months": {
     "2026-11": {
-      "total": 9800,
-      "ai": 2,
+      "total": 12081,
+      "ai": 3,
       "automation": 0,
-      "merges": 644,
+      "merges": 765,
       "by_rule": {
-        "claude_trailer": 2
+        "claude_trailer": 3
       }
     },
     "2026-12": {
-      "total": 11851,
+      "total": 12341,
       "ai": 7,
       "automation": 0,
-      "merges": 1110,
+      "merges": 1156,
       "by_rule": {
         "claude_trailer": 6,
         "claude_generated": 1

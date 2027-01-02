@@ -5,7 +5,7 @@
   "language": "Odin",
   "stars": 12652,
   "default_branch": "master",
-  "scanned_at": "2027-01-01T11:28:41Z",
+  "scanned_at": "2027-01-02T10:43:26Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -181,13 +181,20 @@
       }
     },
     "2026-12": {
-      "total": 418,
+      "total": 424,
       "ai": 4,
       "automation": 0,
       "merges": 184,
       "by_rule": {
         "claude_trailer": 4
       }
+    },
+    "2027-01": {
+      "total": 0,
+      "ai": 0,
+      "automation": 0,
+      "merges": 1,
+      "by_rule": {}
     }
   }
 }

@@ -5,7 +5,7 @@
   "language": "Scala",
   "stars": 19245,
   "default_branch": "master",
-  "scanned_at": "2027-01-01T11:19:09Z",
+  "scanned_at": "2027-01-02T10:34:11Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -199,7 +199,7 @@
       }
     },
     "2026-12": {
-      "total": 346,
+      "total": 347,
       "ai": 8,
       "automation": 52,
       "merges": 55,
@@ -209,11 +209,13 @@
       }
     },
     "2027-01": {
-      "total": 9,
-      "ai": 0,
-      "automation": 6,
-      "merges": 2,
-      "by_rule": {}
+      "total": 18,
+      "ai": 3,
+      "automation": 7,
+      "merges": 6,
+      "by_rule": {
+        "claude_trailer": 3
+      }
     }
   }
 }

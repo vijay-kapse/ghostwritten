@@ -5,7 +5,7 @@
   "language": "Julia",
   "stars": 49354,
   "default_branch": "master",
-  "scanned_at": "2027-01-01T11:33:21Z",
+  "scanned_at": "2027-01-02T10:48:04Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -236,7 +236,7 @@
       }
     },
     "2026-12": {
-      "total": 521,
+      "total": 525,
       "ai": 28,
       "automation": 0,
       "merges": 61,
@@ -245,11 +245,13 @@
       }
     },
     "2027-01": {
-      "total": 1,
-      "ai": 0,
+      "total": 18,
+      "ai": 1,
       "automation": 0,
-      "merges": 0,
-      "by_rule": {}
+      "merges": 2,
+      "by_rule": {
+        "claude_trailer": 1
+      }
     }
   }
 }

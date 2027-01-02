@@ -5,7 +5,7 @@
   "language": "Dockerfile",
   "stars": 15249,
   "default_branch": "main",
-  "scanned_at": "2027-01-01T11:20:24Z",
+  "scanned_at": "2027-01-02T10:35:19Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -180,11 +180,14 @@
       }
     },
     "2027-01": {
-      "total": 3,
-      "ai": 0,
-      "automation": 0,
+      "total": 7,
+      "ai": 3,
+      "automation": 4,
       "merges": 0,
-      "by_rule": {}
+      "by_rule": {
+        "claude_trailer": 2,
+        "copilot_trailer": 1
+      }
     }
   }
 }

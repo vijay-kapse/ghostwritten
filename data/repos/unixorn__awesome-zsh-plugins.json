@@ -5,7 +5,7 @@
   "language": "Shell",
   "stars": 18203,
   "default_branch": "main",
-  "scanned_at": "2027-01-01T11:24:56Z",
+  "scanned_at": "2027-01-02T10:39:47Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -179,13 +179,20 @@
       }
     },
     "2026-12": {
-      "total": 54,
+      "total": 56,
       "ai": 2,
       "automation": 0,
       "merges": 34,
       "by_rule": {
         "claude_trailer": 2
       }
+    },
+    "2027-01": {
+      "total": 6,
+      "ai": 0,
+      "automation": 0,
+      "merges": 3,
+      "by_rule": {}
     }
   }
 }

@@ -5,7 +5,7 @@
   "language": "Vim Script",
   "stars": 14025,
   "default_branch": "master",
-  "scanned_at": "2027-01-01T11:22:13Z",
+  "scanned_at": "2027-01-02T10:37:02Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -168,6 +168,13 @@
       "by_rule": {
         "claude_trailer": 1
       }
+    },
+    "2027-01": {
+      "total": 1,
+      "ai": 0,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {}
     }
   }
 }

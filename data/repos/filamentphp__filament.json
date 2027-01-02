@@ -5,7 +5,7 @@
   "language": "PHP",
   "stars": 32816,
   "default_branch": "5.x",
-  "scanned_at": "2027-01-01T11:37:35Z",
+  "scanned_at": "2027-01-02T10:52:04Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -223,11 +223,13 @@
       }
     },
     "2027-01": {
-      "total": 20,
-      "ai": 0,
+      "total": 89,
+      "ai": 1,
       "automation": 0,
-      "merges": 0,
-      "by_rule": {}
+      "merges": 1,
+      "by_rule": {
+        "codex_trailer": 1
+      }
     }
   }
 }

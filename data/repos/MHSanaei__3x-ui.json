@@ -5,7 +5,7 @@
   "language": "Go",
   "stars": 52458,
   "default_branch": "main",
-  "scanned_at": "2027-01-01T11:33:16Z",
+  "scanned_at": "2027-01-02T10:47:59Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -203,6 +203,13 @@
       "by_rule": {
         "cursor": 4
       }
+    },
+    "2027-01": {
+      "total": 8,
+      "ai": 0,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {}
     }
   }
 }

@@ -5,18 +5,27 @@
   "language": "C++",
   "stars": 51846,
   "default_branch": "master",
-  "scanned_at": "2027-01-01T11:33:05Z",
-  "window_start": "2026-05-07",
+  "scanned_at": "2027-01-02T10:47:50Z",
+  "window_start": "2026-04-28",
   "complete": false,
   "months": {
-    "2026-05": {
-      "total": 4698,
-      "ai": 1516,
-      "automation": 4,
-      "merges": 2328,
+    "2026-04": {
+      "total": 355,
+      "ai": 124,
+      "automation": 0,
+      "merges": 354,
       "by_rule": {
-        "claude_trailer": 1488,
-        "cursor": 28
+        "claude_trailer": 124
+      }
+    },
+    "2026-05": {
+      "total": 5749,
+      "ai": 1857,
+      "automation": 4,
+      "merges": 3168,
+      "by_rule": {
+        "claude_trailer": 1814,
+        "cursor": 43
       }
     },
     "2026-06": {
@@ -43,10 +52,10 @@
       }
     },
     "2026-08": {
-      "total": 11930,
+      "total": 11932,
       "ai": 3374,
       "automation": 78,
-      "merges": 6703,
+      "merges": 6704,
       "by_rule": {
         "claude_trailer": 3321,
         "cursor": 49,
@@ -55,7 +64,7 @@
       }
     },
     "2026-09": {
-      "total": 12106,
+      "total": 12108,
       "ai": 5649,
       "automation": 93,
       "merges": 6621,
@@ -68,48 +77,48 @@
       }
     },
     "2026-10": {
-      "total": 10836,
-      "ai": 7515,
+      "total": 10849,
+      "ai": 7525,
       "automation": 53,
-      "merges": 6351,
+      "merges": 6357,
       "by_rule": {
-        "claude_trailer": 7466,
+        "claude_trailer": 7476,
         "cursor": 38,
         "copilot_trailer": 10,
         "copilot_author": 1
       }
     },
     "2026-11": {
-      "total": 12560,
-      "ai": 8609,
+      "total": 12588,
+      "ai": 8626,
       "automation": 363,
-      "merges": 6794,
+      "merges": 6803,
       "by_rule": {
-        "claude_trailer": 8513,
+        "claude_trailer": 8530,
         "cursor": 92,
         "copilot_trailer": 4,
         "devin": 1
       }
     },
     "2026-12": {
-      "total": 13129,
-      "ai": 8883,
+      "total": 13213,
+      "ai": 8942,
       "automation": 555,
-      "merges": 9595,
+      "merges": 9685,
       "by_rule": {
-        "claude_trailer": 8833,
+        "claude_trailer": 8892,
         "cursor": 51,
         "codex_trailer": 1,
         "copilot_trailer": 1
       }
     },
     "2027-01": {
-      "total": 21,
-      "ai": 16,
+      "total": 76,
+      "ai": 60,
       "automation": 0,
-      "merges": 68,
+      "merges": 164,
       "by_rule": {
-        "claude_trailer": 16
+        "claude_trailer": 60
       }
     }
   }

@@ -5,7 +5,7 @@
   "language": "Objective-C",
   "stars": 14136,
   "default_branch": "master",
-  "scanned_at": "2027-01-01T11:22:55Z",
+  "scanned_at": "2027-01-02T10:37:43Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -162,23 +162,23 @@
       }
     },
     "2026-12": {
-      "total": 8250,
-      "ai": 3040,
+      "total": 8261,
+      "ai": 3049,
       "automation": 76,
-      "merges": 5433,
+      "merges": 5437,
       "by_rule": {
-        "claude_trailer": 3035,
-        "codex_trailer": 11,
+        "claude_trailer": 3044,
+        "codex_trailer": 15,
         "claude_generated": 3
       }
     },
     "2027-01": {
-      "total": 167,
-      "ai": 64,
+      "total": 485,
+      "ai": 187,
       "automation": 0,
-      "merges": 150,
+      "merges": 381,
       "by_rule": {
-        "claude_trailer": 64
+        "claude_trailer": 187
       }
     }
   }

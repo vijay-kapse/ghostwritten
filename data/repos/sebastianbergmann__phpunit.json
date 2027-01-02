@@ -5,7 +5,7 @@
   "language": "PHP",
   "stars": 20075,
   "default_branch": "main",
-  "scanned_at": "2027-01-01T11:18:35Z",
+  "scanned_at": "2027-01-02T10:33:36Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -175,11 +175,18 @@
     "2026-12": {
       "total": 321,
       "ai": 1,
-      "automation": 44,
+      "automation": 45,
       "merges": 197,
       "by_rule": {
         "copilot_trailer": 1
       }
+    },
+    "2027-01": {
+      "total": 6,
+      "ai": 0,
+      "automation": 1,
+      "merges": 8,
+      "by_rule": {}
     }
   }
 }

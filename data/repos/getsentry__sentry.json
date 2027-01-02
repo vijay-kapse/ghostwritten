@@ -5,7 +5,7 @@
   "language": "Python",
   "stars": 46075,
   "default_branch": "master",
-  "scanned_at": "2027-01-01T11:33:59Z",
+  "scanned_at": "2027-01-02T10:48:38Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -268,6 +268,15 @@
         "codex_trailer": 50,
         "cursor": 16,
         "copilot_trailer": 1
+      }
+    },
+    "2027-01": {
+      "total": 2,
+      "ai": 2,
+      "automation": 8,
+      "merges": 0,
+      "by_rule": {
+        "claude_trailer": 2
       }
     }
   }

@@ -5,7 +5,7 @@
   "language": "C#",
   "stars": 124195,
   "default_branch": "master",
-  "scanned_at": "2027-01-01T11:32:23Z",
+  "scanned_at": "2027-01-02T10:47:08Z",
   "window_start": "2025-01-01",
   "complete": true,
   "months": {
@@ -190,6 +190,13 @@
       "by_rule": {
         "claude_trailer": 1
       }
+    },
+    "2027-01": {
+      "total": 10,
+      "ai": 0,
+      "automation": 0,
+      "merges": 0,
+      "by_rule": {}
     }
   }
 }
